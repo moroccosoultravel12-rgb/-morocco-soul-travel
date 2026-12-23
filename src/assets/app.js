@@ -14,12 +14,30 @@
     });
   }
 
-  // Close language menu on outside click / Escape
-  var lang = document.querySelector('details.lang');
-  if (lang) {
-    document.addEventListener('click', function (e) { if (!lang.contains(e.target)) lang.open = false; });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lang.open = false; });
+  // Close the header lists (menu and languages) on outside click, on Escape and after choosing
+  var drops = document.querySelectorAll('.site-header details');
+  document.addEventListener('click', function (e) {
+    drops.forEach(function (d) { if (!d.contains(e.target) || e.target.closest('a')) d.open = false; });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    drops.forEach(function (d) {
+      if (!d.open) return;
+      if (d.contains(document.activeElement)) d.querySelector('summary').focus();
+      d.open = false;
+    });
+  });
+
+  // A link to a question opens it
+  function openTarget(hash) {
+    var el = /^#faq-\d+$/.test(hash) && document.querySelector(hash);
+    if (el) el.open = true;
   }
+  openTarget(location.hash);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href*="#faq-"]');
+    if (a) openTarget(a.hash);
+  });
 
   // Tour filter
   var filters = document.querySelectorAll('.filter');
@@ -30,8 +48,19 @@
   }
   filters.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.dataset.filter); }); });
   document.querySelectorAll('[data-filter-link]').forEach(function (a) {
-    a.addEventListener('click', function () { applyFilter(a.dataset.filterLink); });
+    a.addEventListener('click', function () {
+      if (filters.length) applyFilter(a.dataset.filterLink);
+      else try { sessionStorage.setItem('tourFilter', a.dataset.filterLink); } catch (err) { /* shows all tours */ }
+    });
   });
+  // City chosen in the menu of another page
+  if (filters.length) {
+    try {
+      var chosen = sessionStorage.getItem('tourFilter');
+      sessionStorage.removeItem('tourFilter');
+      if (chosen && location.hash === '#tours') applyFilter(chosen);
+    } catch (err) { /* shows all tours */ }
+  }
 
   // Reveal on scroll
   var items = document.querySelectorAll('.reveal');

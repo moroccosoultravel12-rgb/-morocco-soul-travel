@@ -127,6 +127,43 @@ const footerTours = (l) => {
     + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`)}`;
 };
 
+// ---------- top menu: the lists under each arrow are read from the home page itself, so they always match it
+const homeParts = (l) => {
+  const html = read(`content/pages/${l}/home.html`);
+  const section = (id) => html.slice(html.indexOf(`id="${id}"`), html.indexOf('</section>', html.indexOf(`id="${id}"`)));
+  const all = (id, re) => [...section(id).matchAll(re)].map((m) => unesc(m[1]));
+  return {
+    eyebrow: (id) => all(id, /<p class="eyebrow">(.*?)<\/p>/g)[0],
+    porque: all('porque', /<div class="ph">(.*?)<\/div>/g), como: all('como', /<div class="ph">(.*?)<\/div>/g), faq: all('faq', /<summary>(.*?)<\/summary>/g),
+  };
+};
+const parts = Object.fromEntries(LANGS.map((l) => [l, homeParts(l)]));
+const NAV_QUESTIONS = 6; // how many questions the menu shows
+// Gives each reason, step and question on the home page its own anchor, so the menu can point to it
+const addAnchors = (html) => {
+  const n = { porque: 0, como: 0, faq: 0 };
+  return html.replace(/<div class="feat /g, () => `<div id="porque-${++n.porque}" class="feat `)
+    .replace(/<li class="step /g, () => `<li id="como-${++n.como}" class="step `)
+    .replace(/<details><summary>/g, () => `<details id="faq-${++n.faq}"><summary>`)
+    .replace('<div class="person">', '<div class="person" id="fundador">');
+};
+const navMenu = (l, anchor) => {
+  const t = i18n[l], p = parts[l];
+  const item = (hash, text, attr = '') => `<li><a href="${anchor}#${hash}"${attr}>${esc(text)}</a></li>`;
+  const numbered = (id, list) => list.map((x, i) => item(`${id}-${i + 1}`, x)).join('');
+  const drop = (label, items) => `<li><details class="sub" name="menu"><summary>${esc(label)}${icon.chevron}</summary><ul>${items}</ul></details></li>`;
+  return `<ul>${[
+    drop(t.nav.tours, item('tours', t.allTours, ' data-filter-link="all"')
+      + site.groups.filter((g) => g !== 'excursiones').map((g) => item('tours', t.groups[g], ` data-filter-link="${g}"`)).join('')
+      + link(pages[l].excursions.path, t.excursionsName)),
+    drop(t.nav.why, numbered('porque', p.porque)),
+    drop(t.nav.how, numbered('como', p.como)),
+    drop(t.nav.about, item('sobre', p.eyebrow('sobre')) + item('fundador', `Ibrahim Alaoui · ${t.founderTitle}`) + item('opiniones', p.eyebrow('opiniones'))),
+    drop(t.nav.faq, numbered('faq', p.faq.slice(0, NAV_QUESTIONS)) + item('faq', p.eyebrow('faq'))),
+    item('contacto', t.nav.contact),
+  ].join('')}</ul>`;
+};
+
 // ---------- page layout
 const sitemap = [];
 const page = ({ l, paths, title, description, main, ogType = 'website', ogImage = '/img/og.jpg', ogImageAlt = title, preload, graph, quote, isHome, lastmod, priority, file }) => {
@@ -134,14 +171,15 @@ const page = ({ l, paths, title, description, main, ogType = 'website', ogImage 
   const url = paths ? paths[l] : '/';
   const alternates = paths && [...LANGS.map((x) => [x, abs(paths[x])]), ['x-default', abs(paths.es)]];
   const html = render(tpl.layout, {
-    icon, site, t, assets, lang: l, langCode: l.toUpperCase(), title, description, main,
+    icon, site, t, assets, lang: l, langCode: l.toUpperCase(), title, description, main: isHome ? addAnchors(main) : main,
+    navMenu: navMenu(l, isHome ? '' : homeOf(l)),
     robots: paths ? 'index,follow,max-image-preview:large,max-snippet:-1' : 'noindex,follow',
     alternates: paths ? `<link rel="canonical" href="${abs(url)}">\n${alternates.map(([h, u]) => `<link rel="alternate" hreflang="${h}" href="${u}">\n`).join('')}` : '',
     preload: preload ? `<link rel="preload" as="image" href="${preload}" fetchpriority="high">\n` : '',
     ogType, url: abs(url), ogImage: abs(ogImage), ogImageAlt,
     ogLocales: `<meta property="og:locale" content="${LOCALES[l]}">\n${LANGS.filter((x) => x !== l).map((x) => `<meta property="og:locale:alternate" content="${LOCALES[x]}">\n`).join('')}`,
     jsonld: graph ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>\n` : '',
-    home: homeOf(l), anchor: isHome ? '' : homeOf(l), quoteHref: quote ?? `${homeOf(l)}#contacto`,
+    home: homeOf(l), quoteHref: quote ?? `${homeOf(l)}#contacto`,
     langMenu: `<ul>${LANGS.map((x) => `<li><a href="${paths ? paths[x] : homeOf(x)}" hreflang="${x}" lang="${x}"${x === l ? ' aria-current="page"' : ''}>${LANG_NAMES[x]}<span class="lc">${x.toUpperCase()}</span></a></li>`).join('')}</ul>`,
     footerTours: footerTours(l), waGeneral: urlenc(t.waGeneral), privacyUrl: pages[l].privacy.path,
     footerLangs: `<ul>${LANGS.map((x) => `<li><a href="${homeOf(x)}" hreflang="${x}" lang="${x}">${LANG_NAMES[x]}</a></li>`).join('')}</ul>`,

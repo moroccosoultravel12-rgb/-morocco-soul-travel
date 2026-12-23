@@ -14,6 +14,7 @@ Static website in 4 languages (es, en, de, fr), built by `build.mjs` without dep
 - `content/site.json`: phone, email, number of Google reviews, tour order, featured tours.
 - `content/i18n/<lang>.json`: buttons and labels. `content/pages/<lang>/`: home, day trips, privacy, 404.
 - `src/templates/`: page layouts. `src/assets/`: CSS and JS. `src/worker.js`: contact form and Google rating.
+- The lists under the top menu arrows are built by `navMenu` in `build.mjs` from the home page text; change the home page, not the menu.
 - `public/`: copied as is (images, fonts, robots.txt, `_headers`).
 
 ## Common tasks
