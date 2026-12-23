@@ -72,6 +72,20 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Qué ciudades imperiales se visitan?",
+          "a": "Las cuatro: Fez, Meknes, Rabat y Marrakech. También se visitan las ruinas romanas de Volubilis y la Mezquita Hassan II de Casablanca."
+        },
+        {
+          "q": "¿Cómo se vuelve de Marrakech a Fez?",
+          "a": "Por carretera a través del Medio Atlas, con paradas en Beni Mellal, Azrou e Ifrane y en un bosque de cedros con monos."
+        },
+        {
+          "q": "¿Este tour incluye el desierto?",
+          "a": "No. Es una ruta de ciudades. Si quieres ver el desierto desde Fez, tenemos un tour de 2 días a Merzouga y otro de 5 días de Fez a Marrakech."
+        }
       ]
     },
     "en": {
@@ -138,6 +152,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "Which imperial cities does the tour visit?",
+          "a": "All four: Fez, Meknes, Rabat and Marrakech. You also visit the Roman ruins of Volubilis and the Hassan II Mosque in Casablanca."
+        },
+        {
+          "q": "How do you get from Marrakech back to Fez?",
+          "a": "By road through the Middle Atlas, with stops in Beni Mellal, Azrou and Ifrane and in a cedar forest with monkeys."
+        },
+        {
+          "q": "Does this tour include the desert?",
+          "a": "No. It is a tour of cities. To see the desert from Fez, we have a 2-day tour to Merzouga and a 5-day tour from Fez to Marrakech."
+        }
       ]
     },
     "de": {
@@ -204,6 +232,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Welche Königsstädte besucht man?",
+          "a": "Alle vier: Fès, Meknès, Rabat und Marrakesch. Dazu kommen die römischen Ruinen von Volubilis und die Hassan-II.-Moschee in Casablanca."
+        },
+        {
+          "q": "Wie kommt man von Marrakesch zurück nach Fès?",
+          "a": "Auf der Straße durch den Mittleren Atlas, mit Halt in Beni Mellal, Azrou und Ifrane sowie in einem Zedernwald mit Affen."
+        },
+        {
+          "q": "Führt diese Tour in die Wüste?",
+          "a": "Nein. Es ist eine Städtereise. Für die Wüste ab Fès bieten wir eine 2-tägige Tour nach Merzouga und eine 5-tägige Tour von Fès nach Marrakesch an."
+        }
       ]
     },
     "fr": {
@@ -270,6 +312,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Quelles villes impériales visite-t-on ?",
+          "a": "Les quatre : Fès, Meknès, Rabat et Marrakech. Vous visitez aussi les ruines romaines de Volubilis et la mosquée Hassan II à Casablanca."
+        },
+        {
+          "q": "Comment revient-on de Marrakech à Fès ?",
+          "a": "Par la route, à travers le Moyen Atlas, avec des arrêts à Beni Mellal, Azrou et Ifrane, et dans une forêt de cèdres où vivent des singes."
+        },
+        {
+          "q": "Ce circuit passe-t-il par le désert ?",
+          "a": "Non. C’est un circuit de villes. Pour voir le désert depuis Fès, nous proposons un circuit de 2 jours à Merzouga et un autre de 5 jours de Fès à Marrakech."
+        }
       ]
     }
   }

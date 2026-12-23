@@ -104,6 +104,22 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "seoTitle": "Gran tour de Marruecos en 13 días desde Fez",
+      "h1": "Gran tour de Marruecos en 13 días desde Fez",
+      "faq": [
+        {
+          "q": "¿Qué incluye un recorrido de 13 días por Marruecos desde Fez?",
+          "a": "Pasa por Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, Ait Ben Haddou, las gargantas del Dades y del Todra y el desierto de Merzouga, y vuelve a Fez."
+        },
+        {
+          "q": "¿El tour empieza y termina en Fez?",
+          "a": "Sí. Te recogemos en el aeropuerto de Fez el primer día y te llevamos al aeropuerto el último."
+        },
+        {
+          "q": "¿Hay días libres durante el tour?",
+          "a": "Sí, un día libre en Marrakech, para visitar por tu cuenta la plaza de Jemaa el-Fna, la Madrasa Ben Youssef, el Palacio de la Bahía o el Jardín Majorelle."
+        }
       ]
     },
     "en": {
@@ -203,6 +219,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "What does a 13-day Morocco tour from Fez cover?",
+          "a": "It goes through Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, Ait Ben Haddou, the Dades and Todra Gorges and the Merzouga desert, and returns to Fez."
+        },
+        {
+          "q": "Does the tour start and end in Fez?",
+          "a": "Yes. We meet you at Fez airport on the first day and take you to the airport on the last."
+        },
+        {
+          "q": "Are there any free days on the tour?",
+          "a": "Yes, a free day in Marrakech, when you can visit Jemaa el-Fna square, the Ben Youssef Madrasa, Bahia Palace or the Majorelle Garden at your own pace."
+        }
       ]
     },
     "de": {
@@ -303,6 +333,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Was sieht man in 13 Tagen Marokko ab Fès?",
+          "a": "Die Reise führt über Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakesch, Ait Ben Haddou, die Dades- und die Todra-Schlucht und die Wüste von Merzouga zurück nach Fès."
+        },
+        {
+          "q": "Beginnt und endet die Reise in Fès?",
+          "a": "Ja. Wir holen Sie am ersten Tag am Flughafen Fès ab und bringen Sie am letzten Tag zum Flughafen."
+        },
+        {
+          "q": "Gibt es freie Tage während der Reise?",
+          "a": "Ja, einen freien Tag in Marrakesch. Dort können Sie den Platz Jemaa el-Fna, die Medersa Ben Youssef, den Bahia-Palast oder den Majorelle-Garten in Ihrem Tempo besuchen."
+        }
       ]
     },
     "fr": {
@@ -403,6 +447,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Que voit-on en 13 jours au Maroc depuis Fès ?",
+          "a": "Le circuit passe par Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, Aït Ben Haddou, les gorges du Dadès et du Todra et le désert de Merzouga, puis revient à Fès."
+        },
+        {
+          "q": "Le circuit commence-t-il et se termine-t-il à Fès ?",
+          "a": "Oui. Nous vous accueillons à l’aéroport de Fès le premier jour et vous conduisons à l’aéroport le dernier."
+        },
+        {
+          "q": "Y a-t-il des jours libres pendant le circuit ?",
+          "a": "Oui, une journée libre à Marrakech, pour découvrir à votre rythme la place Jemaa el-Fna, la médersa Ben Youssef, le palais de la Bahia ou le jardin Majorelle."
+        }
       ]
     }
   }

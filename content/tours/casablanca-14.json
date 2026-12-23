@@ -1,7 +1,7 @@
 {
   "id": "casablanca-14",
   "group": "casablanca",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "fez-marrakech-5",
@@ -111,12 +111,26 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Son suficientes 14 días para recorrer Marruecos?",
+          "a": "Sí. En dos semanas este tour combina Rabat, Chefchaouen, Fez, el desierto de Merzouga, las gargantas, Ait Ben Haddou, Marrakech y Essaouira, con un día entero en Chefchaouen y otro libre en Marrakech."
+        },
+        {
+          "q": "¿El tour empieza y termina en Casablanca?",
+          "a": "Sí. Empieza y termina en el aeropuerto de Casablanca, con los traslados incluidos. Si tienes menos tiempo, tenemos un tour de 8 días de Casablanca a Marrakech."
+        },
+        {
+          "q": "¿Qué se hace en el desierto de Merzouga?",
+          "a": "Se llega al campamento en dromedario, se cena con música bereber y se duerme en una haima. Al día siguiente se recorre Erg Chebbi en 4×4, con el oasis de Tissardmin, un asentamiento nómada y música gnawa en Khamlia."
+        }
       ]
     },
     "en": {
       "slug": "14-day-grand-desert-tour-from-casablanca",
       "name": "14-Day Grand Desert Tour from Casablanca",
-      "seoTitle": "14-Day Grand Desert Tour from Casablanca",
+      "seoTitle": "14-Day Morocco Desert Tour from Casablanca",
       "description": "Grand 14-day desert tour from Casablanca: Chefchaouen, Fez, Merzouga, kasbahs, Marrakech and Essaouira. A choice of accommodation.",
       "summary": "Fourteen days to see it all without rushing: Chefchaouen with two nights, Fez, the desert, the kasbahs, Marrakech, Essaouira and the coast back to Casablanca.",
       "imageAlt": "Blue ceramics shop on a whitewashed street",
@@ -215,6 +229,21 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "h1": "14-Day Morocco Desert Tour from Casablanca",
+      "faq": [
+        {
+          "q": "Are 14 days enough for a tour of Morocco?",
+          "a": "Yes. In two weeks this tour combines Rabat, Chefchaouen, Fez, the Merzouga desert, the gorges, Ait Ben Haddou, Marrakech and Essaouira, with a full day in Chefchaouen and a free day in Marrakech."
+        },
+        {
+          "q": "Does the tour start and end in Casablanca?",
+          "a": "Yes. It starts and ends at Casablanca airport, with transfers included. If you have less time, we have an 8-day tour from Casablanca to Marrakech."
+        },
+        {
+          "q": "What do you do in the Merzouga desert?",
+          "a": "You ride a dromedary to the camp, have dinner with Berber music and sleep in a haima (Berber tent). The next day you drive around Erg Chebbi by 4×4, with the Tissardmin oasis, a nomad settlement and Gnawa music in Khamlia."
+        }
       ]
     },
     "de": {
@@ -319,6 +348,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Reichen 14 Tage für eine Rundreise durch Marokko?",
+          "a": "Ja. In zwei Wochen verbindet diese Reise Rabat, Chefchaouen, Fès, die Wüste von Merzouga, die Schluchten, Ait Ben Haddou, Marrakesch und Essaouira, mit einem ganzen Tag in Chefchaouen und einem freien Tag in Marrakesch."
+        },
+        {
+          "q": "Beginnt und endet die Reise in Casablanca?",
+          "a": "Ja. Sie beginnt und endet am Flughafen Casablanca, die Transfers sind enthalten. Wenn Sie weniger Zeit haben, bieten wir eine 8-tägige Tour von Casablanca nach Marrakesch an."
+        },
+        {
+          "q": "Was unternimmt man in der Wüste von Merzouga?",
+          "a": "Sie reiten auf dem Dromedar zum Camp, essen bei Berbermusik zu Abend und schlafen in einer Haima (Berberzelt). Am nächsten Tag umrunden Sie den Erg Chebbi im 4×4, mit der Oase Tissardmin, einer Nomadensiedlung und Gnawa-Musik in Khamlia."
+        }
       ]
     },
     "fr": {
@@ -423,6 +466,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "14 jours suffisent-ils pour faire le tour du Maroc ?",
+          "a": "Oui. En deux semaines, ce circuit réunit Rabat, Chefchaouen, Fès, le désert de Merzouga, les gorges, Aït Ben Haddou, Marrakech et Essaouira, avec une journée entière à Chefchaouen et une journée libre à Marrakech."
+        },
+        {
+          "q": "Le circuit commence-t-il et se termine-t-il à Casablanca ?",
+          "a": "Oui. Il commence et se termine à l’aéroport de Casablanca, transferts compris. Si vous avez moins de temps, nous proposons un circuit de 8 jours de Casablanca à Marrakech."
+        },
+        {
+          "q": "Que fait-on dans le désert de Merzouga ?",
+          "a": "Vous rejoignez le camp à dos de dromadaire, dînez au son de la musique berbère et dormez en haima (tente berbère). Le lendemain, vous faites le tour de l’Erg Chebbi en 4×4, avec l’oasis de Tissardmin, un campement nomade et la musique gnaoua à Khamlia."
+        }
       ]
     }
   }

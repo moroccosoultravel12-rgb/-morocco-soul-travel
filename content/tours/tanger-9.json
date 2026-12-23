@@ -1,7 +1,7 @@
 {
   "id": "tanger-9",
   "group": "tanger",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "marrakech-fez-4",
@@ -91,7 +91,21 @@
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
       ],
-      "note": "Essaouira opcional: excursión de un día desde Marrakech, una noche allí, o un décimo día para visitarla con calma."
+      "note": "Essaouira opcional: excursión de un día desde Marrakech, una noche allí, o un décimo día para visitarla con calma.",
+      "faq": [
+        {
+          "q": "¿Me podéis recoger en el puerto de Tánger?",
+          "a": "Sí. Te recogemos en el aeropuerto o en el puerto de Tánger, así que también puedes llegar en ferry. El billete de avión o de ferry no está incluido."
+        },
+        {
+          "q": "¿Qué diferencia hay entre el tour de 9 días y el de 6 desde Tánger?",
+          "a": "El de 9 días incluye una noche en Tánger, con Cap Spartel y las Cuevas de Hércules, las ruinas de Volubilis y un día de visita guiada en Marrakech. El de 6 días va directo a Chefchaouen."
+        },
+        {
+          "q": "¿Se puede añadir Essaouira?",
+          "a": "Sí, es opcional: una excursión de un día desde Marrakech, una noche allí o un décimo día para visitarla con calma."
+        }
+      ]
     },
     "en": {
       "slug": "9-day-tangier-to-marrakech-desert-tour",
@@ -176,7 +190,21 @@
         "Travel insurance",
         "Anything not listed under Includes"
       ],
-      "note": "Essaouira is optional: a day trip from Marrakech, a night there, or a tenth day to visit it at a relaxed pace."
+      "note": "Essaouira is optional: a day trip from Marrakech, a night there, or a tenth day to visit it at a relaxed pace.",
+      "faq": [
+        {
+          "q": "Can you pick us up at the port of Tangier?",
+          "a": "Yes. We pick you up at the airport or the port in Tangier, so you can also arrive by ferry. Flight or ferry tickets are not included."
+        },
+        {
+          "q": "What is the difference between the 9-day and 6-day tours from Tangier?",
+          "a": "The 9-day tour adds a night in Tangier with Cap Spartel and the Hercules Caves, the ruins of Volubilis and a guided day in Marrakech. The 6-day tour goes straight to Chefchaouen."
+        },
+        {
+          "q": "Can we add Essaouira?",
+          "a": "Yes, it is optional: a day trip from Marrakech, a night there, or a tenth day to visit it at a relaxed pace."
+        }
+      ]
     },
     "de": {
       "slug": "tanger-nach-marrakesch-durch-die-wueste-9-tage",
@@ -261,7 +289,21 @@
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
       ],
-      "note": "Essaouira optional: Tagesausflug ab Marrakesch, eine Übernachtung dort oder ein zehnter Tag, um die Stadt in Ruhe zu besuchen."
+      "note": "Essaouira optional: Tagesausflug ab Marrakesch, eine Übernachtung dort oder ein zehnter Tag, um die Stadt in Ruhe zu besuchen.",
+      "faq": [
+        {
+          "q": "Holen Sie uns am Hafen von Tanger ab?",
+          "a": "Ja. Wir holen Sie am Flughafen oder am Hafen von Tanger ab, Sie können also auch mit der Fähre anreisen. Flug- oder Fährtickets sind nicht enthalten."
+        },
+        {
+          "q": "Was unterscheidet die 9-tägige von der 6-tägigen Tour ab Tanger?",
+          "a": "Die 9-tägige Tour bietet zusätzlich eine Nacht in Tanger mit Cap Spartel und den Herkulesgrotten, die Ruinen von Volubilis und einen Tag mit Stadtführung in Marrakesch. Die 6-tägige Tour fährt direkt nach Chefchaouen."
+        },
+        {
+          "q": "Kann man Essaouira hinzufügen?",
+          "a": "Ja, optional: als Tagesausflug ab Marrakesch, mit einer Nacht vor Ort oder mit einem zehnten Tag für einen entspannten Besuch."
+        }
+      ]
     },
     "fr": {
       "slug": "de-tanger-a-marrakech-par-le-desert-en-9-jours",
@@ -346,7 +388,21 @@
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
       ],
-      "note": "Essaouira en option : excursion d’une journée depuis Marrakech, une nuit sur place, ou un dixième jour pour la visiter tranquillement."
+      "note": "Essaouira en option : excursion d’une journée depuis Marrakech, une nuit sur place, ou un dixième jour pour la visiter tranquillement.",
+      "faq": [
+        {
+          "q": "Pouvez-vous nous accueillir au port de Tanger ?",
+          "a": "Oui. Nous vous accueillons à l’aéroport ou au port de Tanger : vous pouvez donc aussi arriver en ferry. Les billets d’avion ou de ferry ne sont pas compris."
+        },
+        {
+          "q": "Quelle est la différence entre les circuits de 9 et de 6 jours depuis Tanger ?",
+          "a": "Le circuit de 9 jours ajoute une nuit à Tanger, avec le cap Spartel et les grottes d’Hercule, les ruines de Volubilis et une journée de visite guidée à Marrakech. Celui de 6 jours va directement à Chefchaouen."
+        },
+        {
+          "q": "Peut-on ajouter Essaouira ?",
+          "a": "Oui, c’est facultatif : une excursion d’une journée depuis Marrakech, une nuit sur place ou un dixième jour pour la visiter tranquillement."
+        }
+      ]
     }
   }
 }

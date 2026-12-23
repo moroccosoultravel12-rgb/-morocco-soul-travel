@@ -1,7 +1,7 @@
 {
   "id": "privado-12",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "merzouga-3",
@@ -99,12 +99,28 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "seoTitle": "Tour privado por Marruecos en 12 días",
+      "h1": "Tour privado por Marruecos en 12 días",
+      "faq": [
+        {
+          "q": "¿Qué se puede ver en Marruecos en 12 días?",
+          "a": "En 12 días este tour privado recorre Casablanca, Rabat, Asilah, Chefchaouen, Volubilis, Fez, el desierto de Merzouga, las gargantas del Todra, Ait Ben Haddou, Marrakech y Essaouira."
+        },
+        {
+          "q": "¿Se puede adaptar este tour privado?",
+          "a": "Sí. El itinerario es un ejemplo: podemos cambiar la duración, el alojamiento y las actividades. Dinos tus fechas y cuántos sois, y te enviamos una propuesta."
+        },
+        {
+          "q": "¿En qué alojamientos se duerme?",
+          "a": "Son 11 noches: diez en riads y una en una haima en el campamento del desierto. Eliges la categoría: estándar, con encanto, superior o lujo."
+        }
       ]
     },
     "en": {
       "slug": "12-day-complete-private-tour-of-morocco",
       "name": "12-Day Complete Private Tour of Morocco",
-      "seoTitle": "12-Day Complete Private Tour of Morocco",
+      "seoTitle": "12-Day Private Morocco Tour from Marrakech",
       "description": "Complete 12-day private tour of Morocco: Asilah, Chefchaouen, Fez, the desert, kasbahs, Marrakech and Essaouira. A choice of accommodation.",
       "summary": "Twelve days with everything: the Atlantic coast, Asilah and Chefchaouen, Fez, the desert, the kasbahs, Marrakech with a guide and Essaouira.",
       "imageAlt": "Stall of colourful spices in a Moroccan souk",
@@ -193,12 +209,27 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "h1": "12-Day Private Morocco Tour from Marrakech",
+      "faq": [
+        {
+          "q": "What can you see in Morocco in 12 days?",
+          "a": "In 12 days this private tour covers Casablanca, Rabat, Asilah, Chefchaouen, Volubilis, Fez, the Merzouga desert, the Todra Gorges, Ait Ben Haddou, Marrakech and Essaouira."
+        },
+        {
+          "q": "Can this private tour be customised?",
+          "a": "Yes. The itinerary is an example: we can change the length, the accommodation and the activities. Tell us your dates and how many of you are travelling, and we will send you a proposal."
+        },
+        {
+          "q": "What accommodation is included?",
+          "a": "There are 11 nights: ten in riads and one in a haima (Berber tent) at the desert camp. You choose the category: standard, charming, superior or luxury."
+        }
       ]
     },
     "de": {
       "slug": "marokko-komplett-als-privatreise-12-tage",
       "name": "Marokko komplett als Privatreise – 12 Tage",
-      "seoTitle": "Marokko komplett als Privatreise – 12 Tage",
+      "seoTitle": "Marokko-Privatreise: 12 Tage ab Marrakesch",
       "description": "Marokko komplett als 12-tägige Privatreise: Asilah, Chefchaouen, Fès, Wüste, Kasbahs, Marrakesch und Essaouira. Unterkunft nach Wahl.",
       "summary": "Zwölf Tage mit allem: Atlantikküste, Asilah und Chefchaouen, Fès, die Wüste, die Kasbahs, Marrakesch mit Führung und Essaouira.",
       "imageAlt": "Marktstand mit bunten Gewürzen in einem marokkanischen Souk",
@@ -287,12 +318,27 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "h1": "Marokko-Privatreise: 12 Tage ab Marrakesch",
+      "faq": [
+        {
+          "q": "Was kann man in 12 Tagen in Marokko sehen?",
+          "a": "In 12 Tagen führt diese Privatreise nach Casablanca, Rabat, Asilah, Chefchaouen, Volubilis, Fès, in die Wüste von Merzouga, zur Todra-Schlucht, nach Ait Ben Haddou, Marrakesch und Essaouira."
+        },
+        {
+          "q": "Kann man diese Privatreise anpassen?",
+          "a": "Ja. Die Route ist ein Beispiel: Dauer, Unterkunft und Aktivitäten lassen sich ändern. Nennen Sie uns Ihre Reisedaten und die Anzahl der Reisenden, und wir schicken Ihnen einen Vorschlag."
+        },
+        {
+          "q": "Welche Unterkünfte sind enthalten?",
+          "a": "Es sind 11 Nächte: zehn in Riads und eine in der Haima (Berberzelt) im Wüstencamp. Sie wählen die Kategorie: Standard, mit Charme, Superior oder Luxus."
+        }
       ]
     },
     "fr": {
       "slug": "circuit-prive-complet-du-maroc-en-12-jours",
       "name": "Circuit privé complet du Maroc en 12 jours",
-      "seoTitle": "Circuit privé complet du Maroc en 12 jours",
+      "seoTitle": "Circuit privé au Maroc en 12 jours depuis Marrakech",
       "description": "Circuit privé complet de 12 jours au Maroc : Asilah, Chefchaouen, Fès, désert, kasbahs, Marrakech et Essaouira. Hébergement au choix.",
       "summary": "Douze jours pour tout voir : côte atlantique, Asilah et Chefchaouen, Fès, le désert, les kasbahs, Marrakech avec guide et Essaouira.",
       "imageAlt": "Étal d’épices colorées dans un souk du Maroc",
@@ -381,6 +427,21 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "h1": "Circuit privé au Maroc en 12 jours depuis Marrakech",
+      "faq": [
+        {
+          "q": "Que voir au Maroc en 12 jours ?",
+          "a": "En 12 jours, ce circuit privé passe par Casablanca, Rabat, Asilah, Chefchaouen, Volubilis, Fès, le désert de Merzouga, les gorges du Todra, Aït Ben Haddou, Marrakech et Essaouira."
+        },
+        {
+          "q": "Peut-on personnaliser ce circuit privé ?",
+          "a": "Oui. L’itinéraire est un exemple : nous pouvons adapter la durée, l’hébergement et les activités. Indiquez-nous vos dates et le nombre de voyageurs, et nous vous enverrons une proposition."
+        },
+        {
+          "q": "Quel hébergement est compris ?",
+          "a": "Le circuit compte 11 nuits : dix en riad et une en haima (tente berbère) au camp du désert. Vous choisissez la catégorie : standard, de charme, supérieure ou luxe."
+        }
       ]
     }
   }

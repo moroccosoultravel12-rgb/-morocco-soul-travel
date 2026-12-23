@@ -1,7 +1,7 @@
 {
   "id": "merzouga-5",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "fez-marrakech-5",
@@ -65,7 +65,23 @@
         "Propinas",
         "Seguro de viaje"
       ],
-      "note": "Opcional: añadir alojamiento en Marrakech con traslados incluidos."
+      "note": "Opcional: añadir alojamiento en Marrakech con traslados incluidos.",
+      "seoTitle": "Marrakech a Merzouga en 5 días, ida y vuelta",
+      "h1": "Marrakech a Merzouga en 5 días, ida y vuelta",
+      "faq": [
+        {
+          "q": "¿Por qué ir a Merzouga en 5 días y no en 3?",
+          "a": "Con 5 días tienes dos noches en Merzouga, una en el campamento y otra en un riad, y un día entero para recorrer Erg Chebbi en 4×4, visitar a los nómadas y escuchar música gnawa en Khamlia. En el tour de 3 días se pasa una sola noche en el desierto."
+        },
+        {
+          "q": "¿Dónde se duerme en este tour?",
+          "a": "Son cuatro noches: riad en Ouarzazate, haima en el campamento de Merzouga, riad en Merzouga y riad en el Valle del Dades. Todas incluyen cena y desayuno."
+        },
+        {
+          "q": "¿Se vuelve a Marrakech por el mismo camino?",
+          "a": "No del todo. A la ida se pasa por el Valle del Draa y Alnif, y a la vuelta por las gargantas del Todra, el Valle del Dades y Skoura. El tramo entre Ouarzazate y Marrakech, por el Alto Atlas, se hace dos veces."
+        }
+      ]
     },
     "en": {
       "slug": "5-day-marrakech-to-merzouga-round-trip",
@@ -125,7 +141,21 @@
         "Tips",
         "Travel insurance"
       ],
-      "note": "Optional: add accommodation in Marrakech with transfers included."
+      "note": "Optional: add accommodation in Marrakech with transfers included.",
+      "faq": [
+        {
+          "q": "Why visit Merzouga in 5 days instead of 3?",
+          "a": "With 5 days you have two nights in Merzouga, one at the desert camp and one in a riad, and a full day to drive around Erg Chebbi by 4×4, visit nomads and hear Gnawa music in Khamlia. The 3-day tour has one night in the desert."
+        },
+        {
+          "q": "Where do you sleep on this tour?",
+          "a": "There are four nights: a riad in Ouarzazate, a haima (Berber tent) at the Merzouga camp, a riad in Merzouga and a riad in the Dades Valley. All include dinner and breakfast."
+        },
+        {
+          "q": "Do you return to Marrakech by the same road?",
+          "a": "Not entirely. You go out through the Draa Valley and Alnif, and come back through the Todra Gorges, the Dades Valley and Skoura. Only the stretch over the High Atlas between Ouarzazate and Marrakech is driven twice."
+        }
+      ]
     },
     "de": {
       "slug": "marrakesch-merzouga-und-zurueck-5-tage",
@@ -185,7 +215,21 @@
         "Trinkgelder",
         "Reiseversicherung"
       ],
-      "note": "Optional: zusätzliche Übernachtung in Marrakesch inklusive Transfers."
+      "note": "Optional: zusätzliche Übernachtung in Marrakesch inklusive Transfers.",
+      "faq": [
+        {
+          "q": "Warum 5 statt 3 Tage für Merzouga?",
+          "a": "In 5 Tagen haben Sie zwei Nächte in Merzouga, eine im Wüstencamp und eine im Riad, und einen ganzen Tag, um den Erg Chebbi im 4×4 zu umrunden, Nomaden zu besuchen und in Khamlia Gnawa-Musik zu hören. Bei der 3-tägigen Tour verbringen Sie eine Nacht in der Wüste."
+        },
+        {
+          "q": "Wo übernachtet man auf dieser Tour?",
+          "a": "Es sind vier Nächte: im Riad in Ouarzazate, in der Haima (Berberzelt) im Camp von Merzouga, im Riad in Merzouga und im Riad im Dades-Tal. Abendessen und Frühstück sind jeweils enthalten."
+        },
+        {
+          "q": "Fährt man auf demselben Weg nach Marrakesch zurück?",
+          "a": "Nicht ganz. Die Hinfahrt führt durch das Draa-Tal und Alnif, die Rückfahrt durch die Todra-Schlucht, das Dades-Tal und Skoura. Nur die Strecke über den Hohen Atlas zwischen Ouarzazate und Marrakesch fahren Sie zweimal."
+        }
+      ]
     },
     "fr": {
       "slug": "aller-retour-marrakech-merzouga-en-5-jours",
@@ -245,7 +289,21 @@
         "Pourboires",
         "Assurance voyage"
       ],
-      "note": "En option : hébergement à Marrakech, transferts inclus."
+      "note": "En option : hébergement à Marrakech, transferts inclus.",
+      "faq": [
+        {
+          "q": "Pourquoi visiter Merzouga en 5 jours plutôt qu’en 3 ?",
+          "a": "En 5 jours, vous passez deux nuits à Merzouga, une au camp du désert et une en riad, avec une journée entière pour faire le tour de l’Erg Chebbi en 4×4, rencontrer des nomades et écouter la musique gnaoua à Khamlia. Le circuit de 3 jours comprend une seule nuit dans le désert."
+        },
+        {
+          "q": "Où dort-on pendant ce circuit ?",
+          "a": "Le circuit compte quatre nuits : riad à Ouarzazate, haima (tente berbère) au camp de Merzouga, riad à Merzouga et riad dans la vallée du Dadès. Le dîner et le petit-déjeuner sont compris chaque nuit."
+        },
+        {
+          "q": "Revient-on à Marrakech par la même route ?",
+          "a": "Pas entièrement. L’aller passe par la vallée du Drâa et Alnif, le retour par les gorges du Todra, la vallée du Dadès et Skoura. Seul le tronçon entre Ouarzazate et Marrakech, à travers le Haut Atlas, est parcouru deux fois."
+        }
+      ]
     }
   }
 }

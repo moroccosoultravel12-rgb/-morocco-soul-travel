@@ -1,7 +1,7 @@
 {
   "id": "sahara-8",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "marrakech-fez-4",
@@ -11,7 +11,7 @@
     "es": {
       "slug": "desierto-del-sahara-y-essaouira-desde-marrakech",
       "name": "Desierto del Sahara y Essaouira desde Marrakech",
-      "seoTitle": "Desierto del Sahara y Essaouira desde Marrakech",
+      "seoTitle": "Sahara y Essaouira desde Marrakech en 8 días",
       "description": "8 días desde Marrakech al Sahara y Essaouira: desierto de Merzouga, kasbah de Telouet y costa atlántica. Tour privado con guía local.",
       "summary": "Ocho días que combinan lo mejor del sur: el desierto de Merzouga, la ruta de las kasbahs y la costa atlántica en Essaouira.",
       "imageAlt": "Puesta de sol sobre las dunas entre palmeras",
@@ -82,6 +82,21 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "h1": "Sahara y Essaouira desde Marrakech en 8 días",
+      "faq": [
+        {
+          "q": "¿Se puede combinar el desierto con Essaouira en 8 días?",
+          "a": "Sí. Este tour va de Marrakech al desierto de Merzouga y termina en la costa atlántica, con una noche en Essaouira y un día libre en su medina antes de volver a Marrakech."
+        },
+        {
+          "q": "¿Cuántas noches se pasan en Merzouga?",
+          "a": "Dos: una en una haima en el campamento, entre las dunas, y otra en un riad en Merzouga. Entre las dos hay un día para recorrer Erg Chebbi en 4×4, con el oasis de Tissardmin y Khamlia."
+        },
+        {
+          "q": "¿Están incluidos los traslados al aeropuerto?",
+          "a": "Sí. Te recogemos en el aeropuerto de Marrakech el primer día y te llevamos de vuelta el octavo, según la hora de tu vuelo. Los vuelos no están incluidos."
+        }
       ]
     },
     "en": {
@@ -158,6 +173,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "Can you combine the Sahara and Essaouira in 8 days?",
+          "a": "Yes. This tour goes from Marrakech to the Merzouga desert and finishes on the Atlantic coast, with a night in Essaouira and free time in its medina before you return to Marrakech."
+        },
+        {
+          "q": "How many nights do you spend in Merzouga?",
+          "a": "Two: one in a haima (Berber tent) at the camp in the dunes and one in a riad in Merzouga. In between there is a day to drive around Erg Chebbi by 4×4, with the Tissardmin oasis and Khamlia."
+        },
+        {
+          "q": "Are airport transfers included?",
+          "a": "Yes. We meet you at Marrakech airport on day 1 and take you back on day 8, according to your flight time. Flights are not included."
+        }
       ]
     },
     "de": {
@@ -234,6 +263,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Lassen sich Sahara und Essaouira in 8 Tagen verbinden?",
+          "a": "Ja. Die Tour führt von Marrakesch in die Wüste von Merzouga und endet an der Atlantikküste, mit einer Nacht in Essaouira und freier Zeit in der Medina, bevor es nach Marrakesch zurückgeht."
+        },
+        {
+          "q": "Wie viele Nächte verbringt man in Merzouga?",
+          "a": "Zwei: eine in der Haima (Berberzelt) im Camp in den Dünen und eine im Riad in Merzouga. Dazwischen liegt ein Tag, um den Erg Chebbi im 4×4 zu umrunden, mit der Oase Tissardmin und Khamlia."
+        },
+        {
+          "q": "Sind Flughafentransfers enthalten?",
+          "a": "Ja. Wir holen Sie am ersten Tag am Flughafen Marrakesch ab und bringen Sie am achten Tag passend zu Ihrem Flug zurück. Flüge sind nicht enthalten."
+        }
       ]
     },
     "fr": {
@@ -310,6 +353,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Peut-on combiner le Sahara et Essaouira en 8 jours ?",
+          "a": "Oui. Ce circuit va de Marrakech au désert de Merzouga et se termine sur la côte atlantique, avec une nuit à Essaouira et du temps libre dans la médina avant le retour à Marrakech."
+        },
+        {
+          "q": "Combien de nuits passe-t-on à Merzouga ?",
+          "a": "Deux : une en haima (tente berbère) au camp dans les dunes et une en riad à Merzouga. Entre les deux, une journée est consacrée au tour de l’Erg Chebbi en 4×4, avec l’oasis de Tissardmin et Khamlia."
+        },
+        {
+          "q": "Les transferts à l’aéroport sont-ils compris ?",
+          "a": "Oui. Nous vous accueillons à l’aéroport de Marrakech le premier jour et vous y reconduisons le huitième, selon l’heure de votre vol. Les vols ne sont pas compris."
+        }
       ]
     }
   }

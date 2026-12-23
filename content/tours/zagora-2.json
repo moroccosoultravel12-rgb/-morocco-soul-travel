@@ -1,7 +1,7 @@
 {
   "id": "zagora-2",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "merzouga-5",
     "marrakech-fez-4",
@@ -50,6 +50,22 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "seoTitle": "Tour de 2 días de Marrakech al desierto de Zagora",
+      "h1": "Tour de 2 días de Marrakech al desierto de Zagora",
+      "faq": [
+        {
+          "q": "¿Zagora o Merzouga: qué desierto elegir desde Marrakech?",
+          "a": "Zagora es la opción si solo tienes dos días. Para ver las grandes dunas de Erg Chebbi, en Merzouga, necesitas al menos tres días desde Marrakech: tenemos un tour de 3 días y otro de 5."
+        },
+        {
+          "q": "¿Dónde se duerme en el tour de 2 días a Zagora?",
+          "a": "En una haima (tienda bereber) en el campamento de Zagora, al que se llega en dromedario. La cena, el desayuno y la música bereber en directo están incluidos."
+        },
+        {
+          "q": "¿Se visita Ait Ben Haddou de camino a Zagora?",
+          "a": "Sí. El primer día se cruza el Alto Atlas y se visita la kasbah de Ait Ben Haddou, Patrimonio de la Humanidad. El segundo día se vuelve por Ouarzazate, con visita opcional a la kasbah de Taourirt o a los estudios de cine."
+        }
       ]
     },
     "en": {
@@ -94,12 +110,28 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "seoTitle": "2-Day Desert Tour from Marrakech to Zagora",
+      "h1": "2-Day Desert Tour from Marrakech to Zagora",
+      "faq": [
+        {
+          "q": "Zagora or Merzouga: which desert should I choose from Marrakech?",
+          "a": "Choose Zagora if you only have two days. To see the large Erg Chebbi dunes in Merzouga you need at least three days from Marrakech: we have a 3-day and a 5-day tour."
+        },
+        {
+          "q": "Where do you sleep on the 2-day Zagora tour?",
+          "a": "In a haima (Berber tent) at the camp in Zagora, which you reach by dromedary. Dinner, breakfast and live Berber music are included."
+        },
+        {
+          "q": "Do you visit Ait Ben Haddou on the way to Zagora?",
+          "a": "Yes. On day 1 you cross the High Atlas and visit the kasbah of Ait Ben Haddou, a World Heritage Site. On day 2 you return via Ouarzazate, where Taourirt Kasbah or the film studios are optional visits."
+        }
       ]
     },
     "de": {
       "slug": "marrakesch-in-die-wueste-zagora-2-tage",
       "name": "Marrakesch in die Wüste Zagora – 2 Tage",
-      "seoTitle": "Marrakesch in die Wüste Zagora – 2 Tage",
+      "seoTitle": "2 Tage Wüstentour von Marrakesch nach Zagora",
       "description": "2-Tages-Ausflug ab Marrakesch in die Wüste Zagora: Ait Ben Haddou, Dromedartour und Nacht im Zelt. Privattour mit lokaler Reiseleitung.",
       "summary": "Der kürzeste Ausflug in die Wüste: Hoher Atlas, Ait Ben Haddou und eine Nacht in der Haima (Berberzelt) in den Dünen von Zagora.",
       "imageAlt": "Schatten einer Dromedarkarawane auf den Dünen bei Sonnenuntergang",
@@ -139,12 +171,27 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "h1": "2 Tage Wüstentour von Marrakesch nach Zagora",
+      "faq": [
+        {
+          "q": "Zagora oder Merzouga: Welche Wüste ab Marrakesch?",
+          "a": "Zagora passt, wenn Sie nur zwei Tage Zeit haben. Für die großen Dünen des Erg Chebbi in Merzouga brauchen Sie ab Marrakesch mindestens drei Tage: Wir bieten eine 3-tägige und eine 5-tägige Tour an."
+        },
+        {
+          "q": "Wo übernachtet man bei der 2-tägigen Tour nach Zagora?",
+          "a": "In einer Haima (Berberzelt) im Camp in Zagora, das Sie auf dem Dromedar erreichen. Abendessen, Frühstück und Live-Berbermusik sind enthalten."
+        },
+        {
+          "q": "Besucht man auf dem Weg nach Zagora Ait Ben Haddou?",
+          "a": "Ja. Am ersten Tag überqueren Sie den Hohen Atlas und besuchen die Kasbah von Ait Ben Haddou, die zum Weltkulturerbe gehört. Am zweiten Tag geht es über Ouarzazate zurück, wahlweise mit Besuch der Kasbah Taourirt oder der Filmstudios."
+        }
       ]
     },
     "fr": {
       "slug": "de-marrakech-au-desert-de-zagora-en-2-jours",
       "name": "De Marrakech au désert de Zagora en 2 jours",
-      "seoTitle": "De Marrakech au désert de Zagora en 2 jours",
+      "seoTitle": "Excursion de 2 jours de Marrakech au désert de Zagora",
       "description": "Escapade de 2 jours de Marrakech au désert de Zagora : Aït Ben Haddou, balade en dromadaire et nuit en haima. Circuit privé avec guide local.",
       "summary": "L’escapade la plus courte vers le désert : Haut Atlas, Aït Ben Haddou et une nuit en haima (tente berbère) dans les dunes de Zagora.",
       "imageAlt": "Ombres d’une caravane de dromadaires sur les dunes au coucher du soleil",
@@ -184,6 +231,21 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "h1": "Excursion de 2 jours de Marrakech au désert de Zagora",
+      "faq": [
+        {
+          "q": "Zagora ou Merzouga : quel désert choisir depuis Marrakech ?",
+          "a": "Choisissez Zagora si vous n’avez que deux jours. Pour voir les grandes dunes de l’Erg Chebbi, à Merzouga, il faut au moins trois jours depuis Marrakech : nous proposons un circuit de 3 jours et un autre de 5 jours."
+        },
+        {
+          "q": "Où dort-on pendant l’excursion de 2 jours à Zagora ?",
+          "a": "En haima (tente berbère) au camp de Zagora, où l’on arrive à dos de dromadaire. Le dîner, le petit-déjeuner et la musique berbère sont compris."
+        },
+        {
+          "q": "Visite-t-on Aït Ben Haddou sur la route de Zagora ?",
+          "a": "Oui. Le premier jour, vous traversez le Haut Atlas et visitez la kasbah d’Aït Ben Haddou, classée au patrimoine mondial. Le deuxième jour, le retour passe par Ouarzazate, avec la visite facultative de la kasbah de Taourirt ou des studios de cinéma."
+        }
       ]
     }
   }

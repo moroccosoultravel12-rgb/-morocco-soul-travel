@@ -1,7 +1,7 @@
 {
   "id": "marrakech-10",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "tanger-6",
@@ -91,12 +91,28 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "seoTitle": "Gran tour de Marruecos en 10 días desde Marrakech",
+      "h1": "Gran tour de Marruecos en 10 días desde Marrakech",
+      "faq": [
+        {
+          "q": "¿Son suficientes 10 días para recorrer Marruecos?",
+          "a": "Sí, para ver lo principal. En 10 días este tour visita Casablanca, Rabat, Chefchaouen, Fez, el desierto de Merzouga, las gargantas del Todra y Ait Ben Haddou. Si también quieres ver Asilah y Essaouira, tenemos un tour de 12 días."
+        },
+        {
+          "q": "¿El tour empieza y termina en Marrakech?",
+          "a": "Sí. Es un circuito desde Marrakech, con recogida en el aeropuerto el primer día y traslado al aeropuerto el último."
+        },
+        {
+          "q": "¿Cuántas noches se duerme en el desierto?",
+          "a": "Una noche en una haima en el campamento de Merzouga, a la que se llega en dromedario, y la siguiente en un riad en Merzouga, después de un día en 4×4 alrededor de Erg Chebbi."
+        }
       ]
     },
     "en": {
       "slug": "10-day-grand-morocco-desert-tour-from-marrakech",
       "name": "10-Day Grand Morocco Desert Tour from Marrakech",
-      "seoTitle": "10-Day Grand Morocco Desert Tour from Marrakech",
+      "seoTitle": "10-Day Morocco Desert Tour from Marrakech",
       "description": "10-day grand tour of Morocco from Marrakech: Rabat, Chefchaouen, Fez, the Merzouga desert and the road of the kasbahs. Local guide.",
       "summary": "Ten days to circle the country: Casablanca, Rabat, Chefchaouen, Fez, the Middle Atlas, the desert and a return by the kasbahs to Marrakech.",
       "imageAlt": "White and blue houses of Chefchaouen at the foot of the Rif Mountains",
@@ -177,6 +193,21 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "h1": "10-Day Morocco Desert Tour from Marrakech",
+      "faq": [
+        {
+          "q": "Is 10 days enough to see Morocco?",
+          "a": "Yes, for the main highlights. In 10 days this tour visits Casablanca, Rabat, Chefchaouen, Fez, the Merzouga desert, the Todra Gorges and Ait Ben Haddou. If you also want Asilah and Essaouira, we have a 12-day tour."
+        },
+        {
+          "q": "Does the tour start and end in Marrakech?",
+          "a": "Yes. It is a loop from Marrakech, with airport pick-up on the first day and a transfer to the airport on the last."
+        },
+        {
+          "q": "How many nights do you spend in the desert?",
+          "a": "One night in a haima (Berber tent) at the Merzouga camp, with a dromedary ride through the dunes, and the next in a riad in Merzouga after a day by 4×4 around Erg Chebbi."
+        }
       ]
     },
     "de": {
@@ -264,6 +295,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Reichen 10 Tage für eine Marokko-Rundreise?",
+          "a": "Ja, für die wichtigsten Orte. In 10 Tagen besuchen Sie Casablanca, Rabat, Chefchaouen, Fès, die Wüste von Merzouga, die Todra-Schlucht und Ait Ben Haddou. Wenn Sie auch Asilah und Essaouira sehen möchten, bieten wir eine 12-tägige Tour an."
+        },
+        {
+          "q": "Beginnt und endet die Tour in Marrakesch?",
+          "a": "Ja. Es ist eine Rundreise ab Marrakesch, mit Abholung am Flughafen am ersten Tag und Transfer zum Flughafen am letzten."
+        },
+        {
+          "q": "Wie viele Nächte verbringt man in der Wüste?",
+          "a": "Eine Nacht in der Haima (Berberzelt) im Camp von Merzouga, mit einem Dromedarritt durch die Dünen, und die nächste im Riad in Merzouga, nach einem Tag im 4×4 rund um den Erg Chebbi."
+        }
       ]
     },
     "fr": {
@@ -351,6 +396,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "10 jours suffisent-ils pour visiter le Maroc ?",
+          "a": "Oui, pour l’essentiel. En 10 jours, ce circuit passe par Casablanca, Rabat, Chefchaouen, Fès, le désert de Merzouga, les gorges du Todra et Aït Ben Haddou. Pour voir aussi Asilah et Essaouira, nous proposons un circuit de 12 jours."
+        },
+        {
+          "q": "Le circuit commence-t-il et se termine-t-il à Marrakech ?",
+          "a": "Oui. C’est une boucle au départ de Marrakech, avec accueil à l’aéroport le premier jour et transfert à l’aéroport le dernier."
+        },
+        {
+          "q": "Combien de nuits passe-t-on dans le désert ?",
+          "a": "Une nuit en haima (tente berbère) au camp de Merzouga, avec une balade à dos de dromadaire dans les dunes, puis la suivante en riad à Merzouga, après une journée en 4×4 autour de l’Erg Chebbi."
+        }
       ]
     }
   }

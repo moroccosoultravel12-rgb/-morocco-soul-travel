@@ -1,7 +1,7 @@
 {
   "id": "exc-merzouga-2",
   "group": "excursiones",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "exc-ait-ben-haddou",
     "merzouga-3",
@@ -42,6 +42,22 @@
         "Bebidas",
         "Propinas",
         "Gastos personales"
+      ],
+      "seoTitle": "Noche en el desierto de Merzouga: excursión de 2 días",
+      "h1": "Noche en el desierto de Merzouga: excursión de 2 días",
+      "faq": [
+        {
+          "q": "¿Qué incluye una noche en el desierto de Merzouga?",
+          "a": "El traslado en 4×4 de ida y vuelta desde tu alojamiento en Merzouga, la noche en una haima en el campamento, la cena, el desayuno y la música bereber en directo."
+        },
+        {
+          "q": "¿Esta excursión sale de Marrakech o de Fez?",
+          "a": "No, sale de Merzouga y es para viajeros que ya están allí. Desde Marrakech tenemos un tour de 3 días y desde Fez uno de 2 días, los dos con noche en el desierto."
+        },
+        {
+          "q": "¿Se ven la puesta y la salida del sol en las dunas?",
+          "a": "Sí. Por la tarde hay una parada para ver la puesta de sol y a la mañana siguiente se ve amanecer sobre las dunas antes del desayuno."
+        }
       ]
     },
     "en": {
@@ -78,6 +94,22 @@
         "Drinks",
         "Tips",
         "Personal expenses"
+      ],
+      "seoTitle": "Overnight in the Merzouga Desert: 1 Night in a Dune Camp",
+      "h1": "Overnight in the Merzouga Desert: 1 Night in a Dune Camp",
+      "faq": [
+        {
+          "q": "What does 1 night in the Merzouga desert include?",
+          "a": "Return 4×4 transfers from your accommodation in Merzouga, the night in a haima (Berber tent) at the camp, dinner, breakfast and live Berber music."
+        },
+        {
+          "q": "Does this excursion leave from Marrakech or Fez?",
+          "a": "No, it leaves from Merzouga and is for travellers who are already there. From Marrakech we have a 3-day tour and from Fez a 2-day tour, both with a night in the desert."
+        },
+        {
+          "q": "Do you see the sunset and sunrise over the dunes?",
+          "a": "Yes. There is a stop for the sunset in the afternoon, and the next morning you can watch the sunrise over the dunes before breakfast."
+        }
       ]
     },
     "de": {
@@ -116,6 +148,20 @@
         "Getränke",
         "Trinkgelder",
         "Persönliche Ausgaben"
+      ],
+      "faq": [
+        {
+          "q": "Was ist bei einer Nacht in der Wüste von Merzouga enthalten?",
+          "a": "Hin- und Rückfahrt im 4×4 ab Ihrer Unterkunft in Merzouga, die Nacht in einer Haima (Berberzelt) im Camp, Abendessen, Frühstück und Live-Berbermusik."
+        },
+        {
+          "q": "Startet dieser Ausflug in Marrakesch oder Fès?",
+          "a": "Nein, er startet in Merzouga und richtet sich an Reisende, die schon dort sind. Ab Marrakesch bieten wir eine 3-tägige und ab Fès eine 2-tägige Tour an, beide mit einer Nacht in der Wüste."
+        },
+        {
+          "q": "Sieht man Sonnenuntergang und Sonnenaufgang über den Dünen?",
+          "a": "Ja. Am Nachmittag gibt es einen Halt zum Sonnenuntergang, und am nächsten Morgen können Sie vor dem Frühstück den Sonnenaufgang über den Dünen sehen."
+        }
       ]
     },
     "fr": {
@@ -154,6 +200,20 @@
         "Boissons",
         "Pourboires",
         "Dépenses personnelles"
+      ],
+      "faq": [
+        {
+          "q": "Que comprend une nuit dans le désert de Merzouga ?",
+          "a": "Le transfert aller-retour en 4×4 depuis votre hébergement à Merzouga, la nuit en haima (tente berbère) au camp, le dîner, le petit-déjeuner et la musique berbère."
+        },
+        {
+          "q": "Cette excursion part-elle de Marrakech ou de Fès ?",
+          "a": "Non, elle part de Merzouga et s’adresse aux voyageurs déjà sur place. Depuis Marrakech, nous proposons un circuit de 3 jours, et depuis Fès un circuit de 2 jours, tous deux avec une nuit dans le désert."
+        },
+        {
+          "q": "Voit-on le coucher et le lever du soleil sur les dunes ?",
+          "a": "Oui. Un arrêt est prévu l’après-midi pour le coucher du soleil, et le lendemain matin vous pouvez voir le soleil se lever sur les dunes avant le petit-déjeuner."
+        }
       ]
     }
   }

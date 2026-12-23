@@ -1,7 +1,7 @@
 {
   "id": "fez-merzouga-2",
   "group": "fez",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "imperiales-fez-6",
     "fez-marrakech-5",
@@ -51,7 +51,23 @@
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
       ],
-      "note": "Opción de 3 días: añadimos un día de regreso más cómodo con excursión a las Gargantas del Todra."
+      "note": "Opción de 3 días: añadimos un día de regreso más cómodo con excursión a las Gargantas del Todra.",
+      "seoTitle": "Tour de 2 días de Fez al desierto de Merzouga",
+      "h1": "Tour de 2 días de Fez al desierto de Merzouga",
+      "faq": [
+        {
+          "q": "¿Se puede ir de Fez a Merzouga y volver en 2 días?",
+          "a": "Sí. El primer día se sale temprano de Fez y se llega a Merzouga para el paseo en dromedario y la noche en el campamento. El segundo día se vuelve a Fez. Son dos días con bastante carretera."
+        },
+        {
+          "q": "¿Se puede hacer en 3 días?",
+          "a": "Sí. Hay una opción de 3 días, con una vuelta más tranquila y una excursión a las gargantas del Todra."
+        },
+        {
+          "q": "¿Qué se ve por el camino entre Fez y Merzouga?",
+          "a": "Ifrane, los bosques de cedros con macacos cerca de Azrou, Midelt y el Valle del Ziz, antes de llegar a las dunas de Merzouga."
+        }
+      ]
     },
     "en": {
       "slug": "2-day-fez-to-merzouga-desert-tour",
@@ -96,7 +112,23 @@
         "Travel insurance",
         "Anything not listed under Includes"
       ],
-      "note": "3-day option: we add a more relaxed return day with an excursion to the Todra Gorges."
+      "note": "3-day option: we add a more relaxed return day with an excursion to the Todra Gorges.",
+      "seoTitle": "2-Day Desert Tour from Fez to Merzouga and Back",
+      "h1": "2-Day Desert Tour from Fez to Merzouga and Back",
+      "faq": [
+        {
+          "q": "Can you go from Fez to Merzouga and back in 2 days?",
+          "a": "Yes. On day 1 you leave Fez early and reach Merzouga for the dromedary ride and a night at the camp. On day 2 you return to Fez. Expect a good deal of driving on both days."
+        },
+        {
+          "q": "Can I do it in 3 days instead?",
+          "a": "Yes. There is a 3-day option with a more relaxed return and an excursion to the Todra Gorges."
+        },
+        {
+          "q": "What do you see on the road from Fez to Merzouga?",
+          "a": "Ifrane, the cedar forests with their Barbary macaques near Azrou, Midelt and the Ziz Valley, before you reach the Merzouga dunes."
+        }
+      ]
     },
     "de": {
       "slug": "fes-in-die-wueste-merzouga-2-tage",
@@ -141,12 +173,28 @@
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
       ],
-      "note": "Variante mit 3 Tagen: Wir fügen einen entspannteren Rückreisetag mit Ausflug zur Todra-Schlucht hinzu."
+      "note": "Variante mit 3 Tagen: Wir fügen einen entspannteren Rückreisetag mit Ausflug zur Todra-Schlucht hinzu.",
+      "seoTitle": "2 Tage Wüstentour von Fès nach Merzouga",
+      "h1": "2 Tage Wüstentour von Fès nach Merzouga",
+      "faq": [
+        {
+          "q": "Kann man in 2 Tagen von Fès nach Merzouga und zurück?",
+          "a": "Ja. Am ersten Tag brechen Sie früh in Fès auf und erreichen Merzouga für den Dromedarritt und die Nacht im Camp. Am zweiten Tag geht es zurück nach Fès. Rechnen Sie an beiden Tagen mit viel Fahrzeit."
+        },
+        {
+          "q": "Geht die Tour auch in 3 Tagen?",
+          "a": "Ja. Es gibt eine 3-tägige Variante mit entspannterer Rückfahrt und einem Ausflug zur Todra-Schlucht."
+        },
+        {
+          "q": "Was sieht man zwischen Fès und Merzouga?",
+          "a": "Ifrane, die Zedernwälder mit Berberaffen bei Azrou, Midelt und das Ziz-Tal, bevor Sie die Dünen von Merzouga erreichen."
+        }
+      ]
     },
     "fr": {
       "slug": "de-fes-au-desert-de-merzouga-en-2-jours",
       "name": "De Fès au désert de Merzouga en 2 jours",
-      "seoTitle": "De Fès au désert de Merzouga en 2 jours",
+      "seoTitle": "Excursion de 2 jours de Fès au désert de Merzouga",
       "description": "2 jours de Fès à Merzouga par le Moyen Atlas et la vallée du Ziz, avec nuit en haima, caravane de dromadaires et musique berbère.",
       "summary": "Deux jours intenses depuis Fès : Moyen Atlas, vallée du Ziz et une nuit dans les dunes de Merzouga.",
       "imageAlt": "Camp de luxe dans le désert avec lanternes et tapis rouge sous un ciel étoilé",
@@ -187,7 +235,22 @@
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
       ],
-      "note": "Option en 3 jours : nous ajoutons une journée de retour plus confortable, avec une excursion aux gorges du Todra."
+      "note": "Option en 3 jours : nous ajoutons une journée de retour plus confortable, avec une excursion aux gorges du Todra.",
+      "h1": "Excursion de 2 jours de Fès au désert de Merzouga",
+      "faq": [
+        {
+          "q": "Peut-on faire Fès – Merzouga aller-retour en 2 jours ?",
+          "a": "Oui. Le premier jour, vous partez tôt de Fès et arrivez à Merzouga pour la balade à dos de dromadaire et la nuit au camp. Le deuxième jour, vous rentrez à Fès. Prévoyez pas mal de route les deux jours."
+        },
+        {
+          "q": "Peut-on le faire en 3 jours ?",
+          "a": "Oui. Il existe une option de 3 jours, avec un retour plus tranquille et une excursion aux gorges du Todra."
+        },
+        {
+          "q": "Que voit-on sur la route entre Fès et Merzouga ?",
+          "a": "Ifrane, les forêts de cèdres et leurs macaques près d’Azrou, Midelt et la vallée du Ziz, avant d’arriver aux dunes de Merzouga."
+        }
+      ]
     }
   }
 }
