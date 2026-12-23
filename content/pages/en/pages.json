@@ -15,8 +15,8 @@
     "path": "/en/day-trips-from-marrakech/",
     "title": "Day Trips from Marrakech: Essaouira, Ourika and More",
     "description": "Private day trips from Marrakech with a local guide: Essaouira, the Ourika Valley, Ait Ben Haddou and Ouarzazate, or a night in the Merzouga dunes.",
-    "ogImageAlt": "Goats up in an argan tree",
-    "lastmod": "2026-11-21"
+    "ogImageAlt": "Blue boats in the port of Essaouira, beside the fortress",
+    "lastmod": "2026-12-23"
   },
   "privacy": {
     "path": "/en/privacy/",
@@ -25,5 +25,12 @@
     "crumb": "Privacy policy for Morocco Soul Travel",
     "ogImageAlt": "Privacy · Morocco Soul Travel",
     "lastmod": "2026-11-21"
+  },
+  "solo": {
+    "path": "/en/morocco-tours-for-solo-travellers/",
+    "title": "Morocco Tours for Solo Travellers with a Local Guide",
+    "description": "Morocco solo tours with a local guide: Sahara desert, imperial cities and day trips from Marrakech, Fez, Casablanca and Tangier. Pay when we meet.",
+    "ogImageAlt": "Travellers riding camels among the Sahara dunes",
+    "lastmod": "2026-12-23"
   }
 }

@@ -15,8 +15,8 @@
     "path": "/excursiones-desde-marrakech/",
     "title": "Excursiones desde Marrakech: Essaouira, Ourika y más",
     "description": "Excursiones privadas desde Marrakech con guía local: Essaouira, el valle de Ourika, Ait Ben Haddou y Ouarzazate, o una noche en las dunas de Merzouga.",
-    "ogImageAlt": "Cabras subidas a un árbol de argán",
-    "lastmod": "2026-11-21"
+    "ogImageAlt": "Barcas azules en el puerto de Essaouira, junto a la fortaleza",
+    "lastmod": "2026-12-23"
   },
   "privacy": {
     "path": "/privacy/",
@@ -25,5 +25,12 @@
     "crumb": "Política de privacidad",
     "ogImageAlt": "Privacidad · Morocco Soul Travel",
     "lastmod": "2026-11-21"
+  },
+  "solo": {
+    "path": "/viajar-solo-a-marruecos/",
+    "title": "Viajar solo a Marruecos: tours para viajeros solos",
+    "description": "Tours por Marruecos para viajeros solos con guía local: desierto, ciudades imperiales y excursiones desde Marrakech, Fez, Casablanca y Tánger.",
+    "ogImageAlt": "Viajeros en dromedario entre las dunas del Sahara",
+    "lastmod": "2026-12-23"
   }
 }

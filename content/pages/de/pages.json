@@ -15,8 +15,8 @@
     "path": "/de/tagesausfluege-ab-marrakesch/",
     "title": "Tagesausflüge ab Marrakesch: Essaouira, Ourika und mehr",
     "description": "Private Tagesausflüge ab Marrakesch mit lokalem Guide: Essaouira, Ourika-Tal, Ait Ben Haddou und Ouarzazate oder eine Nacht in den Dünen von Merzouga.",
-    "ogImageAlt": "Ziegen auf einem Arganbaum",
-    "lastmod": "2026-11-21"
+    "ogImageAlt": "Blaue Boote im Hafen von Essaouira neben der Festung",
+    "lastmod": "2026-12-23"
   },
   "privacy": {
     "path": "/de/privacy/",
@@ -25,5 +25,12 @@
     "crumb": "Datenschutz bei Morocco Soul Travel",
     "ogImageAlt": "Datenschutz · Morocco Soul Travel",
     "lastmod": "2026-11-21"
+  },
+  "solo": {
+    "path": "/de/marokko-reisen-fuer-alleinreisende/",
+    "title": "Marokko-Reisen für Alleinreisende mit lokalem Guide",
+    "description": "Marokko allein bereisen, mit lokalem Guide: Sahara, Königsstädte und Ausflüge ab Marrakesch, Fès, Casablanca und Tanger. Zahlung erst beim Treffen.",
+    "ogImageAlt": "Reisende auf Dromedaren in den Dünen der Sahara",
+    "lastmod": "2026-12-23"
   }
 }

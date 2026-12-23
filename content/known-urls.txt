@@ -90,3 +90,7 @@
 /en/privacy/
 /de/privacy/
 /fr/privacy/
+/viajar-solo-a-marruecos/
+/en/morocco-tours-for-solo-travellers/
+/de/marokko-reisen-fuer-alleinreisende/
+/fr/voyage-solo-maroc/

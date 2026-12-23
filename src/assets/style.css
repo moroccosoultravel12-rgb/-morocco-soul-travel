@@ -387,6 +387,18 @@ section{padding:clamp(68px,9vw,128px) 0}
 /* ---------- Day trips page ---------- */
 .hub-head{padding:20px 0 64px}.hub-head h1{font-size:clamp(2.1rem,4.6vw,3.6rem);max-width:20ch}
 .hub-head .lead+.lead{margin-top:12px}.hub-head .btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.solo-why{padding:72px 0 96px}.solo-why h2,.solo-all h2{font-size:clamp(1.7rem,3vw,2.5rem)}
+.solo-why ul{margin-top:36px;display:grid;grid-template-columns:repeat(2,1fr);gap:36px clamp(32px,6vw,80px)}
+.solo-why li{border-top:1px solid var(--line);padding-top:22px}
+.solo-why h3{font-size:1.3rem}.solo-why p{margin-top:8px;color:var(--ink2)}
+.solo-all{padding:88px 0}.solo-all>.lead{margin-top:14px}
+.solo-cities{margin-top:44px;columns:2;column-gap:clamp(32px,6vw,80px)}
+.solo-cities>div{margin-bottom:44px}.solo-cities h3{font-size:1.4rem;break-after:avoid}
+.solo-cities ul{margin-top:14px}
+.solo-cities li{padding:16px 0;border-top:1px solid var(--line);break-inside:avoid}
+.solo-cities li a{font-weight:600;text-underline-offset:4px}
+.solo-cities li span{display:block;margin-top:4px;color:var(--ink2);font-size:.95rem}
+@media (max-width:760px){.solo-why{padding:48px 0 72px}.solo-why ul{grid-template-columns:1fr;gap:26px}.solo-all{padding:64px 0}.solo-cities{columns:1}}
 .hub-pick ul{margin-top:32px;max-width:860px}
 .hub-pick li{padding:20px 0;border-top:1px solid var(--line);color:var(--ink2)}
 .hub-pick li:last-child{border-bottom:1px solid var(--line)}
