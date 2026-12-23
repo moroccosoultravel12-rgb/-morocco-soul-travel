@@ -5,3 +5,11 @@
 /home /
 /home/ /
 /index.php /
+/tours/ /#tours
+/tours /#tours
+/en/tours/ /en/#tours
+/en/tours /en/#tours
+/fr/tours/ /fr/#tours
+/fr/tours /fr/#tours
+/de/tours/ /de/#tours
+/de/tours /de/#tours
