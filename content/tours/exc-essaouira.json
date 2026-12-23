@@ -1,7 +1,7 @@
 {
   "id": "exc-essaouira",
   "group": "excursiones",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "exc-ait-ben-haddou",
     "casablanca-8",
@@ -39,6 +39,24 @@
         "Comidas",
         "Entradas",
         "Propinas"
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto se tarda de Marrakech a Essaouira?",
+          "a": "El trayecto dura entre dos horas y media y tres horas por sentido, con una parada en el camino para ver las cabras en los árboles de argán. Sales de Marrakech a las 8:00 y regresas hacia las 18:00."
+        },
+        {
+          "q": "¿Qué se puede hacer en Essaouira en un día?",
+          "a": "Tienes tiempo libre para visitar la fortaleza, el puerto pesquero, la medina y la playa, en el orden que prefieras. También puedes probar marisco fresco por tu cuenta."
+        },
+        {
+          "q": "¿Es una excursión privada?",
+          "a": "Sí. Viajas en transporte privado con un guía/conductor local, que te recoge en tu hotel o riad de Marrakech."
+        },
+        {
+          "q": "¿Está incluido el almuerzo?",
+          "a": "No. Las comidas, las entradas y las propinas no están incluidas, así que eliges dónde comer en Essaouira y pagas allí."
+        }
       ]
     },
     "en": {
@@ -70,6 +88,25 @@
         "Meals",
         "Entrance fees",
         "Tips"
+      ],
+      "seoTitle": "Essaouira Day Trip from Marrakech | Private Tour",
+      "faq": [
+        {
+          "q": "How long does it take to get from Marrakech to Essaouira?",
+          "a": "The drive takes about two and a half to three hours each way, with a stop on the road to see the goats in the argan trees. You leave Marrakech at 8:00 am and are back around 6:00 pm."
+        },
+        {
+          "q": "What can you do in Essaouira in one day?",
+          "a": "You have free time to visit the fortress, the fishing port, the medina and the beach, in the order you like. You can also try fresh seafood at your own expense."
+        },
+        {
+          "q": "Is this a private day trip?",
+          "a": "Yes. You travel in private transport with a local guide/driver, who collects you from your hotel or riad in Marrakech."
+        },
+        {
+          "q": "Is lunch included?",
+          "a": "No. Meals, entrance fees and tips are not included, so you choose where to eat in Essaouira and pay there."
+        }
       ]
     },
     "de": {
@@ -103,6 +140,24 @@
         "Mahlzeiten",
         "Eintrittsgelder",
         "Trinkgelder"
+      ],
+      "faq": [
+        {
+          "q": "Wie lange dauert die Fahrt von Marrakesch nach Essaouira?",
+          "a": "Die Fahrt dauert je Strecke etwa zweieinhalb bis drei Stunden, mit einem Halt unterwegs bei den Ziegen in den Arganbäumen. Sie starten um 8:00 Uhr in Marrakesch und sind gegen 18:00 Uhr zurück."
+        },
+        {
+          "q": "Was kann man in Essaouira an einem Tag unternehmen?",
+          "a": "Sie haben freie Zeit für die Festung, den Fischerhafen, die Medina und den Strand, in der Reihenfolge, die Ihnen gefällt. Auf eigene Kosten können Sie auch frische Meeresfrüchte probieren."
+        },
+        {
+          "q": "Ist das eine private Tagestour?",
+          "a": "Ja. Sie reisen im Privattransport mit lokaler Reiseleitung bzw. Fahrer und werden an Ihrem Hotel oder Riad in Marrakesch abgeholt."
+        },
+        {
+          "q": "Ist das Mittagessen enthalten?",
+          "a": "Nein. Mahlzeiten, Eintrittsgelder und Trinkgelder sind nicht enthalten. Sie wählen in Essaouira selbst, wo Sie essen, und zahlen vor Ort."
+        }
       ]
     },
     "fr": {
@@ -136,6 +191,24 @@
         "Repas",
         "Droits d’entrée",
         "Pourboires"
+      ],
+      "faq": [
+        {
+          "q": "Combien de temps faut-il pour aller de Marrakech à Essaouira ?",
+          "a": "Le trajet dure entre deux heures et demie et trois heures dans chaque sens, avec un arrêt en route pour voir les chèvres dans les arganiers. Vous partez de Marrakech à 8 h 00 et vous revenez vers 18 h 00."
+        },
+        {
+          "q": "Que faire à Essaouira en une journée ?",
+          "a": "Vous disposez de temps libre pour visiter la forteresse, le port de pêche, la médina et la plage, dans l’ordre de votre choix. Vous pouvez aussi goûter des fruits de mer frais, à vos frais."
+        },
+        {
+          "q": "Est-ce une excursion privée ?",
+          "a": "Oui. Vous voyagez en transport privé avec un guide/chauffeur local, qui vient vous chercher à votre hôtel ou riad à Marrakech."
+        },
+        {
+          "q": "Le déjeuner est-il compris ?",
+          "a": "Non. Les repas, les droits d’entrée et les pourboires ne sont pas compris : vous choisissez où manger à Essaouira et vous payez sur place."
+        }
       ]
     }
   }

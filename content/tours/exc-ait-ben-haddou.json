@@ -1,7 +1,7 @@
 {
   "id": "exc-ait-ben-haddou",
   "group": "excursiones",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "exc-merzouga-2",
     "tanger-6",
@@ -43,6 +43,10 @@
       ],
       "faq": [
         {
+          "q": "¿Qué distancia hay entre Ait Ben Haddou y Ouarzazate?",
+          "a": "Ait Ben Haddou está a unos 30 km de Ouarzazate, alrededor de 30 minutos por carretera. Por eso caben los dos en el mismo día: primero visitas el ksar y después tienes tiempo libre en Ouarzazate."
+        },
+        {
           "q": "¿Qué se puede ver en Ait Ben Haddou?",
           "a": "El ksar de Ait Ben Haddou es un pueblo fortificado de adobe declarado Patrimonio de la Humanidad por la UNESCO. Ha aparecido en películas como Gladiator y en la serie Juego de Tronos. En esta excursión se combina con el puerto de Tizi N'Tichka y con tiempo libre en Ouarzazate para la kasbah de Taourirt o los estudios Atlas."
         },
@@ -63,7 +67,7 @@
     "en": {
       "slug": "ait-ben-haddou-and-ouarzazate-day-trip",
       "name": "Ait Ben Haddou and Ouarzazate Day Trip",
-      "seoTitle": "Ait Ben Haddou and Ouarzazate Day Trip",
+      "seoTitle": "Ait Ben Haddou and Ouarzazate Day Trip from Marrakech",
       "description": "Day trip from Marrakech to Ait Ben Haddou and Ouarzazate over the Tizi n'Tichka pass, with private transport and guide, back around 7:00 pm.",
       "summary": "From Marrakech at 8:00 am: the Tizi n'Tichka pass, the ksar of Ait Ben Haddou and Ouarzazate, returning around 7:00 pm.",
       "imageAlt": "Mud-brick kasbah with two towers in southern Morocco",
@@ -94,6 +98,10 @@
       ],
       "faq": [
         {
+          "q": "How far is Ait Ben Haddou from Ouarzazate?",
+          "a": "Ait Ben Haddou is about 30 km from Ouarzazate, around 30 minutes by road. That is why both fit into the same day: you visit the ksar first and then have free time in Ouarzazate."
+        },
+        {
           "q": "What is there to see in Ait Ben Haddou?",
           "a": "The ksar of Ait Ben Haddou is a fortified village of mud-brick buildings listed as a UNESCO World Heritage Site. It has appeared in films such as Gladiator and in the series Game of Thrones. On this day trip it is combined with the Tizi n'Tichka pass and free time in Ouarzazate, for the Taourirt Kasbah or the Atlas Studios."
         },
@@ -109,7 +117,8 @@
           "q": "Which films were shot in Ait Ben Haddou?",
           "a": "Ait Ben Haddou has been used as a film location, including for Gladiator and the series Game of Thrones. On our day trip you can also visit the Atlas Studios in Ouarzazate, which are film studios as well."
         }
-      ]
+      ],
+      "h1": "Ait Ben Haddou and Ouarzazate Day Trip from Marrakech"
     },
     "de": {
       "slug": "ait-ben-haddou-und-ouarzazate-an-einem-tag",
@@ -145,6 +154,10 @@
         "Optionale Aktivitäten wie die Quad-Tour"
       ],
       "faq": [
+        {
+          "q": "Wie weit ist Ait Ben Haddou von Ouarzazate entfernt?",
+          "a": "Ait Ben Haddou liegt etwa 30 km von Ouarzazate entfernt, rund 30 Minuten auf der Straße. Deshalb passen beide Orte in einen Tag: zuerst der Ksar, danach freie Zeit in Ouarzazate."
+        },
         {
           "q": "Was gibt es in Ait Ben Haddou zu sehen?",
           "a": "Der Ksar von Ait Ben Haddou ist ein befestigtes Dorf aus Lehmbauten und gehört zum UNESCO-Weltkulturerbe. Er war Kulisse für Filme wie Gladiator und für die Serie Game of Thrones. Bei diesem Tagesausflug wird er mit dem Tizi-n-Tichka-Pass und freier Zeit in Ouarzazate für die Kasbah Taourirt oder die Atlas-Studios verbunden."
@@ -197,6 +210,10 @@
         "Activités en option, comme le quad"
       ],
       "faq": [
+        {
+          "q": "Quelle est la distance entre Aït Ben Haddou et Ouarzazate ?",
+          "a": "Aït Ben Haddou se trouve à environ 30 km d’Ouarzazate, soit une trentaine de minutes par la route. Les deux se visitent donc le même jour : d’abord le ksar, puis du temps libre à Ouarzazate."
+        },
         {
           "q": "Que voir à Aït Ben Haddou ?",
           "a": "Le ksar d’Aït Ben Haddou est un village fortifié en terre crue classé au patrimoine mondial de l’UNESCO. Il a servi de décor à des films comme Gladiator et à la série Game of Thrones. Pendant cette excursion, il est associé au col du Tizi n’Tichka et à du temps libre à Ouarzazate pour la kasbah de Taourirt ou les studios Atlas."

@@ -1,7 +1,7 @@
 {
   "id": "imperiales-marrakech-6",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "zagora-2",
     "casablanca-8",
@@ -71,13 +71,31 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Cuáles son las ciudades imperiales de Marruecos?",
+          "a": "Las cuatro ciudades imperiales son Rabat, la capital actual, y las antiguas capitales Marrakech, Fez y Meknes. Este circuito de 6 días visita las cuatro, además de las ruinas romanas de Volubilis y la Mezquita de Hassan II en Casablanca."
+        },
+        {
+          "q": "¿Dónde empieza y termina el tour?",
+          "a": "Empieza y termina en Marrakech, con los traslados al aeropuerto incluidos el primer y el último día. Si prefieres salir desde Fez, también tenemos un circuito de 6 días por las ciudades imperiales desde allí."
+        },
+        {
+          "q": "¿Dónde se duerme?",
+          "a": "Son cinco noches en riad con desayuno: Marrakech, dos noches en Fez, Rabat y de nuevo Marrakech. Tú eliges la categoría: estándar, con encanto, superior o lujo."
+        },
+        {
+          "q": "¿Hay guía en Fez?",
+          "a": "Sí. El tercer día un guía local te enseña la zona del Palacio Real, el Barrio Judío y la medina de Fez, Patrimonio de la Humanidad."
+        }
       ]
     },
     "en": {
       "slug": "6-day-imperial-cities-tour-from-marrakech",
       "name": "6-Day Imperial Cities Tour from Marrakech",
-      "h1": "6-Day Imperial Cities Tour from Marrakech via Fez and Rabat",
-      "seoTitle": "6-Day Imperial Cities Tour from Marrakech via Fez and Rabat",
+      "h1": "6-Day Imperial Cities Tour of Morocco from Marrakech",
+      "seoTitle": "6-Day Imperial Cities Tour of Morocco from Marrakech",
       "description": "Morocco imperial cities tour of 6 days from Marrakech and back: Fez first with a guided medina day, then Volubilis, Meknes, Rabat and Casablanca.",
       "summary": "Begin and end in Marrakech on this six-day circuit: cross the Middle Atlas to Fez, explore its medina with a guide on day three, then visit Volubilis, Meknes, Rabat and Casablanca.",
       "imageAlt": "Brick minaret and palm trees under the Marrakech sky",
@@ -143,6 +161,24 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "Which are the imperial cities of Morocco?",
+          "a": "The four imperial cities are Rabat, today's capital, and the former capitals Marrakech, Fez and Meknes. This 6-day tour visits all four, plus the Roman ruins of Volubilis and the Hassan II Mosque in Casablanca."
+        },
+        {
+          "q": "Where does the tour start and end?",
+          "a": "It starts and ends in Marrakech, with airport transfers included on the first and last day. If you would rather start in Fez, we also have a 6-day imperial cities tour from there."
+        },
+        {
+          "q": "Where do you sleep?",
+          "a": "You spend five nights in riads with breakfast: Marrakech, two nights in Fez, Rabat and Marrakech again. You choose the category: standard, charming, superior or luxury."
+        },
+        {
+          "q": "Is there a guide in Fez?",
+          "a": "Yes. On day 3 a local guide shows you the Royal Palace area, the Jewish Quarter and the Fez medina, a World Heritage Site."
+        }
       ]
     },
     "de": {
@@ -208,6 +244,24 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Welche sind die Königsstädte Marokkos?",
+          "a": "Die vier Königsstädte sind Rabat, die heutige Hauptstadt, und die früheren Hauptstädte Marrakesch, Fès und Meknès. Diese 6-tägige Rundreise führt in alle vier, dazu zu den römischen Ruinen von Volubilis und zur Hassan-II.-Moschee in Casablanca."
+        },
+        {
+          "q": "Wo beginnt und endet die Tour?",
+          "a": "Sie beginnt und endet in Marrakesch, die Flughafentransfers am ersten und letzten Tag sind enthalten. Wenn Sie lieber in Fès starten, bieten wir auch von dort eine 6-tägige Tour zu den Königsstädten an."
+        },
+        {
+          "q": "Wo übernachtet man?",
+          "a": "Sie verbringen fünf Nächte mit Frühstück in Riads: Marrakesch, zwei Nächte in Fès, Rabat und wieder Marrakesch. Die Kategorie wählen Sie selbst: Standard, Charme, Superior oder Luxus."
+        },
+        {
+          "q": "Gibt es eine Führung in Fès?",
+          "a": "Ja. Am dritten Tag zeigt Ihnen eine lokale Reiseleitung die Gegend um den Königspalast, das jüdische Viertel und die Medina von Fès, die zum Weltkulturerbe gehört."
+        }
       ]
     },
     "fr": {
@@ -273,6 +327,24 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Quelles sont les villes impériales du Maroc ?",
+          "a": "Les quatre villes impériales sont Rabat, la capitale actuelle, et les anciennes capitales Marrakech, Fès et Meknès. Ce circuit de 6 jours les visite toutes les quatre, ainsi que les ruines romaines de Volubilis et la mosquée Hassan II à Casablanca."
+        },
+        {
+          "q": "Où commence et où finit le circuit ?",
+          "a": "Il commence et finit à Marrakech, avec les transferts aéroport compris le premier et le dernier jour. Si vous préférez partir de Fès, nous proposons aussi un circuit de 6 jours dans les villes impériales depuis cette ville."
+        },
+        {
+          "q": "Où dort-on pendant le circuit ?",
+          "a": "Vous passez cinq nuits en riad avec petit-déjeuner : Marrakech, deux nuits à Fès, Rabat puis de nouveau Marrakech. Vous choisissez la catégorie : standard, de charme, supérieure ou luxe."
+        },
+        {
+          "q": "Y a-t-il un guide à Fès ?",
+          "a": "Oui. Le troisième jour, un guide local vous fait découvrir le quartier du Palais royal, le quartier juif et la médina de Fès, classée au patrimoine mondial."
+        }
       ]
     }
   }

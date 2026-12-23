@@ -1,7 +1,7 @@
 {
   "id": "exc-ourika",
   "group": "excursiones",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "exc-ait-ben-haddou",
     "fez-marrakech-5",
@@ -40,6 +40,24 @@
         "Comidas",
         "Guía de montaña para las cascadas",
         "Propinas"
+      ],
+      "faq": [
+        {
+          "q": "¿A qué distancia está el valle de Ourika de Marrakech?",
+          "a": "Setti Fatma, al final de la carretera del valle, está a unos 65 km de Marrakech, alrededor de una hora y media por carretera. Sales a las 8:00 y regresas hacia las 16:00."
+        },
+        {
+          "q": "¿Se puede subir a las cascadas de Setti Fatma?",
+          "a": "Sí. Puedes subir hacia las cascadas durante el tiempo libre en el valle. El guía de montaña para la subida no está incluido en la excursión."
+        },
+        {
+          "q": "¿Qué incluye la excursión?",
+          "a": "El transporte privado y el guía/conductor local, con salida de Marrakech a las 8:00. No incluye las comidas, las propinas ni el guía de montaña para las cascadas."
+        },
+        {
+          "q": "¿Qué se puede hacer en el valle de Ourika?",
+          "a": "De camino pasas por aldeas bereberes y un mercado local. En el valle tienes tiempo libre para pasear, refrescarte en el río o subir hacia las cascadas."
+        }
       ]
     },
     "en": {
@@ -72,6 +90,25 @@
         "Meals",
         "Mountain guide for the waterfalls",
         "Tips"
+      ],
+      "seoTitle": "Ourika Valley Day Trip from Marrakech | Private Tour",
+      "faq": [
+        {
+          "q": "How far is the Ourika Valley from Marrakech?",
+          "a": "Setti Fatma, at the end of the valley road, is about 65 km from Marrakech, around an hour and a half by road. You leave at 8:00 am and are back around 4:00 pm."
+        },
+        {
+          "q": "Can you walk to the Setti Fatma waterfalls?",
+          "a": "Yes. You can climb towards the waterfalls during your free time in the valley. A mountain guide for the walk is not included in the excursion."
+        },
+        {
+          "q": "What is included in the excursion?",
+          "a": "Private transport and a local guide/driver, leaving Marrakech at 8:00 am. Meals, tips and a mountain guide for the waterfalls are not included."
+        },
+        {
+          "q": "What can you do in the Ourika Valley?",
+          "a": "On the way you pass Berber villages and a local market. In the valley you have free time to walk, cool off in the river or climb towards the waterfalls."
+        }
       ]
     },
     "de": {
@@ -106,13 +143,31 @@
         "Mahlzeiten",
         "Bergführer für die Wasserfälle",
         "Trinkgelder"
+      ],
+      "faq": [
+        {
+          "q": "Wie weit ist das Ourika-Tal von Marrakesch entfernt?",
+          "a": "Setti Fatma am Ende der Talstraße liegt etwa 65 km von Marrakesch entfernt, rund anderthalb Stunden auf der Straße. Sie starten um 8:00 Uhr und sind gegen 16:00 Uhr zurück."
+        },
+        {
+          "q": "Kann man zu den Wasserfällen von Setti Fatma laufen?",
+          "a": "Ja. Während Ihrer freien Zeit im Tal können Sie zu den Wasserfällen aufsteigen. Ein Bergführer für den Aufstieg ist nicht enthalten."
+        },
+        {
+          "q": "Was ist im Ausflug enthalten?",
+          "a": "Privattransport und lokale Reiseleitung bzw. Fahrer, Abfahrt in Marrakesch um 8:00 Uhr. Mahlzeiten, Trinkgelder und ein Bergführer für die Wasserfälle sind nicht enthalten."
+        },
+        {
+          "q": "Was kann man im Ourika-Tal unternehmen?",
+          "a": "Unterwegs kommen Sie an Berberdörfern und einem lokalen Markt vorbei. Im Tal haben Sie freie Zeit für einen Spaziergang, eine Erfrischung im Fluss oder den Aufstieg zu den Wasserfällen."
+        }
       ]
     },
     "fr": {
       "slug": "vallee-de-l-ourika-depuis-marrakech",
       "name": "Vallée de l’Ourika depuis Marrakech",
       "h1": "Excursion dans la vallée de l’Ourika depuis Marrakech",
-      "seoTitle": "Excursion dans la vallée de l’Ourika depuis Marrakech",
+      "seoTitle": "Excursion Ourika depuis Marrakech : vallée et cascades",
       "description": "Excursion d’une journée de Marrakech à la vallée de l’Ourika : villages berbères, marché d’Asni Aghbalou et cascades de Setti Fatma.",
       "summary": "Une journée dans le Haut Atlas : villages berbères, marché d’Asni Aghbalou, rivière et cascades de Setti Fatma.",
       "imageAlt": "Vallée avec palmiers, rivière et montagnes de l’Atlas",
@@ -140,6 +195,24 @@
         "Repas",
         "Guide de montagne pour les cascades",
         "Pourboires"
+      ],
+      "faq": [
+        {
+          "q": "À quelle distance de Marrakech se trouve la vallée de l’Ourika ?",
+          "a": "Setti Fatma, au bout de la route de la vallée, est à environ 65 km de Marrakech, soit à peu près une heure et demie de route. Vous partez à 8 h 00 et vous revenez vers 16 h 00."
+        },
+        {
+          "q": "Peut-on monter aux cascades de Setti Fatma ?",
+          "a": "Oui. Vous pouvez monter vers les cascades pendant votre temps libre dans la vallée. Le guide de montagne pour la montée n’est pas compris dans l’excursion."
+        },
+        {
+          "q": "Que comprend l’excursion ?",
+          "a": "Le transport privé et le guide/chauffeur local, avec un départ de Marrakech à 8 h 00. Les repas, les pourboires et le guide de montagne pour les cascades ne sont pas compris."
+        },
+        {
+          "q": "Que faire dans la vallée de l’Ourika ?",
+          "a": "En route, vous passez par des villages berbères et un marché local. Dans la vallée, vous avez du temps libre pour vous promener, vous rafraîchir dans la rivière ou monter vers les cascades."
+        }
       ]
     }
   }
