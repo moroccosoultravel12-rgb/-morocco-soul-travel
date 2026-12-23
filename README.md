@@ -17,7 +17,7 @@ npm run check
 
 ## قبل ما يتربط الدومين بـ Cloudflare
 
-- [ ] نشر نسخة تجريبية على `workers.dev` وتجريبها
+- [x] نشر نسخة تجريبية على `workers.dev` وتجريبها
 - [ ] زيادة المفاتيح فـ Cloudflare (ماشي هنا): `RESEND_API_KEY`, `GOOGLE_PLACES_API_KEY`, `GOOGLE_PLACE_ID`
 - [ ] تجريب الفورم ديال الإيميل
 - [ ] نقل كاع سجلات الـ DNS ديال Resend و Google

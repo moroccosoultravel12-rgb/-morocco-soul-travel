@@ -4,7 +4,7 @@ Static website in 4 languages (es, en, de, fr), built by `build.mjs` without dep
 
 ## Rules from the owner
 - Never change an existing page address (`slug`, `path`). `content/known-urls.txt` lists them and `npm run check` fails if one disappears.
-- Never push to `main` or connect the real domain without the owner's clear approval.
+- Never push to `main`. The real domain is LIVE from `claude/website-source`: every push there changes what visitors see, so get the owner's approval first.
 - Never invent facts about tours, prices, times or reviews. Ask the owner.
 - Every text change goes into all 4 languages.
 - No passwords or API keys in the repository: it is public.

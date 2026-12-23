@@ -4,8 +4,8 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  // The real domain is NOT connected here on purpose. Until it is, a deploy only
-  // updates the workers.dev test address.
+  // LIVE: moroccosoultravel.com is attached to this Worker in the Cloudflare
+  // dashboard (Domains), so every push to claude/website-source updates the real site.
   "build": { "command": "node build.mjs" },
   "assets": {
     "directory": "dist",
