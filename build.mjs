@@ -171,6 +171,12 @@ const navMenu = (l, anchor) => {
 
 // ---------- page layout
 const sitemap = [];
+// The moving reviews above the footer are the ones on the home page, so they are written only once
+const wall = Object.fromEntries(LANGS.map((l) => [l, [...read(`content/pages/${l}/home.html`).matchAll(/<figure class="rev reveal">.*?<\/figure>/gs)].map(([f]) => {
+  const logo = /<small>Tripadvisor/.test(f) ? icon.tripadvisor : icon.gmaps;
+  return render(f, { icon }).replace('rev reveal', 'wcard').replace('<figcaption>', `<figcaption><span class="pic">${logo}</span>`).replace(/<span class="av".*?<\/span>/, '');
+}).join('')]));
+
 const page = ({ l, paths, title, description, main, ogType = 'website', ogImage = '/img/og.jpg', ogImageAlt = title, preload, graph, quote, isHome, lastmod, priority, file }) => {
   const t = i18n[l];
   const url = paths ? paths[l] : '/';
@@ -186,7 +192,7 @@ const page = ({ l, paths, title, description, main, ogType = 'website', ogImage 
     jsonld: graph ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>\n` : '',
     home: homeOf(l), quoteHref: quote ?? `${homeOf(l)}#contacto`,
     langMenu: `<ul>${LANGS.map((x) => `<li><a href="${paths ? paths[x] : homeOf(x)}" hreflang="${x}" lang="${x}"${x === l ? ' aria-current="page"' : ''}>${LANG_NAMES[x]}<span class="lc">${x.toUpperCase()}</span></a></li>`).join('')}</ul>`,
-    footerTours: footerTours(l), waGeneral: urlenc(t.waGeneral), privacyUrl: pages[l].privacy.path,
+    footerTours: footerTours(l), wall: wall[l], waGeneral: urlenc(t.waGeneral), privacyUrl: pages[l].privacy.path,
     footerLangs: `<ul>${LANGS.map((x) => `<li><a href="${homeOf(x)}" hreflang="${x}" lang="${x}">${LANG_NAMES[x]}</a></li>`).join('')}</ul>`,
   });
   write(file ?? `${url}index.html`, versionImages(html));

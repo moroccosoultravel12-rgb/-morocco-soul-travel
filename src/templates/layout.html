@@ -47,13 +47,23 @@
 </header>
 {{{main}}}
 <footer class="site-footer">
+  <div class="wall" data-nosnippet>
+    <div class="wrap wall-head">
+      <p class="ph">{{t.wall.title}}</p>
+      <div class="plats">
+        <a class="plat" href="{{site.googleReviews}}" target="_blank" rel="noopener"><span class="pic">{{{icon.gmaps}}}</span><span><span class="pn">Google Maps</span><span class="ps"><span data-g-score>{{t.wall.score}}</span> <span class="stars" aria-hidden="true">{{{icon.stars}}}</span> <span data-g-count>{{site.googleReviewCount}}</span> {{t.wall.reviews}}</span></span></a>
+        <a class="plat" href="https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html" target="_blank" rel="noopener"><span class="pic">{{{icon.tripadvisor}}}</span><span><span class="pn">Tripadvisor</span><span class="ps">Travellers' Choice · {{t.wall.read}}</span></span></a>
+      </div>
+    </div>
+    <div class="wall-row" tabindex="0" role="region" aria-label="{{t.wall.title}}"><div class="wall-track">{{{wall}}}</div></div>
+    <div class="wrap"><button class="wall-btn" type="button" aria-label="{{t.wall.pause}}" aria-pressed="false" hidden>{{{icon.pause}}}{{{icon.play}}}</button></div>
+  </div>
   <div class="wrap">
     <div class="foot">
       <div>
         <img src="/img/logo.png" alt="{{t.logoAlt}}" width="231" height="216" loading="lazy">
         <p>{{t.tagline}}</p>
         <ul class="socials"><li><a class="soc-wa" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waGeneral}}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{{{icon.whatsapp}}}</a></li><li><a class="soc-instagram" href="https://www.instagram.com/morocco_soul_travel/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">{{{icon.instagram}}}</a></li><li><a class="soc-facebook" href="https://www.facebook.com/profile.php?id=100091667648619" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">{{{icon.facebook}}}</a></li><li><a class="soc-tiktok" href="https://www.tiktok.com/@morocco.soul.travel" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">{{{icon.tiktok}}}</a></li></ul>
-        <a class="ta" href="https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><span class="tstars" aria-hidden="true">{{{icon.stars}}}</span><span>{{t.tripadvisor}}</span></a>
       </div>
 {{{footerTours}}}
         <p class="fh">{{t.languages}}</p>{{{footerLangs}}}

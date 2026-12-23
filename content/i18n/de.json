@@ -14,7 +14,6 @@
   "quoteBtn": "Angebot anfragen",
   "openMenu": "Menü öffnen",
   "tagline": "Private Touren und Gruppentouren durch Marokko mit mehrsprachigen lokalen Guides.",
-  "tripadvisor": "Travellers' Choice · Tripadvisor",
   "languages": "Sprachen",
   "rights": "Alle Rechte vorbehalten",
   "privacy": "Datenschutz",
@@ -94,5 +93,12 @@
     "tours": "Unsere Touren"
   },
   "faqTitleTour": "Fragen zu dieser Tour",
-  "faqTitleExcursion": "Fragen zu diesem Ausflug"
+  "faqTitleExcursion": "Fragen zu diesem Ausflug",
+  "wall": {
+    "title": "Was Reisende auf Google und Tripadvisor sagen",
+    "reviews": "Bewertungen",
+    "pause": "Bewegung anhalten oder fortsetzen",
+    "read": "Bewertungen lesen",
+    "score": "5,0"
+  }
 }

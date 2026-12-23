@@ -14,7 +14,6 @@
   "quoteBtn": "Pedir presupuesto",
   "openMenu": "Abrir menú",
   "tagline": "Tours privados y en grupo por Marruecos con guías locales multilingües.",
-  "tripadvisor": "Travellers' Choice · Tripadvisor",
   "languages": "Idiomas",
   "rights": "Todos los derechos reservados",
   "privacy": "Privacidad",
@@ -94,5 +93,12 @@
     "tours": "Nuestros tours"
   },
   "faqTitleTour": "Preguntas sobre este tour",
-  "faqTitleExcursion": "Preguntas sobre esta excursión"
+  "faqTitleExcursion": "Preguntas sobre esta excursión",
+  "wall": {
+    "title": "Lo que dicen de nosotros en Google y Tripadvisor",
+    "reviews": "opiniones",
+    "pause": "Parar o reanudar el movimiento",
+    "read": "Leer opiniones",
+    "score": "5,0"
+  }
 }

@@ -14,7 +14,6 @@
   "quoteBtn": "Get a quote",
   "openMenu": "Open menu",
   "tagline": "Private and group tours of Morocco with multilingual local guides.",
-  "tripadvisor": "Travellers' Choice · Tripadvisor",
   "languages": "Languages",
   "rights": "All rights reserved",
   "privacy": "Privacy",
@@ -94,5 +93,12 @@
     "tours": "Our tours"
   },
   "faqTitleTour": "Questions about this tour",
-  "faqTitleExcursion": "Questions about this trip"
+  "faqTitleExcursion": "Questions about this trip",
+  "wall": {
+    "title": "What travellers say on Google and Tripadvisor",
+    "reviews": "reviews",
+    "pause": "Pause or resume the movement",
+    "read": "Read reviews",
+    "score": "5.0"
+  }
 }

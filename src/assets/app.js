@@ -135,6 +135,52 @@
     });
   });
 
+  // Moving reviews above the footer: slow, swipeable, and they stop on touch, hover, focus or the button
+  var row = document.querySelector('.wall-row');
+  if (row && window.IntersectionObserver) {
+    var track = row.firstElementChild, btn = document.querySelector('.wall-btn');
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var stopped = calm, held = false, seen = false, last = 0, pos = 0, timer;
+    Array.prototype.slice.call(track.children).forEach(function (c) {
+      var copy = c.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      track.appendChild(copy);
+    });
+    btn.hidden = false;
+    btn.setAttribute('aria-pressed', String(stopped));
+    var step = function (now) {
+      if (!seen) return;
+      var dt = Math.min(now - last, 50);
+      last = now;
+      if (!stopped && !held) {
+        var loop = track.children[track.children.length / 2].offsetLeft - track.children[0].offsetLeft;
+        if (Math.abs(row.scrollLeft - pos) > 2) pos = row.scrollLeft;
+        pos += dt * 0.04;
+        if (pos >= loop) pos -= loop;
+        row.scrollLeft = pos;
+      }
+      requestAnimationFrame(step);
+    };
+    new IntersectionObserver(function (e) {
+      var was = seen;
+      seen = e[0].isIntersecting;
+      if (seen && !was) { last = performance.now(); requestAnimationFrame(step); }
+    }).observe(row);
+    var hold = function () { clearTimeout(timer); held = true; };
+    var release = function () { clearTimeout(timer); timer = setTimeout(function () { held = false; }, 1500); };
+    row.addEventListener('pointerenter', hold);
+    row.addEventListener('pointerleave', release);
+    row.addEventListener('touchstart', hold, { passive: true });
+    row.addEventListener('touchend', release);
+    row.addEventListener('touchcancel', release);
+    row.addEventListener('focus', hold);
+    row.addEventListener('blur', release);
+    btn.addEventListener('click', function () {
+      stopped = !stopped;
+      btn.setAttribute('aria-pressed', String(stopped));
+    });
+  }
+
   // Refresh the Google rating (Worker). The fixed values in the HTML stay as a fallback.
   var gCount = document.querySelectorAll('[data-g-count]');
   if (gCount.length && window.fetch) {

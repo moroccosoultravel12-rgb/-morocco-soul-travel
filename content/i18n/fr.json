@@ -14,7 +14,6 @@
   "quoteBtn": "Demander un devis",
   "openMenu": "Ouvrir le menu",
   "tagline": "Circuits privés et en groupe au Maroc avec des guides locaux multilingues.",
-  "tripadvisor": "Travellers' Choice · Tripadvisor",
   "languages": "Langues",
   "rights": "Tous droits réservés",
   "privacy": "Confidentialité",
@@ -94,5 +93,12 @@
     "tours": "Nos circuits"
   },
   "faqTitleTour": "Questions sur ce circuit",
-  "faqTitleExcursion": "Questions sur cette excursion"
+  "faqTitleExcursion": "Questions sur cette excursion",
+  "wall": {
+    "title": "Ce que disent les voyageurs sur Google et Tripadvisor",
+    "reviews": "avis",
+    "pause": "Arrêter ou reprendre le défilement",
+    "read": "Lire les avis",
+    "score": "5,0"
+  }
 }
