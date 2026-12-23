@@ -17,6 +17,11 @@ const write = (f, s) => {
   fs.writeFileSync(p, s);
 };
 
+// A photo's address ends with ?v= and a hash of the file, so a replaced photo shows up at once
+const versions = {};
+const version = (f) => versions[f] ??= createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'public', f))).digest('hex').slice(0, 8);
+const versionImages = (html) => html.replace(/\/img\/[\w/-]+\.(?:webp|jpg|png)/g, (f) => `${f}?v=${version(f)}`);
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
 const unesc = (s) => s.replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const urlenc = (s) => encodeURIComponent(s).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
@@ -184,7 +189,7 @@ const page = ({ l, paths, title, description, main, ogType = 'website', ogImage 
     footerTours: footerTours(l), waGeneral: urlenc(t.waGeneral), privacyUrl: pages[l].privacy.path,
     footerLangs: `<ul>${LANGS.map((x) => `<li><a href="${homeOf(x)}" hreflang="${x}" lang="${x}">${LANG_NAMES[x]}</a></li>`).join('')}</ul>`,
   });
-  write(file ?? `${url}index.html`, html);
+  write(file ?? `${url}index.html`, versionImages(html));
   if (paths) sitemap.push(`<url><loc>${abs(url)}</loc><lastmod>${lastmod}</lastmod><priority>${priority}</priority>${alternates.map(([h, u]) => `<xhtml:link rel="alternate" hreflang="${h}" href="${u}"/>`).join('')}</url>`);
 };
 const pathsOf = (key) => Object.fromEntries(LANGS.map((l) => [l, pages[l][key].path]));

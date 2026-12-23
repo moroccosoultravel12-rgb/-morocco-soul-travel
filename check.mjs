@@ -19,7 +19,7 @@ for (const f of files) {
   const refs = [...html.matchAll(/(?:href|src|content)="([^"]+)"/g)].map((m) => m[1]).concat([...html.matchAll(/srcset="([^"]+)"/g)].flatMap((m) => m[1].split(',').map((s) => s.trim().split(' ')[0])));
   for (const r of refs) {
     const local = r.startsWith(`${url}/`) ? r.slice(url.length) : r;
-    if (local.startsWith('/') && !exists(local.split('#')[0])) errors.push(`${f}: broken link ${r}`);
+    if (local.startsWith('/') && !exists(local.split(/[?#]/)[0])) errors.push(`${f}: broken link ${r}`);
     if (r.startsWith("#") && !/^#[0-9a-f]{6}$/i.test(r) && !html.includes(`id="${r.slice(1)}"`)) errors.push(`${f}: missing section ${r}`);
   }
   for (const m of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)) {
