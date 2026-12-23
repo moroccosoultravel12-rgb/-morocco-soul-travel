@@ -30,6 +30,10 @@ for (const f of files) {
   }
   if (html.includes('{{')) errors.push(`${f}: unfilled placeholder`);
 }
+// Cloudflare refuses to publish with more than 100 rules from the first one with * on
+const rules = fs.readFileSync(path.join(DIST, '_redirects'), 'utf8').trim().split('\n');
+const star = rules.findIndex((x) => x.includes('*'));
+if (star >= 0 && rules.length - star > 100) errors.push('_redirects: too many rules after the first one with *');
 if (errors.length) {
   console.error([...new Set(errors)].join('\n'));
   process.exit(1);

@@ -289,6 +289,8 @@ write('llms.txt', index);
 
 // ---------- permanent redirects: addresses of the older website, and page addresses typed without the final slash
 const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
-write('_redirects', [...read('content/old-urls.txt').split('\n').filter((x) => x.startsWith('/')).map((x) => `${x} 301`),
-  ...pagePaths.map((p) => `${p.slice(0, -1)} ${p} 301`)].join('\n') + '\n');
+// Rules with * go last: Cloudflare counts every rule after the first * towards a limit of 100 and then refuses to publish
+const redirects = [...read('content/old-urls.txt').split('\n').filter((x) => x.startsWith('/')).map((x) => `${x} 301`),
+  ...pagePaths.map((p) => `${p.slice(0, -1)} ${p} 301`)];
+write('_redirects', [...redirects.filter((x) => !x.includes('*')), ...redirects.filter((x) => x.includes('*'))].join('\n') + '\n');
 console.log(`Built ${sitemap.length} pages into dist/`);
