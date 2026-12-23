@@ -2,10 +2,9 @@
   <a class="card-media" href="{{url}}" tabindex="-1" aria-hidden="true">
     <img src="/img/tours/{{id}}-480.webp" srcset="/img/tours/{{id}}-480.webp 480w, /img/tours/{{id}}.webp 960w" sizes="(min-width:1020px) 380px, (min-width:640px) 46vw, 92vw" alt="{{alt}}" width="960" height="600" loading="lazy" decoding="async">
   </a>
-  <span class="chip">{{duration}}</span>
   {{{recommended}}}
   <div class="card-body">
-    <p class="eyebrow">{{groupName}}</p>
+    <p class="card-meta">{{duration}} · {{groupName}}</p>
     {{{open}}}<a href="{{url}}">{{cardTitle}}</a>{{{close}}}
     <ul class="stops">{{{stops}}}</ul>
     {{{summary}}}
