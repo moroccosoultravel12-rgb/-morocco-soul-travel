@@ -99,6 +99,8 @@
     "reviews": "reviews",
     "pause": "Pause or resume the movement",
     "read": "Read reviews",
-    "score": "5.0"
+    "score": "5.0",
+    "translated": "translated into English by Tripadvisor",
+    "photo": "Trip photo by"
   }
 }

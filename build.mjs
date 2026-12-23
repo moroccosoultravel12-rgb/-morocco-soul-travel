@@ -171,14 +171,17 @@ const navMenu = (l, anchor) => {
 
 // ---------- page layout
 const sitemap = [];
-// The moving reviews above the footer are the ones on the home page, so they are written only once
-const wall = Object.fromEntries(LANGS.map((l) => [l, [...read(`content/pages/${l}/home.html`).matchAll(/<figure class="rev reveal">.*?<\/figure>/gs)].map(([f]) => {
-  const [logo, href, name] = /<small>Tripadvisor/.test(f)
-    ? [icon.tripadvisor, site.social.find((u) => u.includes('tripadvisor')), 'Tripadvisor']
-    : [icon.gmaps, site.googleReviews, 'Google Maps'];
-  return render(f, { icon }).replace('rev reveal', 'wcard').replace('<figcaption>', `<figcaption><span class="pic">${logo}</span>`).replace(/<span class="av".*?<\/span>/, '')
-    .replace('</figure>', `<a class="wlink" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(`${i18n[l].wall.read} · ${name}`)}"></a></figure>`);
-}).join('')]));
+// The moving reviews above the footer: the Google ones are read from the home page, the Tripadvisor ones have their own file
+const tripadvisor = json('content/tripadvisor-reviews.json');
+const wlink = (l, href, name) => `<a class="wlink" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(`${i18n[l].wall.read} · ${name}`)}"></a></figure>`;
+const wall = Object.fromEntries(LANGS.map((l) => {
+  const w = i18n[l].wall;
+  const google = [...read(`content/pages/${l}/home.html`).matchAll(/<figure class="rev reveal">.*?<\/figure>/gs)].map(([f]) => render(f, { icon })
+    .replace('rev reveal', 'wcard').replace('<figcaption>', `<figcaption><span class="pic">${icon.gmaps}</span>`)
+    .replace(/<span class="av".*?<\/span>/, '').replace('</figure>', wlink(l, site.googleReviews, 'Google Maps')));
+  const ta = tripadvisor.map((r) => `<figure class="wcard${r.photos.length ? ' has-photos' : ''}"><span class="dots" aria-hidden="true">${'<i></i>'.repeat(5)}</span><blockquote lang="en"><p class="wt">${esc(r.title)}</p><p>“${esc(r.text)}”</p></blockquote>${r.photos.length ? `<div class="wphotos">${r.photos.map((p) => `<img src="/img/reviews/${p}.webp" alt="${esc(`${w.photo} ${r.name}`)}" width="360" height="280" loading="lazy" decoding="async">`).join('')}</div>` : ''}<figcaption><span class="pic">${icon.tripadvisor}</span><span><span class="rn">${esc(r.name)}</span><small>Tripadvisor · ${esc(w.translated)}</small></span></figcaption>${wlink(l, site.social.find((u) => u.includes('tripadvisor')), 'Tripadvisor')}`);
+  return [l, google.map((g, n) => (ta[n] ?? '') + g).join('') + ta.slice(google.length).join('')];
+}));
 
 const page = ({ l, paths, title, description, main, ogType = 'website', ogImage = '/img/og.jpg', ogImageAlt = title, preload, graph, quote, isHome, lastmod, priority, file }) => {
   const t = i18n[l];
