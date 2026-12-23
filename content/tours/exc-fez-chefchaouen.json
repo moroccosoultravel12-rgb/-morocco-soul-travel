@@ -1,0 +1,213 @@
+{
+  "id": "exc-fez-chefchaouen",
+  "group": "excursiones",
+  "from": "fez",
+  "lastmod": "2026-12-23",
+  "related": [
+    "exc-fez-meknes",
+    "exc-fez-ifrane",
+    "fez-merzouga-2"
+  ],
+  "langs": {
+    "es": {
+      "slug": "chefchaouen-desde-fez",
+      "name": "Chefchaouen desde Fez",
+      "description": "Excursión privada de un día a Chefchaouen desde Fez: salida entre las 7:30 y las 8:00, tiempo en la medina azul y regreso por la tarde-noche.",
+      "summary": "Un día en la ciudad azul del Rif: la medina, la plaza Uta el Hammam y las calles pintadas de azul.",
+      "imageAlt": "Vista de Chefchaouen, la ciudad azul, entre las montañas del Rif",
+      "duration": "1 día",
+      "route": [
+        "Fez",
+        "Chefchaouen",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Chefchaouen – Fez",
+          "text": "Salimos de tu alojamiento en Fez entre las 7:30 y las 8:00 de la mañana, en transporte privado con un guía/conductor local, y viajamos hacia el norte hasta Chefchaouen, en las montañas del Rif.\n\nEn la ciudad azul tienes tiempo para recorrer la medina a tu ritmo: las calles pintadas de azul, la plaza Uta el Hammam con su kasbah, las tiendas de artesanía y la zona de Ras el Maa. Puedes comer allí por tu cuenta.\n\nPor la tarde emprendemos el regreso a Fez, con llegada a última hora de la tarde o por la noche. Es un día largo, así que conviene salir temprano para aprovechar el tiempo en Chefchaouen."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/meknes-y-volubilis-desde-fez/\">Meknes y Volubilis desde Fez</a> o <a href=\"/tours/ifrane-y-azrou-desde-fez/\">Ifrane y Azrou desde Fez</a>.</p>",
+      "includes": [
+        "Transporte privado",
+        "Guía/conductor local",
+        "Salida entre las 7:30 y las 8:00"
+      ],
+      "excludes": [
+        "Comidas",
+        "Entradas",
+        "Propinas"
+      ],
+      "seoTitle": "Excursión a Chefchaouen desde Fez en un día",
+      "h1": "Excursión a Chefchaouen desde Fez en un día",
+      "faq": [
+        {
+          "q": "¿Se puede visitar Chefchaouen desde Fez en un día?",
+          "a": "Sí. Se sale de Fez entre las 7:30 y las 8:00, se pasa parte del día en Chefchaouen y se vuelve a Fez por la tarde-noche. Es un día largo: si prefieres verla con calma, podemos incluir una noche en un tour a medida."
+        },
+        {
+          "q": "¿Cuánto se tarda de Fez a Chefchaouen?",
+          "a": "Unas tres horas y media o cuatro por trayecto, según el tráfico y las paradas."
+        },
+        {
+          "q": "¿Qué ver en Chefchaouen en un día?",
+          "a": "La medina azul, la plaza Uta el Hammam y su kasbah, las tiendas de artesanía y la zona de Ras el Maa, donde el agua baja de la montaña."
+        },
+        {
+          "q": "¿Es una excursión privada?",
+          "a": "Sí. Viajas en transporte privado con un guía/conductor local. También aceptamos viajeros solos."
+        }
+      ]
+    },
+    "en": {
+      "slug": "chefchaouen-day-trip-from-fez",
+      "name": "Chefchaouen Day Trip from Fez",
+      "description": "Private day trip from Fez to Chefchaouen, the blue city: leave between 7:30 and 8:00 am, explore the medina and return to Fez in the evening.",
+      "summary": "A day in the blue city of the Rif: the medina, Uta el Hammam square and the blue-painted lanes.",
+      "imageAlt": "View of Chefchaouen, the blue city, in the Rif mountains",
+      "duration": "1 day",
+      "route": [
+        "Fez",
+        "Chefchaouen",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Chefchaouen – Fez",
+          "text": "We leave your accommodation in Fez between 7:30 and 8:00 am, in private transport with a local guide/driver, and travel north to Chefchaouen in the Rif mountains.\n\nIn the blue city you have time to explore the medina at your own pace: the blue-painted lanes, Uta el Hammam square with its kasbah, the craft shops and the Ras el Maa area. You can have lunch there at your own expense.\n\nIn the afternoon we set off back to Fez, arriving in the late afternoon or evening. It is a long day, so an early start gives you more time in Chefchaouen."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/meknes-and-volubilis-day-trip-from-fez/\">Meknes and Volubilis Day Trip from Fez</a> or <a href=\"/en/tours/ifrane-and-azrou-day-trip-from-fez/\">Ifrane and Azrou Day Trip from Fez</a>.</p>",
+      "includes": [
+        "Private transport",
+        "Local guide/driver",
+        "Departure between 7:30 and 8:00 am"
+      ],
+      "excludes": [
+        "Meals",
+        "Entrance fees",
+        "Tips"
+      ],
+      "seoTitle": "Chefchaouen Day Trip from Fez | Private Tour",
+      "h1": "Chefchaouen Day Trip from Fez",
+      "faq": [
+        {
+          "q": "Can you visit Chefchaouen from Fez in one day?",
+          "a": "Yes. You leave Fez between 7:30 and 8:00 am, spend part of the day in Chefchaouen and return to Fez in the evening. It is a long day: if you would rather take it slowly, we can include a night there in a tailor-made tour."
+        },
+        {
+          "q": "How long is the drive from Fez to Chefchaouen?",
+          "a": "About three and a half to four hours each way, depending on traffic and stops."
+        },
+        {
+          "q": "What can you see in Chefchaouen in one day?",
+          "a": "The blue medina, Uta el Hammam square and its kasbah, the craft shops and the Ras el Maa area, where the water comes down from the mountain."
+        },
+        {
+          "q": "Is this a private day trip?",
+          "a": "Yes. You travel in private transport with a local guide/driver. Solo travellers are welcome too."
+        }
+      ]
+    },
+    "fr": {
+      "slug": "chefchaouen-depuis-fes-en-une-journee",
+      "name": "Chefchaouen depuis Fès en une journée",
+      "description": "Excursion privée d’une journée à Chefchaouen depuis Fès : départ entre 7 h 30 et 8 h, visite de la médina bleue et retour à Fès en soirée.",
+      "summary": "Une journée dans la ville bleue du Rif : la médina, la place Uta el Hammam et les ruelles peintes en bleu.",
+      "imageAlt": "Vue de Chefchaouen, la ville bleue, dans les montagnes du Rif",
+      "duration": "1 jour",
+      "route": [
+        "Fès",
+        "Chefchaouen",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Chefchaouen – Fès",
+          "text": "Nous partons de votre hébergement à Fès entre 7 h 30 et 8 h, en transport privé avec un guide/chauffeur local, et roulons vers le nord jusqu’à Chefchaouen, dans les montagnes du Rif.\n\nDans la ville bleue, vous avez le temps de découvrir la médina à votre rythme : les ruelles peintes en bleu, la place Uta el Hammam et sa kasbah, les boutiques d’artisanat et le quartier de Ras el Maa. Vous pouvez déjeuner sur place, à vos frais.\n\nDans l’après-midi, nous reprenons la route de Fès, avec une arrivée en fin d’après-midi ou en soirée. La journée est longue : partir tôt permet de profiter davantage de Chefchaouen."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/meknes-et-volubilis-depuis-fes/\">Meknès et Volubilis depuis Fès</a> ou <a href=\"/fr/tours/ifrane-et-azrou-depuis-fes/\">Ifrane et Azrou depuis Fès</a>.</p>",
+      "includes": [
+        "Transport privé",
+        "Guide/chauffeur local",
+        "Départ entre 7 h 30 et 8 h"
+      ],
+      "excludes": [
+        "Repas",
+        "Droits d’entrée",
+        "Pourboires"
+      ],
+      "seoTitle": "Excursion à Chefchaouen depuis Fès en une journée",
+      "h1": "Excursion à Chefchaouen depuis Fès en une journée",
+      "faq": [
+        {
+          "q": "Peut-on visiter Chefchaouen depuis Fès en une journée ?",
+          "a": "Oui. Vous quittez Fès entre 7 h 30 et 8 h, passez une partie de la journée à Chefchaouen et rentrez à Fès en soirée. La journée est longue : pour prendre votre temps, nous pouvons prévoir une nuit sur place dans un circuit sur mesure."
+        },
+        {
+          "q": "Combien de temps faut-il pour aller de Fès à Chefchaouen ?",
+          "a": "Environ trois heures et demie à quatre heures par trajet, selon la circulation et les arrêts."
+        },
+        {
+          "q": "Que voir à Chefchaouen en une journée ?",
+          "a": "La médina bleue, la place Uta el Hammam et sa kasbah, les boutiques d’artisanat et le quartier de Ras el Maa, où l’eau descend de la montagne."
+        },
+        {
+          "q": "Est-ce une excursion privée ?",
+          "a": "Oui. Vous voyagez en transport privé avec un guide/chauffeur local. Les voyageurs en solo sont aussi les bienvenus."
+        }
+      ]
+    },
+    "de": {
+      "slug": "chefchaouen-ab-fes",
+      "name": "Chefchaouen ab Fès",
+      "description": "Privater Tagesausflug von Fès nach Chefchaouen: Abfahrt zwischen 7:30 und 8:00 Uhr, Zeit in der blauen Medina und Rückkehr nach Fès am Abend.",
+      "summary": "Ein Tag in der blauen Stadt im Rif: die Medina, der Platz Uta el Hammam und die blau gestrichenen Gassen.",
+      "imageAlt": "Blick auf Chefchaouen, die blaue Stadt, im Rif-Gebirge",
+      "duration": "1 Tag",
+      "route": [
+        "Fès",
+        "Chefchaouen",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Chefchaouen – Fès",
+          "text": "Wir starten zwischen 7:30 und 8:00 Uhr an Ihrer Unterkunft in Fès, im Privatfahrzeug mit lokalem Guide/Fahrer, und fahren nach Norden bis Chefchaouen im Rif-Gebirge.\n\nIn der blauen Stadt haben Sie Zeit, die Medina in Ihrem Tempo zu entdecken: die blau gestrichenen Gassen, den Platz Uta el Hammam mit seiner Kasbah, die Kunsthandwerksläden und das Viertel Ras el Maa. Mittagessen können Sie dort auf eigene Kosten.\n\nAm Nachmittag geht es zurück nach Fès, die Ankunft ist am späten Nachmittag oder Abend. Der Tag ist lang, deshalb lohnt sich ein früher Start."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/meknes-und-volubilis-ab-fes/\">Meknès und Volubilis ab Fès</a> oder <a href=\"/de/tours/ifrane-und-azrou-ab-fes/\">Ifrane und Azrou ab Fès</a>.</p>",
+      "includes": [
+        "Privattransport",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Abfahrt zwischen 7:30 und 8:00 Uhr"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Eintrittsgelder",
+        "Trinkgelder"
+      ],
+      "seoTitle": "Tagesausflug Chefchaouen ab Fès | Privattour",
+      "h1": "Tagesausflug Chefchaouen ab Fès",
+      "faq": [
+        {
+          "q": "Kann man Chefchaouen von Fès aus an einem Tag besuchen?",
+          "a": "Ja. Sie fahren zwischen 7:30 und 8:00 Uhr in Fès ab, verbringen einen Teil des Tages in Chefchaouen und kehren am Abend nach Fès zurück. Der Tag ist lang: Wenn Sie mehr Ruhe möchten, planen wir in einer maßgeschneiderten Tour eine Nacht dort ein."
+        },
+        {
+          "q": "Wie lange dauert die Fahrt von Fès nach Chefchaouen?",
+          "a": "Etwa dreieinhalb bis vier Stunden pro Strecke, je nach Verkehr und Pausen."
+        },
+        {
+          "q": "Was kann man in Chefchaouen an einem Tag sehen?",
+          "a": "Die blaue Medina, den Platz Uta el Hammam mit seiner Kasbah, Kunsthandwerksläden und das Viertel Ras el Maa, wo das Wasser vom Berg herabfließt."
+        },
+        {
+          "q": "Ist das ein privater Ausflug?",
+          "a": "Ja. Sie reisen im Privatfahrzeug mit lokalem Guide/Fahrer. Auch Alleinreisende sind willkommen."
+        }
+      ]
+    }
+  }
+}

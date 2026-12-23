@@ -32,5 +32,12 @@
     "description": "Marokko allein bereisen, mit lokalem Guide: Sahara, Königsstädte und Ausflüge ab Marrakesch, Fès, Casablanca und Tanger. Zahlung erst beim Treffen.",
     "ogImageAlt": "Reisende auf Dromedaren in den Dünen der Sahara",
     "lastmod": "2026-12-23"
+  },
+  "excursionsFez": {
+    "path": "/de/tagesausfluege-ab-fes/",
+    "title": "Tagesausflüge ab Fès: Chefchaouen, Volubilis und Azrou",
+    "description": "Private Tagesausflüge ab Fès mit lokalem Guide: Chefchaouen, Meknès und Volubilis oder Ifrane, Azrou und der Zedernwald mit seinen Affen.",
+    "ogImageAlt": "Blick auf Chefchaouen, die blaue Stadt, im Rif-Gebirge",
+    "lastmod": "2026-12-23"
   }
 }

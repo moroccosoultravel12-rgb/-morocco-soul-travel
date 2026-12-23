@@ -32,5 +32,12 @@
     "description": "Circuits au Maroc pour voyageurs en solo avec guide local : désert du Sahara, villes impériales et excursions depuis Marrakech, Fès, Casablanca et Tanger.",
     "ogImageAlt": "Voyageurs à dos de dromadaire dans les dunes du Sahara",
     "lastmod": "2026-12-23"
+  },
+  "excursionsFez": {
+    "path": "/fr/excursions-depuis-fes/",
+    "title": "Excursions depuis Fès : Chefchaouen, Volubilis et Azrou",
+    "description": "Excursions privées d’une journée depuis Fès avec guide local : Chefchaouen, Meknès et Volubilis, ou Ifrane, Azrou et la forêt de cèdres.",
+    "ogImageAlt": "Vue de Chefchaouen, la ville bleue, dans les montagnes du Rif",
+    "lastmod": "2026-12-23"
   }
 }

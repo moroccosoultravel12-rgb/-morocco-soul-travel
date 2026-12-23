@@ -32,5 +32,12 @@
     "description": "Tours por Marruecos para viajeros solos con guía local: desierto, ciudades imperiales y excursiones desde Marrakech, Fez, Casablanca y Tánger.",
     "ogImageAlt": "Viajeros en dromedario entre las dunas del Sahara",
     "lastmod": "2026-12-23"
+  },
+  "excursionsFez": {
+    "path": "/excursiones-desde-fez/",
+    "title": "Excursiones desde Fez: Chefchaouen, Volubilis y Azrou",
+    "description": "Excursiones privadas de un día desde Fez con guía local: Chefchaouen, Meknes y Volubilis, o Ifrane, Azrou y el bosque de cedros.",
+    "ogImageAlt": "Vista de Chefchaouen, la ciudad azul, entre las montañas del Rif",
+    "lastmod": "2026-12-23"
   }
 }

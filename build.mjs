@@ -59,6 +59,7 @@ for (const t of tours) {
 }
 const inGroup = (g) => tours.filter((t) => t.group === g);
 const homeOrder = [...site.featured.map((id) => byId[id]), ...tours.filter((t) => !site.featured.includes(t.id))];
+const hubOf = (x) => (x.from === 'fez' ? 'excursionsFez' : 'excursions'); // the page that lists a day trip
 const count = { all: tours.length, ...Object.fromEntries(site.groups.map((g) => [g, inGroup(g).length])) };
 
 // ---------- assets (the file name carries a hash of its content, so browsers can cache it forever)
@@ -129,7 +130,7 @@ const footerTours = (l) => {
   const block = (g) => `<p class="fh">${esc(t.groups[g])}</p><ul>${inGroup(g).map((x) => link(x.path[l], x.langs[l].name)).join('')}</ul>`;
   const [first, ...rest] = site.groups.filter((g) => g !== 'excursiones');
   return `      <div>${block(first)}</div>\n      <div>${rest.map(block).join('')}</div>\n`
-    + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`).replace(/<\/ul>$/, `${link(pages[l].solo.path, t.soloName)}</ul>`)}`;
+    + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`).replace(/<\/ul>$/, `${link(pages[l].excursionsFez.path, t.excursionsFezName)}${link(pages[l].solo.path, t.soloName)}</ul>`)}`;
 };
 
 // ---------- top menu: the lists under each arrow are read from the home page itself, so they always match it
@@ -160,7 +161,7 @@ const navMenu = (l, anchor) => {
   return `<ul>${[
     drop(t.nav.tours, item('tours', t.allTours, ' data-filter-link="all"')
       + site.groups.filter((g) => g !== 'excursiones').map((g) => item('tours', t.groups[g], ` data-filter-link="${g}"`)).join('')
-      + link(pages[l].excursions.path, t.excursionsName) + link(pages[l].solo.path, t.soloName)),
+      + link(pages[l].excursions.path, t.excursionsName) + link(pages[l].excursionsFez.path, t.excursionsFezName) + link(pages[l].solo.path, t.soloName)),
     drop(t.nav.why, numbered('porque', p.porque)),
     drop(t.nav.how, numbered('como', p.como)),
     drop(t.nav.about, item('sobre', p.eyebrow('sobre')) + item('fundador', `Ibrahim Alaoui · ${t.founderTitle}`) + item('opiniones', p.eyebrow('opiniones'))),
@@ -226,11 +227,11 @@ for (const l of LANGS) {
 for (const x of tours) for (const l of LANGS) {
   const t = i18n[l], c = x.langs[l], url = abs(x.path[l]), image = `/img/tours/${x.id}.webp`;
   const title = c.seoTitle ?? `${c.name} | ${site.name}`;
-  const [crumbHref, crumbName] = x.group === 'excursiones' ? [pages[l].excursions.path, t.excursionsName] : [`${homeOf(l)}#tours`, t.nav.tours];
+  const [crumbHref, crumbName] = x.group === 'excursiones' ? [pages[l][hubOf(x)].path, t[`${hubOf(x)}Name`]] : [`${homeOf(l)}#tours`, t.nav.tours];
   const days = c.days.map((d, i) => `<details${i ? '' : ' open'}><summary><span class="day">${esc(t.day)}<span class="dn">${i + 1}</span></span><span class="dt">${esc(d.title)}</span></summary>${d.text.split('\n\n').map((p) => `<p>${esc(p)}</p>`).join('')}</details>`).join('');
   const main = render(tpl.tour, {
     icon, site, t, id: x.id, home: homeOf(l), crumbHref, crumbName, name: c.name, h1: c.h1 ?? c.name, lead: c.description,
-    lead2: c.introHtml ?? '', alt: c.imageAlt, duration: c.duration, groupName: t.groups[x.group], departure: t.groups[x.group],
+    lead2: c.introHtml ?? '', alt: c.imageAlt, duration: c.duration, groupName: t.groups[x.group], departure: x.group === 'excursiones' ? c.route[0] : t.groups[x.group],
     price: c.price ?? t.defaultPrice, route: c.route.join(' → '), pills: c.route.slice(0, 3).map((s) => `<span>${esc(s)}</span>`).join(''),
     points: c.points ? `<ul class="quote-points">${li(c.points)}</ul>` : '',
     waTour: urlenc(t.waTour.replace('{name}', c.name)), mailSubject: urlenc(c.name), days, routeLinks: c.routeLinksHtml ?? '',
@@ -252,7 +253,9 @@ for (const x of tours) for (const l of LANGS) {
 // ---------- solo travellers: every tour, listed by departure city
 for (const l of LANGS) {
   const p = pages[l].solo, url = abs(p.path), t = i18n[l], list = site.soloPage.map((id) => byId[id]);
-  const cities = site.groups.map((g) => `<div><h3>${g === 'excursiones' ? `<a href="${pages[l].excursions.path}">${esc(t.excursionsName)}</a>` : esc(t.groups[g])}</h3><ul>${inGroup(g).map((x) => `<li><a href="${x.path[l]}">${esc(x.langs[l].name)}</a><span>${esc(x.langs[l].summary)}</span></li>`).join('')}</ul></div>`).join('');
+  const lists = [...site.groups.filter((g) => g !== 'excursiones').map((g) => [esc(t.groups[g]), inGroup(g)]),
+    ...['excursions', 'excursionsFez'].map((h) => [`<a href="${pages[l][h].path}">${esc(t[`${h}Name`])}</a>`, inGroup('excursiones').filter((x) => hubOf(x) === h)])];
+  const cities = lists.map(([name, xs]) => `<div><h3>${name}</h3><ul>${xs.map((x) => `<li><a href="${x.path[l]}">${esc(x.langs[l].name)}</a><span>${esc(x.langs[l].summary)}</span></li>`).join('')}</ul></div>`).join('');
   const main = body(l, 'solo', { cards: list.map((x) => card(x, l, false)).join(''), cities, waSolo: urlenc(t.waSolo) });
   page({
     l, ...p, paths: pathsOf('solo'), main, preload: `/img/tours/${list[0].id}.webp`, ogImage: `/img/tours/${list[0].id}-og.jpg`, priority: '0.8',
@@ -263,12 +266,12 @@ for (const l of LANGS) {
 }
 
 // ---------- day trips, privacy, 404
-for (const l of LANGS) {
-  const p = pages[l].excursions, url = abs(p.path), list = site.excursionsPage.map((id) => byId[id]);
-  const main = body(l, 'excursions', { cards: list.map((t) => card(t, l, false)).join('') });
+for (const hub of ['excursions', 'excursionsFez']) for (const l of LANGS) {
+  const p = pages[l][hub], url = abs(p.path), list = site[`${hub}Page`].map((id) => byId[id]);
+  const main = body(l, hub, { cards: list.map((t) => card(t, l, false)).join('') });
   page({
-    l, ...p, paths: pathsOf('excursions'), main, ogImage: `/img/tours/${list[0].id}-og.jpg`, priority: '0.7',
-    graph: [breadcrumb(url, [[i18n[l].homeName, abs(homeOf(l))], [i18n[l].excursionsName, url]]),
+    l, ...p, paths: pathsOf(hub), main, ogImage: `/img/tours/${list[0].id}-og.jpg`, priority: '0.7',
+    graph: [breadcrumb(url, [[i18n[l].homeName, abs(homeOf(l))], [i18n[l][`${hub}Name`], url]]),
       { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), breadcrumb: ref(`${url}#breadcrumb`), mainEntity: { '@type': 'ItemList', itemListElement: tourList(list, l) } },
       faqPage(parseFaq(main), l, `${url}#faq`)],
   });
@@ -288,12 +291,12 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 let index = render(read('content/llms/index.txt'), { site, count }, true);
 for (const l of ['en', 'es', 'de', 'fr']) {
   const t = i18n[l], p = pages[l];
-  index += `## ${LANG_NAMES[l]}\n\n- [Home](${abs(p.home.path)})${l === 'en' ? ': overview, FAQ and contact' : ''}\n- [${t.excursionsName}](${abs(p.excursions.path)}): ${p.excursions.description}\n- [${t.soloName}](${abs(p.solo.path)}): ${p.solo.description}\n`
+  index += `## ${LANG_NAMES[l]}\n\n- [Home](${abs(p.home.path)})${l === 'en' ? ': overview, FAQ and contact' : ''}\n- [${t.excursionsName}](${abs(p.excursions.path)}): ${p.excursions.description}\n- [${t.excursionsFezName}](${abs(p.excursionsFez.path)}): ${p.excursionsFez.description}\n- [${t.soloName}](${abs(p.solo.path)}): ${p.solo.description}\n`
     + homeOrder.map((x) => `- [${x.langs[l].name}](${abs(x.path[l])}): ${x.langs[l].description}\n`).join('')
     + `\nFull text${l === 'en' ? ' of all tours in English' : ''}: ${abs(`/llms-full.${l}.txt`)}\n${l === 'fr' ? '' : '\n'}`;
   const blocks = homeOrder.map((x) => {
     const c = x.langs[l];
-    return [`### ${c.name}`, `URL: ${abs(x.path[l])}`, `- ${t.duration}: ${c.duration}\n- ${t.departure}: ${t.groups[x.group]}\n- ${t.route}: ${c.route.join(' → ')}`, c.summary,
+    return [`### ${c.name}`, `URL: ${abs(x.path[l])}`, `- ${t.duration}: ${c.duration}\n- ${t.departure}: ${x.group === 'excursiones' ? c.route[0] : t.groups[x.group]}\n- ${t.route}: ${c.route.join(' → ')}`, c.summary,
       `#### ${t.itinerary}`, ...c.days.map((d, i) => `${t.day} ${i + 1}: ${d.title}\n${d.text}`),
       `#### ${t.includes}`, c.includes.map((s) => `- ${s}`).join('\n'), `#### ${t.excludes}`, c.excludes.map((s) => `- ${s}`).join('\n'), ...(c.note ? [`${t.note}: ${c.note}`] : []),
       ...(c.faq ?? []).map((f) => `#### ${f.q}\n\n${f.a}`)].join('\n\n');
@@ -303,7 +306,7 @@ for (const l of ['en', 'es', 'de', 'fr']) {
 write('llms.txt', index);
 
 // ---------- permanent redirects: addresses of the older website, and page addresses typed without the final slash
-const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'solo', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
+const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'excursionsFez', 'solo', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
 // Rules with * go last: Cloudflare counts every rule after the first * towards a limit of 100 and then refuses to publish
 const redirects = [...read('content/old-urls.txt').split('\n').filter((x) => x.startsWith('/')).map((x) => `${x} 301`),
   ...pagePaths.map((p) => `${p.slice(0, -1)} ${p} 301`)];

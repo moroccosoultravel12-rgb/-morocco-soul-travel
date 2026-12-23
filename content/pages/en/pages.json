@@ -32,5 +32,12 @@
     "description": "Morocco solo tours with a local guide: Sahara desert, imperial cities and day trips from Marrakech, Fez, Casablanca and Tangier. Pay when we meet.",
     "ogImageAlt": "Travellers riding camels among the Sahara dunes",
     "lastmod": "2026-12-23"
+  },
+  "excursionsFez": {
+    "path": "/en/day-trips-from-fez/",
+    "title": "Day Trips from Fez: Chefchaouen, Volubilis and Azrou",
+    "description": "Private day trips from Fez with a local guide: Chefchaouen, Meknes and Volubilis, or Ifrane, Azrou and the cedar forest with its monkeys.",
+    "ogImageAlt": "View of Chefchaouen, the blue city, in the Rif mountains",
+    "lastmod": "2026-12-23"
   }
 }

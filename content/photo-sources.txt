@@ -12,3 +12,6 @@ tanger-6: 31661542
 merzouga-3: 30320422
 salida-excursiones: 30549531
 salida-fez: sent by the owner
+exc-fez-chefchaouen: 22717147
+exc-fez-meknes: 18767562
+exc-fez-ifrane: 30320568

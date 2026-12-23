@@ -1,0 +1,209 @@
+{
+  "id": "exc-fez-ifrane",
+  "group": "excursiones",
+  "from": "fez",
+  "lastmod": "2026-12-23",
+  "related": [
+    "exc-fez-meknes",
+    "exc-fez-chefchaouen",
+    "fez-marrakech-5"
+  ],
+  "langs": {
+    "es": {
+      "slug": "ifrane-y-azrou-desde-fez",
+      "name": "Ifrane y Azrou desde Fez",
+      "description": "Excursión privada de un día desde Fez al Medio Atlas: Ifrane, Azrou y el bosque de cedros donde viven los macacos de Berbería. Regreso a Fez.",
+      "summary": "El Medio Atlas en un día: Ifrane, Azrou y los monos del bosque de cedros.",
+      "imageAlt": "Macaco de Berbería con su cría en el bosque de Azrou",
+      "duration": "1 día",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Azrou",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Bosque de cedros – Fez",
+          "text": "Salimos de tu alojamiento en Fez en transporte privado con un guía/conductor local y subimos hacia el Medio Atlas. La hora de salida se acuerda contigo al reservar.\n\nLa primera parada es Ifrane, conocida como la Suiza de Marruecos por sus casas de tejados inclinados y su aire de montaña. Después seguimos hasta Azrou y visitamos el bosque de cedros, donde viven en libertad los macacos de Berbería.\n\nLas comidas y las propinas no están incluidas. Tras la visita al bosque volvemos a Fez en el mismo día."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/chefchaouen-desde-fez/\">Chefchaouen desde Fez</a> o <a href=\"/tours/meknes-y-volubilis-desde-fez/\">Meknes y Volubilis desde Fez</a>.</p>",
+      "includes": [
+        "Transporte privado",
+        "Guía/conductor local"
+      ],
+      "excludes": [
+        "Comidas",
+        "Propinas"
+      ],
+      "seoTitle": "Excursión a Ifrane y Azrou desde Fez: bosque de cedros",
+      "h1": "Excursión a Ifrane y Azrou desde Fez: bosque de cedros",
+      "faq": [
+        {
+          "q": "¿Dónde se ven los monos cerca de Fez?",
+          "a": "En el bosque de cedros de Azrou, en el Medio Atlas, donde viven en libertad los macacos de Berbería. Esta excursión pasa por Ifrane y por el bosque."
+        },
+        {
+          "q": "¿A qué distancia está Ifrane de Fez?",
+          "a": "A unos 65 kilómetros, algo más de una hora por carretera."
+        },
+        {
+          "q": "¿Es una excursión adecuada para niños?",
+          "a": "Sí, es un día tranquilo de naturaleza y sin caminatas obligatorias. Los monos son animales salvajes: lo mejor es mirarlos a cierta distancia y no darles de comer."
+        },
+        {
+          "q": "¿A qué hora se sale?",
+          "a": "La hora se acuerda contigo al reservar. Te recogemos en tu alojamiento de Fez y volvemos a Fez en el mismo día."
+        }
+      ]
+    },
+    "en": {
+      "slug": "ifrane-and-azrou-day-trip-from-fez",
+      "name": "Ifrane and Azrou Day Trip from Fez",
+      "description": "Private day trip from Fez to the Middle Atlas: Ifrane, Azrou and the cedar forest where Barbary macaques live. Return to Fez the same day.",
+      "summary": "The Middle Atlas in a day: Ifrane, Azrou and the monkeys of the cedar forest.",
+      "imageAlt": "Barbary macaque with her baby in the forest of Azrou",
+      "duration": "1 day",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Azrou",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Cedar Forest – Fez",
+          "text": "We leave your accommodation in Fez in private transport with a local guide/driver and climb into the Middle Atlas. The departure time is agreed with you when you book.\n\nThe first stop is Ifrane, known as the Moroccan Switzerland for its sloping roofs and mountain air. We then continue to Azrou and visit the cedar forest, where Barbary macaques live in the wild.\n\nMeals and tips are not included. After the visit to the forest we return to Fez the same day."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/chefchaouen-day-trip-from-fez/\">Chefchaouen Day Trip from Fez</a> or <a href=\"/en/tours/meknes-and-volubilis-day-trip-from-fez/\">Meknes and Volubilis Day Trip from Fez</a>.</p>",
+      "includes": [
+        "Private transport",
+        "Local guide/driver"
+      ],
+      "excludes": [
+        "Meals",
+        "Tips"
+      ],
+      "seoTitle": "Ifrane, Azrou and Cedar Forest Day Trip from Fez",
+      "h1": "Ifrane, Azrou and Cedar Forest Day Trip from Fez",
+      "faq": [
+        {
+          "q": "Where can you see monkeys near Fez?",
+          "a": "In the cedar forest of Azrou, in the Middle Atlas, where Barbary macaques live in the wild. This day trip visits Ifrane and the forest."
+        },
+        {
+          "q": "How far is Ifrane from Fez?",
+          "a": "About 65 kilometres, a little over an hour by road."
+        },
+        {
+          "q": "Is this day trip suitable for children?",
+          "a": "Yes, it is a relaxed day in nature with no compulsory hiking. The monkeys are wild animals, so it is best to watch them from a short distance and not to feed them."
+        },
+        {
+          "q": "What time does the trip leave?",
+          "a": "The time is agreed with you when you book. We pick you up at your accommodation in Fez and return to Fez the same day."
+        }
+      ]
+    },
+    "fr": {
+      "slug": "ifrane-et-azrou-depuis-fes",
+      "name": "Ifrane et Azrou depuis Fès",
+      "description": "Excursion privée d’une journée depuis Fès dans le Moyen Atlas : Ifrane, Azrou et la forêt de cèdres où vivent les macaques. Retour à Fès.",
+      "summary": "Le Moyen Atlas en une journée : Ifrane, Azrou et les singes de la forêt de cèdres.",
+      "imageAlt": "Macaque de Barbarie et son petit dans la forêt d’Azrou",
+      "duration": "1 jour",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Azrou",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Forêt de cèdres – Fès",
+          "text": "Nous partons de votre hébergement à Fès en transport privé avec un guide/chauffeur local et montons vers le Moyen Atlas. L’heure de départ est fixée avec vous lors de la réservation.\n\nLe premier arrêt est Ifrane, surnommée la Suisse marocaine pour ses toits en pente et son air de montagne. Nous continuons ensuite jusqu’à Azrou et visitons la forêt de cèdres, où les macaques de Barbarie vivent en liberté.\n\nLes repas et les pourboires ne sont pas compris. Après la visite de la forêt, nous rentrons à Fès le jour même."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/chefchaouen-depuis-fes-en-une-journee/\">Chefchaouen depuis Fès en une journée</a> ou <a href=\"/fr/tours/meknes-et-volubilis-depuis-fes/\">Meknès et Volubilis depuis Fès</a>.</p>",
+      "includes": [
+        "Transport privé",
+        "Guide/chauffeur local"
+      ],
+      "excludes": [
+        "Repas",
+        "Pourboires"
+      ],
+      "seoTitle": "Excursion à Ifrane et Azrou depuis Fès, forêt de cèdres",
+      "h1": "Excursion à Ifrane et Azrou depuis Fès, forêt de cèdres",
+      "faq": [
+        {
+          "q": "Où voir des singes près de Fès ?",
+          "a": "Dans la forêt de cèdres d’Azrou, dans le Moyen Atlas, où les macaques de Barbarie vivent en liberté. Cette excursion passe par Ifrane et par la forêt."
+        },
+        {
+          "q": "À quelle distance de Fès se trouve Ifrane ?",
+          "a": "À environ 65 kilomètres, un peu plus d’une heure de route."
+        },
+        {
+          "q": "Cette excursion convient-elle aux enfants ?",
+          "a": "Oui, c’est une journée tranquille dans la nature, sans randonnée obligatoire. Les singes sont des animaux sauvages : mieux vaut les observer à une certaine distance et ne pas les nourrir."
+        },
+        {
+          "q": "À quelle heure part l’excursion ?",
+          "a": "L’heure est fixée avec vous lors de la réservation. Nous venons vous chercher à votre hébergement à Fès et rentrons à Fès le jour même."
+        }
+      ]
+    },
+    "de": {
+      "slug": "ifrane-und-azrou-ab-fes",
+      "name": "Ifrane und Azrou ab Fès",
+      "description": "Privater Tagesausflug ab Fès in den Mittleren Atlas: Ifrane, Azrou und der Zedernwald, in dem Berberaffen leben. Rückkehr am selben Tag.",
+      "summary": "Der Mittlere Atlas an einem Tag: Ifrane, Azrou und die Affen im Zedernwald.",
+      "imageAlt": "Berberaffe mit Jungtier im Wald von Azrou",
+      "duration": "1 Tag",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Azrou",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Zedernwald – Fès",
+          "text": "Wir starten an Ihrer Unterkunft in Fès, im Privatfahrzeug mit lokalem Guide/Fahrer, und fahren hinauf in den Mittleren Atlas. Die Abfahrtszeit vereinbaren wir mit Ihnen bei der Buchung.\n\nDer erste Halt ist Ifrane, wegen seiner Schrägdächer und der Bergluft auch marokkanische Schweiz genannt. Danach geht es weiter nach Azrou und in den Zedernwald, in dem Berberaffen in freier Natur leben.\n\nMahlzeiten und Trinkgelder sind nicht enthalten. Nach dem Besuch im Wald kehren wir am selben Tag nach Fès zurück."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/chefchaouen-ab-fes/\">Chefchaouen ab Fès</a> oder <a href=\"/de/tours/meknes-und-volubilis-ab-fes/\">Meknès und Volubilis ab Fès</a>.</p>",
+      "includes": [
+        "Privattransport",
+        "Lokale Reiseleitung bzw. Fahrer"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Trinkgelder"
+      ],
+      "seoTitle": "Tagesausflug Ifrane und Azrou ab Fès: Zedernwald",
+      "h1": "Tagesausflug Ifrane und Azrou ab Fès: Zedernwald",
+      "faq": [
+        {
+          "q": "Wo kann man in der Nähe von Fès Affen sehen?",
+          "a": "Im Zedernwald von Azrou im Mittleren Atlas, wo Berberaffen in freier Natur leben. Dieser Ausflug führt über Ifrane in den Wald."
+        },
+        {
+          "q": "Wie weit ist Ifrane von Fès entfernt?",
+          "a": "Etwa 65 Kilometer, etwas mehr als eine Stunde Fahrt."
+        },
+        {
+          "q": "Ist der Ausflug für Kinder geeignet?",
+          "a": "Ja, es ist ein ruhiger Tag in der Natur ohne Pflichtwanderung. Die Affen sind Wildtiere: Beobachten Sie sie am besten mit etwas Abstand und füttern Sie sie nicht."
+        },
+        {
+          "q": "Wann beginnt der Ausflug?",
+          "a": "Die Uhrzeit vereinbaren wir mit Ihnen bei der Buchung. Wir holen Sie an Ihrer Unterkunft in Fès ab und bringen Sie am selben Tag zurück."
+        }
+      ]
+    }
+  }
+}

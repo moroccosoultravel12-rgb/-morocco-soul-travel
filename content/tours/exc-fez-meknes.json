@@ -1,0 +1,217 @@
+{
+  "id": "exc-fez-meknes",
+  "group": "excursiones",
+  "from": "fez",
+  "lastmod": "2026-12-23",
+  "related": [
+    "exc-fez-chefchaouen",
+    "exc-fez-ifrane",
+    "imperiales-fez-6"
+  ],
+  "langs": {
+    "es": {
+      "slug": "meknes-y-volubilis-desde-fez",
+      "name": "Meknes y Volubilis desde Fez",
+      "description": "Excursión privada de un día desde Fez a la ciudad imperial de Meknes y las ruinas romanas de Volubilis, con salida a las 8:30 y regreso a Fez.",
+      "summary": "Una ciudad imperial y las ruinas romanas de Volubilis en un solo día desde Fez.",
+      "imageAlt": "Ruinas de la basílica romana de Volubilis, con las montañas al fondo",
+      "duration": "1 día",
+      "route": [
+        "Fez",
+        "Meknes",
+        "Volubilis",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Meknes – Volubilis – Fez",
+          "text": "Salimos de tu alojamiento en Fez a las 8:30, en transporte privado con un guía/conductor local.\n\nEn el día se visitan dos lugares Patrimonio de la Humanidad. Meknes es una de las cuatro ciudades imperiales de Marruecos, antigua capital del sultán Moulay Ismail y conocida por la puerta de Bab Mansour. Volubilis conserva los restos de una ciudad romana, con su basílica, el arco de triunfo y mosaicos.\n\nLas entradas y la comida no están incluidas. Después de las visitas volvemos a Fez en el mismo día."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/chefchaouen-desde-fez/\">Chefchaouen desde Fez</a> o <a href=\"/tours/ifrane-y-azrou-desde-fez/\">Ifrane y Azrou desde Fez</a>.</p>",
+      "includes": [
+        "Transporte privado",
+        "Guía/conductor local",
+        "Salida a las 8:30"
+      ],
+      "excludes": [
+        "Comidas",
+        "Entradas",
+        "Propinas"
+      ],
+      "seoTitle": "Excursión a Meknes y Volubilis desde Fez",
+      "h1": "Excursión a Meknes y Volubilis desde Fez",
+      "faq": [
+        {
+          "q": "¿Se pueden ver Meknes y Volubilis en un día desde Fez?",
+          "a": "Sí. Están cerca una de la otra, así que se visitan las dos en el mismo día, con salida de Fez a las 8:30 y regreso a Fez."
+        },
+        {
+          "q": "¿A qué distancia está Meknes de Fez?",
+          "a": "A unos 60 kilómetros, alrededor de una hora por carretera."
+        },
+        {
+          "q": "¿Qué ver en Volubilis?",
+          "a": "Los restos de una ciudad romana: la basílica, el arco de triunfo y los mosaicos de sus casas. Es Patrimonio de la Humanidad."
+        },
+        {
+          "q": "¿Están incluidas las entradas?",
+          "a": "No. Las entradas, las comidas y las propinas no están incluidas. Sí lo están el transporte privado y el guía/conductor local."
+        }
+      ]
+    },
+    "en": {
+      "slug": "meknes-and-volubilis-day-trip-from-fez",
+      "name": "Meknes and Volubilis Day Trip from Fez",
+      "description": "Private day trip from Fez to the imperial city of Meknes and the Roman ruins of Volubilis. Leave at 8:30 am and return to Fez the same day.",
+      "summary": "An imperial city and the Roman ruins of Volubilis in a single day from Fez.",
+      "imageAlt": "Ruins of the Roman basilica at Volubilis, with mountains behind",
+      "duration": "1 day",
+      "route": [
+        "Fez",
+        "Meknes",
+        "Volubilis",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Fez – Meknes – Volubilis – Fez",
+          "text": "We leave your accommodation in Fez at 8:30 am, in private transport with a local guide/driver.\n\nThe day takes in two World Heritage Sites. Meknes is one of the four imperial cities of Morocco, once the capital of Sultan Moulay Ismail and known for the Bab Mansour gate. Volubilis preserves the remains of a Roman town, with its basilica, triumphal arch and mosaics.\n\nEntrance fees and lunch are not included. After the visits we return to Fez the same day."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/chefchaouen-day-trip-from-fez/\">Chefchaouen Day Trip from Fez</a> or <a href=\"/en/tours/ifrane-and-azrou-day-trip-from-fez/\">Ifrane and Azrou Day Trip from Fez</a>.</p>",
+      "includes": [
+        "Private transport",
+        "Local guide/driver",
+        "Departure at 8:30 am"
+      ],
+      "excludes": [
+        "Meals",
+        "Entrance fees",
+        "Tips"
+      ],
+      "seoTitle": "Meknes and Volubilis Day Trip from Fez",
+      "h1": "Meknes and Volubilis Day Trip from Fez",
+      "faq": [
+        {
+          "q": "Can you see Meknes and Volubilis in one day from Fez?",
+          "a": "Yes. They are close to each other, so you visit both on the same day, leaving Fez at 8:30 am and returning to Fez."
+        },
+        {
+          "q": "How far is Meknes from Fez?",
+          "a": "About 60 kilometres, around an hour by road."
+        },
+        {
+          "q": "What is there to see in Volubilis?",
+          "a": "The remains of a Roman town: the basilica, the triumphal arch and the mosaics in its houses. It is a World Heritage Site."
+        },
+        {
+          "q": "Are entrance fees included?",
+          "a": "No. Entrance fees, meals and tips are not included. Private transport and the local guide/driver are."
+        }
+      ]
+    },
+    "fr": {
+      "slug": "meknes-et-volubilis-depuis-fes",
+      "name": "Meknès et Volubilis depuis Fès",
+      "description": "Excursion privée d’une journée depuis Fès : la ville impériale de Meknès et les ruines romaines de Volubilis. Départ à 8 h 30, retour à Fès.",
+      "summary": "Une ville impériale et les ruines romaines de Volubilis en une seule journée depuis Fès.",
+      "imageAlt": "Ruines de la basilique romaine de Volubilis, avec les montagnes en arrière-plan",
+      "duration": "1 jour",
+      "route": [
+        "Fès",
+        "Meknès",
+        "Volubilis",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Meknès – Volubilis – Fès",
+          "text": "Nous partons de votre hébergement à Fès à 8 h 30, en transport privé avec un guide/chauffeur local.\n\nLa journée réunit deux sites classés au patrimoine mondial. Meknès est l’une des quatre villes impériales du Maroc, ancienne capitale du sultan Moulay Ismaïl, connue pour la porte Bab Mansour. Volubilis conserve les vestiges d’une ville romaine, avec sa basilique, son arc de triomphe et ses mosaïques.\n\nLes droits d’entrée et le déjeuner ne sont pas compris. Après les visites, nous rentrons à Fès le jour même."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/chefchaouen-depuis-fes-en-une-journee/\">Chefchaouen depuis Fès en une journée</a> ou <a href=\"/fr/tours/ifrane-et-azrou-depuis-fes/\">Ifrane et Azrou depuis Fès</a>.</p>",
+      "includes": [
+        "Transport privé",
+        "Guide/chauffeur local",
+        "Départ à 8 h 30"
+      ],
+      "excludes": [
+        "Repas",
+        "Droits d’entrée",
+        "Pourboires"
+      ],
+      "seoTitle": "Excursion à Meknès et Volubilis depuis Fès",
+      "h1": "Excursion à Meknès et Volubilis depuis Fès",
+      "faq": [
+        {
+          "q": "Peut-on voir Meknès et Volubilis en une journée depuis Fès ?",
+          "a": "Oui. Les deux sites sont proches l’un de l’autre : vous les visitez le même jour, avec un départ de Fès à 8 h 30 et un retour à Fès."
+        },
+        {
+          "q": "À quelle distance de Fès se trouve Meknès ?",
+          "a": "À environ 60 kilomètres, soit à peu près une heure de route."
+        },
+        {
+          "q": "Que voir à Volubilis ?",
+          "a": "Les vestiges d’une ville romaine : la basilique, l’arc de triomphe et les mosaïques des maisons. Le site est classé au patrimoine mondial."
+        },
+        {
+          "q": "Les droits d’entrée sont-ils compris ?",
+          "a": "Non. Les droits d’entrée, les repas et les pourboires ne sont pas compris. Le transport privé et le guide/chauffeur local le sont."
+        }
+      ]
+    },
+    "de": {
+      "slug": "meknes-und-volubilis-ab-fes",
+      "name": "Meknès und Volubilis ab Fès",
+      "description": "Privater Tagesausflug ab Fès in die Königsstadt Meknès und zu den römischen Ruinen von Volubilis. Abfahrt um 8:30 Uhr, Rückkehr am selben Tag.",
+      "summary": "Eine Königsstadt und die römischen Ruinen von Volubilis an einem Tag ab Fès.",
+      "imageAlt": "Ruinen der römischen Basilika von Volubilis vor den Bergen",
+      "duration": "1 Tag",
+      "route": [
+        "Fès",
+        "Meknès",
+        "Volubilis",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Fès – Meknès – Volubilis – Fès",
+          "text": "Wir starten um 8:30 Uhr an Ihrer Unterkunft in Fès, im Privatfahrzeug mit lokalem Guide/Fahrer.\n\nDer Tag verbindet zwei Welterbestätten. Meknès ist eine der vier Königsstädte Marokkos, einst Hauptstadt des Sultans Moulay Ismail und bekannt für das Tor Bab Mansour. In Volubilis sind die Reste einer römischen Stadt erhalten, mit Basilika, Triumphbogen und Mosaiken.\n\nEintrittsgelder und Mittagessen sind nicht enthalten. Nach den Besichtigungen kehren wir am selben Tag nach Fès zurück."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/chefchaouen-ab-fes/\">Chefchaouen ab Fès</a> oder <a href=\"/de/tours/ifrane-und-azrou-ab-fes/\">Ifrane und Azrou ab Fès</a>.</p>",
+      "includes": [
+        "Privattransport",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Abfahrt um 8:30 Uhr"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Eintrittsgelder",
+        "Trinkgelder"
+      ],
+      "seoTitle": "Tagesausflug Meknès und Volubilis ab Fès",
+      "h1": "Tagesausflug Meknès und Volubilis ab Fès",
+      "faq": [
+        {
+          "q": "Kann man Meknès und Volubilis an einem Tag ab Fès besuchen?",
+          "a": "Ja. Beide Orte liegen nah beieinander, daher besuchen Sie sie am selben Tag, mit Abfahrt in Fès um 8:30 Uhr und Rückkehr nach Fès."
+        },
+        {
+          "q": "Wie weit ist Meknès von Fès entfernt?",
+          "a": "Etwa 60 Kilometer, rund eine Stunde Fahrt."
+        },
+        {
+          "q": "Was gibt es in Volubilis zu sehen?",
+          "a": "Die Reste einer römischen Stadt: die Basilika, den Triumphbogen und die Mosaiken in den Häusern. Volubilis gehört zum Weltkulturerbe."
+        },
+        {
+          "q": "Sind Eintrittsgelder enthalten?",
+          "a": "Nein. Eintrittsgelder, Mahlzeiten und Trinkgelder sind nicht enthalten. Privattransport und lokaler Guide/Fahrer schon."
+        }
+      ]
+    }
+  }
+}
