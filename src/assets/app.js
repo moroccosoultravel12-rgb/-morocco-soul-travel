@@ -144,6 +144,7 @@
     Array.prototype.slice.call(track.children).forEach(function (c) {
       var copy = c.cloneNode(true);
       copy.setAttribute('aria-hidden', 'true');
+      copy.querySelector('a').tabIndex = -1;
       track.appendChild(copy);
     });
     btn.hidden = false;
@@ -173,8 +174,8 @@
     row.addEventListener('touchstart', hold, { passive: true });
     row.addEventListener('touchend', release);
     row.addEventListener('touchcancel', release);
-    row.addEventListener('focus', hold);
-    row.addEventListener('blur', release);
+    row.addEventListener('focusin', hold);
+    row.addEventListener('focusout', release);
     btn.addEventListener('click', function () {
       stopped = !stopped;
       btn.setAttribute('aria-pressed', String(stopped));

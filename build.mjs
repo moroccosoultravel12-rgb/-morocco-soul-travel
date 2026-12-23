@@ -173,8 +173,11 @@ const navMenu = (l, anchor) => {
 const sitemap = [];
 // The moving reviews above the footer are the ones on the home page, so they are written only once
 const wall = Object.fromEntries(LANGS.map((l) => [l, [...read(`content/pages/${l}/home.html`).matchAll(/<figure class="rev reveal">.*?<\/figure>/gs)].map(([f]) => {
-  const logo = /<small>Tripadvisor/.test(f) ? icon.tripadvisor : icon.gmaps;
-  return render(f, { icon }).replace('rev reveal', 'wcard').replace('<figcaption>', `<figcaption><span class="pic">${logo}</span>`).replace(/<span class="av".*?<\/span>/, '');
+  const [logo, href, name] = /<small>Tripadvisor/.test(f)
+    ? [icon.tripadvisor, site.social.find((u) => u.includes('tripadvisor')), 'Tripadvisor']
+    : [icon.gmaps, site.googleReviews, 'Google Maps'];
+  return render(f, { icon }).replace('rev reveal', 'wcard').replace('<figcaption>', `<figcaption><span class="pic">${logo}</span>`).replace(/<span class="av".*?<\/span>/, '')
+    .replace('</figure>', `<a class="wlink" href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(`${i18n[l].wall.read} · ${name}`)}"></a></figure>`);
 }).join('')]));
 
 const page = ({ l, paths, title, description, main, ogType = 'website', ogImage = '/img/og.jpg', ogImageAlt = title, preload, graph, quote, isHome, lastmod, priority, file }) => {
