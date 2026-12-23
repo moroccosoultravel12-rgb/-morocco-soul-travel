@@ -1,7 +1,7 @@
 {
   "id": "casablanca-8",
   "group": "casablanca",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "marrakech-fez-4",
     "tanger-6",
@@ -87,6 +87,20 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Nos recogéis en el aeropuerto de Casablanca?",
+          "a": "Sí. Te recibimos en el aeropuerto de Casablanca el primer día. Si tu vuelo llega temprano, visitamos la Mezquita de Hassan II, la Corniche y la plaza de las Palomas."
+        },
+        {
+          "q": "¿Dónde termina el tour?",
+          "a": "El recorrido termina en Marrakech. El octavo día te llevamos al aeropuerto de Casablanca o al de Marrakech, según tu vuelo de regreso."
+        },
+        {
+          "q": "¿Qué ciudades imperiales se visitan?",
+          "a": "Las cuatro: Rabat, Meknes, Fez y Marrakech. En Fez y en Marrakech está incluida la visita con guía local, y entre ambas ciudades pasas una noche en haima en el desierto de Merzouga."
+        }
       ]
     },
     "en": {
@@ -166,6 +180,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "Do you pick us up at Casablanca airport?",
+          "a": "Yes. We meet you at Casablanca airport on day 1. If your flight arrives early, we visit the Hassan II Mosque, the Corniche and Pigeon Square."
+        },
+        {
+          "q": "Where does the tour end?",
+          "a": "The route ends in Marrakech. On day 8 we take you to Casablanca or Marrakech airport, depending on your departing flight."
+        },
+        {
+          "q": "Which imperial cities do you visit?",
+          "a": "All four: Rabat, Meknes, Fez and Marrakech. A local guide is included in Fez and in Marrakech, and between the two you spend a night in a haima in the Merzouga desert."
+        }
       ]
     },
     "de": {
@@ -246,6 +274,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Holen Sie uns am Flughafen Casablanca ab?",
+          "a": "Ja. Wir empfangen Sie am ersten Tag am Flughafen Casablanca. Wenn Ihr Flug früh landet, besuchen wir die Hassan-II.-Moschee, die Corniche und den Taubenplatz."
+        },
+        {
+          "q": "Wo endet die Tour?",
+          "a": "Die Route endet in Marrakesch. Am achten Tag bringen wir Sie je nach Abflug zum Flughafen Casablanca oder Marrakesch."
+        },
+        {
+          "q": "Welche Königsstädte besucht man?",
+          "a": "Alle vier: Rabat, Meknès, Fès und Marrakesch. In Fès und Marrakesch ist ein lokaler Guide enthalten, und dazwischen verbringen Sie eine Nacht in einer Haima in der Wüste von Merzouga."
+        }
       ]
     },
     "fr": {
@@ -325,6 +367,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Venez-vous nous chercher à l’aéroport de Casablanca ?",
+          "a": "Oui. Nous vous accueillons à l’aéroport de Casablanca le premier jour. Si votre vol arrive tôt, nous visitons la mosquée Hassan II, la Corniche et la place des Pigeons."
+        },
+        {
+          "q": "Où se termine le circuit ?",
+          "a": "L’itinéraire se termine à Marrakech. Le huitième jour, nous vous conduisons à l’aéroport de Casablanca ou de Marrakech, selon votre vol de retour."
+        },
+        {
+          "q": "Quelles villes impériales visite-t-on ?",
+          "a": "Les quatre : Rabat, Meknès, Fès et Marrakech. Un guide local est compris à Fès et à Marrakech, et entre les deux vous passez une nuit en haima dans le désert de Merzouga."
+        }
       ]
     }
   }

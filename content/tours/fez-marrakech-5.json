@@ -1,7 +1,7 @@
 {
   "id": "fez-marrakech-5",
   "group": "fez",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "casablanca-8",
     "marrakech-fez-4",
@@ -73,7 +73,21 @@
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
       ],
-      "note": "Opcional: alojamiento en Fez y en Marrakech con traslados incluidos."
+      "note": "Opcional: alojamiento en Fez y en Marrakech con traslados incluidos.",
+      "faq": [
+        {
+          "q": "¿Dónde se duerme en el tour de 5 días de Fez a Marrakech?",
+          "a": "La primera noche en una haima (tienda bereber) en el campamento del desierto de Merzouga y después una noche en Merzouga, otra en el Valle del Dades y otra en Ouarzazate. Las cuatro noches incluyen cena y desayuno."
+        },
+        {
+          "q": "¿Se visita a familias nómadas?",
+          "a": "Sí, dos veces: un asentamiento nómada cerca de Erg Chebbi el segundo día y una familia nómada en Boutagrar, en el Alto Atlas Central, el cuarto día."
+        },
+        {
+          "q": "¿Se puede añadir alojamiento en Fez y Marrakech?",
+          "a": "Sí, de forma opcional. Podemos añadir el alojamiento en Fez antes de la salida y en Marrakech a la llegada, con los traslados incluidos. Indícalo al pedir tu presupuesto."
+        }
+      ]
     },
     "en": {
       "slug": "5-day-desert-tour-from-fez-to-marrakech",
@@ -139,7 +153,21 @@
         "Travel insurance",
         "Anything not listed under Includes"
       ],
-      "note": "Optional: accommodation in Fez and Marrakech with transfers included."
+      "note": "Optional: accommodation in Fez and Marrakech with transfers included.",
+      "faq": [
+        {
+          "q": "Where do you sleep on the 5-day tour from Fez to Marrakech?",
+          "a": "The first night is in a haima (Berber tent) at the Merzouga desert camp, followed by one night in Merzouga, one in the Dades Valley and one in Ouarzazate. All four nights include dinner and breakfast."
+        },
+        {
+          "q": "Do you visit nomad families?",
+          "a": "Yes, twice: a nomad settlement near Erg Chebbi on day 2 and a nomad family in Boutagrar, in the Central High Atlas, on day 4."
+        },
+        {
+          "q": "Can I add accommodation in Fez and Marrakech?",
+          "a": "Yes, as an option. We can add accommodation in Fez before departure and in Marrakech on arrival, with transfers included. Just mention it when you ask for your quote."
+        }
+      ]
     },
     "de": {
       "slug": "von-fes-durch-die-wueste-nach-marrakesch-5-tage",
@@ -205,7 +233,21 @@
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
       ],
-      "note": "Optional: Übernachtung in Fès und in Marrakesch inklusive Transfers."
+      "note": "Optional: Übernachtung in Fès und in Marrakesch inklusive Transfers.",
+      "faq": [
+        {
+          "q": "Wo übernachtet man bei der 5-tägigen Tour von Fès nach Marrakesch?",
+          "a": "Die erste Nacht verbringen Sie in einer Haima (Berberzelt) im Wüstencamp von Merzouga, danach je eine Nacht in Merzouga, im Dades-Tal und in Ouarzazate. Alle vier Nächte sind mit Abendessen und Frühstück."
+        },
+        {
+          "q": "Besucht man Nomadenfamilien?",
+          "a": "Ja, zweimal: eine Nomadensiedlung in der Nähe des Erg Chebbi am zweiten Tag und eine Nomadenfamilie in Boutagrar im zentralen Hohen Atlas am vierten Tag."
+        },
+        {
+          "q": "Kann ich Übernachtungen in Fès und Marrakesch dazubuchen?",
+          "a": "Ja, optional. Wir können Übernachtungen in Fès vor der Abfahrt und in Marrakesch nach der Ankunft ergänzen, Transfers inklusive. Erwähnen Sie es einfach in Ihrer Anfrage."
+        }
+      ]
     },
     "fr": {
       "slug": "de-fes-a-marrakech-par-le-desert-en-5-jours",
@@ -271,7 +313,21 @@
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
       ],
-      "note": "En option : hébergement à Fès et à Marrakech, transferts inclus."
+      "note": "En option : hébergement à Fès et à Marrakech, transferts inclus.",
+      "faq": [
+        {
+          "q": "Où dort-on pendant le circuit de 5 jours de Fès à Marrakech ?",
+          "a": "La première nuit se passe en haima (tente berbère) au camp du désert de Merzouga, puis vous dormez une nuit à Merzouga, une dans la vallée du Dadès et une à Ouarzazate. Le dîner et le petit-déjeuner sont compris pour les quatre nuits."
+        },
+        {
+          "q": "Rend-on visite à des familles nomades ?",
+          "a": "Oui, deux fois : un campement nomade près de l’Erg Chebbi le deuxième jour et une famille nomade à Boutagrar, dans le Haut Atlas central, le quatrième jour."
+        },
+        {
+          "q": "Peut-on ajouter un hébergement à Fès et à Marrakech ?",
+          "a": "Oui, en option. Nous pouvons ajouter l’hébergement à Fès avant le départ et à Marrakech à l’arrivée, transferts compris. Précisez-le en demandant votre devis."
+        }
+      ]
     }
   }
 }

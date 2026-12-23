@@ -92,5 +92,7 @@
   "llms": {
     "faq": "Was wir am häufigsten gefragt werden",
     "tours": "Unsere Touren"
-  }
+  },
+  "faqTitleTour": "Fragen zu dieser Tour",
+  "faqTitleExcursion": "Fragen zu diesem Ausflug"
 }

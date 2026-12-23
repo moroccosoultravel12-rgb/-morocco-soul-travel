@@ -180,7 +180,7 @@ for (const x of tours) for (const l of LANGS) {
     price: c.price ?? t.defaultPrice, route: c.route.join(' → '), pills: c.route.slice(0, 3).map((s) => `<span>${esc(s)}</span>`).join(''),
     points: c.points ? `<ul class="quote-points">${li(c.points)}</ul>` : '',
     waTour: urlenc(t.waTour.replace('{name}', c.name)), mailSubject: urlenc(c.name), days, routeLinks: c.routeLinksHtml ?? '',
-    faq: c.faqHtml ?? '', includes: li(c.includes), excludes: li(c.excludes),
+    faq: c.faq ? `<section class="block faq-tour" style="padding:0"><h2>${esc(x.group === 'excursiones' ? t.faqTitleExcursion : t.faqTitleTour)}</h2><div class="faq-list">${c.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div></section>` : '', includes: li(c.includes), excludes: li(c.excludes),
     note: c.note ? `<div class="callout"><span class="ct">${esc(t.note)}:</span> ${esc(c.note)}</div>` : '',
     form: form(l, x), related: x.related.map((r) => card(byId[r], l, false)).join(''),
   });
@@ -191,7 +191,7 @@ for (const x of tours) for (const l of LANGS) {
       breadcrumb(url, [[t.homeName, abs(homeOf(l))], [crumbName, abs(crumbHref)], [c.name, url]]),
       { '@type': 'TouristTrip', '@id': `${url}#trip`, name: c.name, description: c.summary, url, inLanguage: l, image: [abs(image)], provider: ref(abs('/#org')), itinerary: { '@type': 'ItemList', numberOfItems: c.days.length, itemListElement: c.days.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: `${t.day} ${i + 1}: ${d.title}`, description: d.text })) } },
       { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description: c.description, inLanguage: l, isPartOf: ref(abs('/#website')), mainEntity: ref(`${url}#trip`), breadcrumb: ref(`${url}#breadcrumb`), primaryImageOfPage: { '@type': 'ImageObject', url: abs(image) } },
-      ...(c.faqHtml ? [faqPage(parseFaq(c.faqHtml), l, `${url}#faq`)] : [])],
+      ...(c.faq ? [faqPage(c.faq.map((f) => [f.q, f.a]), l, `${url}#faq`)] : [])],
   });
 }
 
@@ -226,7 +226,8 @@ for (const l of ['en', 'es', 'de', 'fr']) {
     const c = x.langs[l];
     return [`### ${c.name}`, `URL: ${abs(x.path[l])}`, `- ${t.duration}: ${c.duration}\n- ${t.departure}: ${t.groups[x.group]}\n- ${t.route}: ${c.route.join(' → ')}`, c.summary,
       `#### ${t.itinerary}`, ...c.days.map((d, i) => `${t.day} ${i + 1}: ${d.title}\n${d.text}`),
-      `#### ${t.includes}`, c.includes.map((s) => `- ${s}`).join('\n'), `#### ${t.excludes}`, c.excludes.map((s) => `- ${s}`).join('\n'), ...(c.note ? [`${t.note}: ${c.note}`] : [])].join('\n\n');
+      `#### ${t.includes}`, c.includes.map((s) => `- ${s}`).join('\n'), `#### ${t.excludes}`, c.excludes.map((s) => `- ${s}`).join('\n'), ...(c.note ? [`${t.note}: ${c.note}`] : []),
+      ...(c.faq ?? []).map((f) => `#### ${f.q}\n\n${f.a}`)].join('\n\n');
   });
   write(`llms-full.${l}.txt`, [render(read(`content/llms/full.${l}.txt`), { site }, true).trimEnd(), `## ${t.llms.faq}`, ...homeFaq[l].map(([q, a]) => `### ${q}\n\n${a}`), `## ${t.llms.tours}`, ...blocks].join('\n\n') + '\n');
 }

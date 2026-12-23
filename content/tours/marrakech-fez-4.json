@@ -1,7 +1,7 @@
 {
   "id": "marrakech-fez-4",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "tanger-6",
     "merzouga-3",
@@ -66,6 +66,20 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Cuántas noches se pasan en Merzouga?",
+          "a": "Dos: una en haima (tienda bereber) en el campamento del desierto y otra en un riad en Merzouga. La primera noche del viaje se duerme en un riad en el Dades. Las tres noches incluyen cena y desayuno."
+        },
+        {
+          "q": "¿Qué se hace en el día completo en Merzouga?",
+          "a": "Después del amanecer en las dunas y el desayuno, se rodea Erg Chebbi en 4×4, se visitan el oasis de Tissardmin y un asentamiento nómada y se escucha música gnawa en Khamlia. La tarde se pasa en una casa de huéspedes familiar."
+        },
+        {
+          "q": "¿Hay que volver a Marrakech al final?",
+          "a": "No. El tour empieza en Marrakech a las 8:00 y termina en Fez el cuarto día, pasando por el Valle del Ziz, Midelt e Ifrane. Así cruzas el desierto sin repetir el camino."
+        }
       ]
     },
     "en": {
@@ -125,6 +139,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "How many nights do you spend in Merzouga?",
+          "a": "Two: one in a haima (Berber tent) at the desert camp and one in a riad in Merzouga. The first night of the trip is in a riad in Dades. All three nights include dinner and breakfast."
+        },
+        {
+          "q": "What do you do on the full day in Merzouga?",
+          "a": "After sunrise in the dunes and breakfast, you drive around Erg Chebbi by 4×4, visit the Tissardmin oasis and a nomad settlement and listen to Gnawa music in Khamlia. The afternoon is spent at a family-run guesthouse."
+        },
+        {
+          "q": "Do you have to go back to Marrakech at the end?",
+          "a": "No. The tour leaves Marrakech at 8:00 am and ends in Fez on day 4, by way of the Ziz Valley, Midelt and Ifrane, so you cross the desert without retracing your route."
+        }
       ]
     },
     "de": {
@@ -184,6 +212,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Wie viele Nächte verbringt man in Merzouga?",
+          "a": "Zwei: eine in einer Haima (Berberzelt) im Wüstencamp und eine in einem Riad in Merzouga. Die erste Nacht der Reise verbringen Sie in einem Riad im Dades-Tal. Alle drei Nächte sind mit Abendessen und Frühstück."
+        },
+        {
+          "q": "Was macht man am ganzen Tag in Merzouga?",
+          "a": "Nach dem Sonnenaufgang in den Dünen und dem Frühstück fahren Sie im 4×4 rund um den Erg Chebbi, besuchen die Oase Tissardmin und eine Nomadensiedlung und hören Gnawa-Musik in Khamlia. Den Nachmittag verbringen Sie in einem familiengeführten Gästehaus."
+        },
+        {
+          "q": "Muss man am Ende nach Marrakesch zurück?",
+          "a": "Nein. Die Tour startet um 8:00 Uhr in Marrakesch und endet am vierten Tag in Fès, über das Ziz-Tal, Midelt und Ifrane. So durchqueren Sie die Wüste, ohne dieselbe Strecke zurückzufahren."
+        }
       ]
     },
     "fr": {
@@ -243,6 +285,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Combien de nuits passe-t-on à Merzouga ?",
+          "a": "Deux : une en haima (tente berbère) au camp du désert et une dans un riad à Merzouga. La première nuit du voyage se passe dans un riad dans le Dadès. Le dîner et le petit-déjeuner sont compris pour les trois nuits."
+        },
+        {
+          "q": "Que fait-on pendant la journée complète à Merzouga ?",
+          "a": "Après le lever du soleil dans les dunes et le petit-déjeuner, vous faites le tour de l’Erg Chebbi en 4×4, visitez l’oasis de Tissardmin et un campement nomade et écoutez de la musique gnawa à Khamlia. L’après-midi se passe dans une maison d’hôtes familiale."
+        },
+        {
+          "q": "Faut-il revenir à Marrakech à la fin ?",
+          "a": "Non. Le circuit part de Marrakech à 8 h 00 et se termine à Fès le quatrième jour, en passant par la vallée du Ziz, Midelt et Ifrane. Vous traversez ainsi le désert sans refaire le même trajet."
+        }
       ]
     }
   }

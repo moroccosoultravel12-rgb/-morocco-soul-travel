@@ -1,7 +1,7 @@
 {
   "id": "tanger-6",
   "group": "tanger",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "merzouga-3",
     "fez-marrakech-5",
@@ -79,6 +79,20 @@
         "Gastos personales",
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
+      ],
+      "faq": [
+        {
+          "q": "¿Nos recogéis en el puerto de Tánger?",
+          "a": "Sí. Te recogemos en el puerto o en el aeropuerto de Tánger y salimos el mismo día hacia Chefchaouen. El ferry y los vuelos no están incluidos."
+        },
+        {
+          "q": "¿Dónde se duerme en el tour de 6 días de Tánger a Marrakech?",
+          "a": "Una noche en Chefchaouen, una en Fez, una en haima (tienda bereber) en el desierto de Merzouga, una en el Valle del Dades y una en Marrakech."
+        },
+        {
+          "q": "¿Está incluido el traslado al aeropuerto de Marrakech?",
+          "a": "Sí. El sexto día, después del desayuno, te llevamos al aeropuerto de Marrakech."
+        }
       ]
     },
     "en": {
@@ -151,6 +165,20 @@
         "Personal expenses",
         "Travel insurance",
         "Anything not listed under Includes"
+      ],
+      "faq": [
+        {
+          "q": "Do you pick us up at Tangier port?",
+          "a": "Yes. We pick you up at Tangier port or airport and set off for Chefchaouen the same day. The ferry and flights are not included."
+        },
+        {
+          "q": "Where do you sleep on the 6-day tour from Tangier to Marrakech?",
+          "a": "One night in Chefchaouen, one in Fez, one in a haima (Berber tent) in the Merzouga desert, one in the Dades Valley and one in Marrakech."
+        },
+        {
+          "q": "Is the transfer to Marrakech airport included?",
+          "a": "Yes. On day 6, after breakfast, we take you to Marrakech airport."
+        }
       ]
     },
     "de": {
@@ -223,6 +251,20 @@
         "Persönliche Ausgaben",
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "faq": [
+        {
+          "q": "Holen Sie uns am Hafen von Tanger ab?",
+          "a": "Ja. Wir holen Sie am Hafen oder Flughafen von Tanger ab und fahren noch am selben Tag nach Chefchaouen. Fähre und Flüge sind nicht enthalten."
+        },
+        {
+          "q": "Wo übernachtet man bei der 6-tägigen Tour von Tanger nach Marrakesch?",
+          "a": "Eine Nacht in Chefchaouen, eine in Fès, eine in einer Haima (Berberzelt) in der Wüste von Merzouga, eine im Dades-Tal und eine in Marrakesch."
+        },
+        {
+          "q": "Ist der Transfer zum Flughafen Marrakesch enthalten?",
+          "a": "Ja. Am sechsten Tag bringen wir Sie nach dem Frühstück zum Flughafen Marrakesch."
+        }
       ]
     },
     "fr": {
@@ -295,6 +337,20 @@
         "Dépenses personnelles",
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "faq": [
+        {
+          "q": "Venez-vous nous chercher au port de Tanger ?",
+          "a": "Oui. Nous venons vous chercher au port ou à l’aéroport de Tanger et nous partons le jour même pour Chefchaouen. Le ferry et les vols ne sont pas compris."
+        },
+        {
+          "q": "Où dort-on pendant le circuit de 6 jours de Tanger à Marrakech ?",
+          "a": "Une nuit à Chefchaouen, une à Fès, une en haima (tente berbère) dans le désert de Merzouga, une dans la vallée du Dadès et une à Marrakech."
+        },
+        {
+          "q": "Le transfert à l’aéroport de Marrakech est-il compris ?",
+          "a": "Oui. Le sixième jour, après le petit-déjeuner, nous vous conduisons à l’aéroport de Marrakech."
+        }
       ]
     }
   }

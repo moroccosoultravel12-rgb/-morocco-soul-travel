@@ -1,7 +1,7 @@
 {
   "id": "merzouga-3",
   "group": "marrakech",
-  "lastmod": "2026-12-05",
+  "lastmod": "2026-12-23",
   "related": [
     "fez-marrakech-5",
     "casablanca-8",
@@ -60,7 +60,21 @@
         "Seguro de viaje",
         "Lo no especificado en el apartado incluye"
       ],
-      "note": "Opcional: añadir alojamiento en Marrakech con traslados incluidos."
+      "note": "Opcional: añadir alojamiento en Marrakech con traslados incluidos.",
+      "faq": [
+        {
+          "q": "¿Dónde se duerme en el tour de 3 días de Marrakech a Merzouga?",
+          "a": "La primera noche se duerme en un riad en las gargantas del Dades y la segunda en una haima (tienda bereber) en el campamento del desierto, junto a las dunas de Merzouga. Las dos noches incluyen cena y desayuno."
+        },
+        {
+          "q": "¿El tour termina en Marrakech?",
+          "a": "Sí. El tercer día se regresa por Rissani, el Valle del Draa y Ouarzazate, y se llega a Marrakech por la noche. Si prefieres terminar en Fez, tenemos un tour de 4 días de Marrakech a Fez."
+        },
+        {
+          "q": "¿Qué comidas están incluidas?",
+          "a": "Están incluidas dos cenas y dos desayunos. Las comidas del mediodía, las bebidas y las entradas a los monumentos no están incluidas."
+        }
+      ]
     },
     "en": {
       "slug": "3-day-marrakech-to-merzouga-desert-tour",
@@ -112,7 +126,21 @@
         "Travel insurance",
         "Anything not listed under Includes"
       ],
-      "note": "Optional: add accommodation in Marrakech with transfers included."
+      "note": "Optional: add accommodation in Marrakech with transfers included.",
+      "faq": [
+        {
+          "q": "Where do you sleep on the 3-day Marrakech to Merzouga tour?",
+          "a": "You spend the first night in a riad in the Dades Gorges and the second in a haima (Berber tent) at the desert camp by the Merzouga dunes. Both nights include dinner and breakfast."
+        },
+        {
+          "q": "Does the tour end in Marrakech?",
+          "a": "Yes. On day 3 you return through Rissani, the Draa Valley and Ouarzazate and arrive in Marrakech at night. If you would rather finish in Fez, we have a 4-day tour from Marrakech to Fez."
+        },
+        {
+          "q": "Which meals are included?",
+          "a": "Two dinners and two breakfasts are included. Lunches, drinks and entrance fees to monuments are not."
+        }
+      ]
     },
     "de": {
       "slug": "marrakesch-in-die-wueste-merzouga-3-tage",
@@ -165,7 +193,21 @@
         "Reiseversicherung",
         "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
       ],
-      "note": "Optional: zusätzliche Übernachtung in Marrakesch inklusive Transfers."
+      "note": "Optional: zusätzliche Übernachtung in Marrakesch inklusive Transfers.",
+      "faq": [
+        {
+          "q": "Wo übernachtet man bei der 3-tägigen Wüstentour von Marrakesch nach Merzouga?",
+          "a": "Die erste Nacht verbringen Sie in einem Riad in der Dades-Schlucht, die zweite in einer Haima (Berberzelt) im Wüstencamp bei den Dünen von Merzouga. Beide Nächte sind mit Abendessen und Frühstück."
+        },
+        {
+          "q": "Endet die Tour in Marrakesch?",
+          "a": "Ja. Am dritten Tag geht es über Rissani, das Draa-Tal und Ouarzazate zurück, die Ankunft in Marrakesch ist am Abend. Wenn Sie lieber in Fès enden möchten, bieten wir eine 4-tägige Tour von Marrakesch nach Fès an."
+        },
+        {
+          "q": "Welche Mahlzeiten sind enthalten?",
+          "a": "Zwei Abendessen und zwei Frühstücke sind enthalten. Mittagessen, Getränke und Eintrittsgelder für Sehenswürdigkeiten sind nicht enthalten."
+        }
+      ]
     },
     "fr": {
       "slug": "de-marrakech-au-desert-de-merzouga-en-3-jours",
@@ -218,7 +260,21 @@
         "Assurance voyage",
         "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
       ],
-      "note": "En option : hébergement à Marrakech, transferts inclus."
+      "note": "En option : hébergement à Marrakech, transferts inclus.",
+      "faq": [
+        {
+          "q": "Où dort-on pendant l’excursion de 3 jours de Marrakech à Merzouga ?",
+          "a": "La première nuit se passe dans un riad dans les gorges du Dadès et la deuxième en haima (tente berbère) au camp du désert, près des dunes de Merzouga. Le dîner et le petit-déjeuner sont compris pour les deux nuits."
+        },
+        {
+          "q": "Le circuit se termine-t-il à Marrakech ?",
+          "a": "Oui. Le troisième jour, vous rentrez par Rissani, la vallée du Drâa et Ouarzazate, avec une arrivée à Marrakech en soirée. Si vous préférez terminer à Fès, nous proposons un circuit de 4 jours de Marrakech à Fès."
+        },
+        {
+          "q": "Quels repas sont compris ?",
+          "a": "Deux dîners et deux petits-déjeuners sont compris. Les déjeuners, les boissons et les droits d’entrée aux monuments ne le sont pas."
+        }
+      ]
     }
   }
 }
