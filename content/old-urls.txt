@@ -1,0 +1,7 @@
+# Addresses of the older website and where they go now (old address, a space, new address).
+# ":splat" is whatever matched the star. Keep these: Google and other sites may still link to them.
+/es /
+/es/* /:splat
+/home /
+/home/ /
+/index.php /

@@ -270,4 +270,9 @@ for (const l of ['en', 'es', 'de', 'fr']) {
   write(`llms-full.${l}.txt`, [render(read(`content/llms/full.${l}.txt`), { site }, true).trimEnd(), `## ${t.llms.faq}`, ...homeFaq[l].map(([q, a]) => `### ${q}\n\n${a}`), `## ${t.llms.tours}`, ...blocks].join('\n\n') + '\n');
 }
 write('llms.txt', index);
+
+// ---------- permanent redirects: addresses of the older website, and page addresses typed without the final slash
+const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
+write('_redirects', [...read('content/old-urls.txt').split('\n').filter((x) => x.startsWith('/')).map((x) => `${x} 301`),
+  ...pagePaths.map((p) => `${p.slice(0, -1)} ${p} 301`)].join('\n') + '\n');
 console.log(`Built ${sitemap.length} pages into dist/`);
