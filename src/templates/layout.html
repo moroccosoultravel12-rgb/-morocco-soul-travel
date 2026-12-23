@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="theme-color" content="#220805">
+<meta name="robots" content="{{robots}}">
+{{{alternates}}}<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+{{{preload}}}<link rel="stylesheet" href="{{assets.css}}">
+<script>document.documentElement.classList.add('js')</script>
+<meta property="og:type" content="{{ogType}}">
+<meta property="og:site_name" content="Morocco Soul Travel">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{url}}">
+{{{ogLocales}}}<meta property="og:image" content="{{ogImage}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ogImageAlt}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{ogImage}}">
+{{{jsonld}}}</head>
+<body>
+<a class="skip" href="#main">{{t.skip}}</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="{{home}}"><img src="/img/logo.png" alt="{{t.logoAlt}}" width="231" height="216"><span>Morocco Soul Travel</span></a>
+    <nav class="nav" id="menu-principal" aria-label="{{t.navLabel}}">
+      <ul><li><a href="{{anchor}}#tours">{{t.nav.tours}}</a></li><li><a href="{{anchor}}#porque">{{t.nav.why}}</a></li><li><a href="{{anchor}}#como">{{t.nav.how}}</a></li><li><a href="{{anchor}}#sobre">{{t.nav.about}}</a></li><li><a href="{{anchor}}#faq">{{t.nav.faq}}</a></li><li><a href="{{anchor}}#contacto">{{t.nav.contact}}</a></li></ul>
+    </nav>
+    <div class="bar-actions">
+      <details class="lang">
+        <summary aria-label="{{t.langSwitch}}">{{langCode}} {{{icon.chevron}}}</summary>
+        {{{langMenu}}}
+      </details>
+      <a class="btn btn-sun" href="{{quoteHref}}">{{t.quoteBtn}}</a>
+      <button class="menu-btn" type="button" aria-label="{{t.openMenu}}" aria-expanded="false" aria-controls="menu-principal">{{{icon.menu}}}</button>
+    </div>
+  </div>
+</header>
+{{{main}}}
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="/img/logo.png" alt="{{t.logoAlt}}" width="231" height="216" loading="lazy">
+        <p>{{t.tagline}}</p>
+        <ul class="socials"><li><a class="soc-wa" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waGeneral}}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{{{icon.whatsapp}}}</a></li><li><a class="soc-instagram" href="https://www.instagram.com/morocco_soul_travel/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">{{{icon.instagram}}}</a></li><li><a class="soc-facebook" href="https://www.facebook.com/profile.php?id=100091667648619" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">{{{icon.facebook}}}</a></li><li><a class="soc-tiktok" href="https://www.tiktok.com/@morocco.soul.travel" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">{{{icon.tiktok}}}</a></li></ul>
+        <a class="ta" href="https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html" target="_blank" rel="noopener" aria-label="Tripadvisor"><span class="tstars" aria-hidden="true">{{{icon.stars}}}</span><span>{{t.tripadvisor}}</span></a>
+      </div>
+{{{footerTours}}}
+        <p class="fh">{{t.languages}}</p>{{{footerLangs}}}
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="anio">2026</span> Morocco Soul Travel · {{t.rights}}</span>
+      <span><a href="mailto:{{site.email}}">{{site.email}}</a> · <a href="tel:{{site.tel}}">{{site.phone}}</a> · <a href="{{privacyUrl}}">{{t.privacy}}</a></span>
+    </div>
+  </div>
+</footer>
+<a class="wa-fab" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waGeneral}}" target="_blank" rel="noopener" aria-label="WhatsApp">{{{icon.whatsapp}}}</a>
+<script src="{{assets.js}}" defer></script>
+</body>
+</html>

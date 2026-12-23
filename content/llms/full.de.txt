@@ -1,0 +1,13 @@
+# Morocco Soul Travel (Deutsch)
+
+> Lokale Reiseagentur für private Touren und Gruppentouren durch Marokko, gegründet vom Guide Ibrahim Alaoui und mit Sitz in Marrakesch. Start in Marrakesch, Fès, Casablanca und Tanger, Online-Buchung und Bezahlung beim Treffpunkt.
+
+Wir sind eine lokale Reiseagentur für private Touren und Gruppentouren durch Marokko. Wir bieten individuelle Touren an, die nach Ihren Vorstellungen als Reisende gestaltet werden, mit mehrsprachigen lokalen Guides, die stets über die besten Erlebnisse informiert sind.
+
+Unsere Online-Buchungsplattform ist schnell und einfach, und Sie können beim Treffpunkt bezahlen. Wir sind rund um die Uhr per Telefon, WhatsApp und E-Mail erreichbar, um Sie jederzeit zu unterstützen.
+
+- Telefon und WhatsApp: {{site.phone}}
+- E-Mail: {{site.email}}
+- Erreichbarkeit: 24 Stunden am Tag, jeden Tag erreichbar
+- Wo wir tätig sind: Sitz in Marrakesch, Touren durch ganz Marokko
+

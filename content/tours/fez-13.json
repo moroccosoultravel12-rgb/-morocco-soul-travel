@@ -1,0 +1,409 @@
+{
+  "id": "fez-13",
+  "group": "fez",
+  "lastmod": "2026-12-05",
+  "related": [
+    "fez-merzouga-2",
+    "tanger-6",
+    "merzouga-3"
+  ],
+  "langs": {
+    "es": {
+      "slug": "el-gran-tour-de-marruecos-desde-fez",
+      "name": "El gran tour de Marruecos desde Fez",
+      "description": "Gran tour de Marruecos en 13 días desde Fez: Chefchaouen, Asilah, Rabat, Essaouira, Marrakech, kasbahs y noche en haima en Merzouga.",
+      "summary": "Trece días por todo el país: Fez, Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, las kasbahs y el desierto, con regreso a Fez.",
+      "imageAlt": "Pozas de tintes de una curtiduría tradicional marroquí",
+      "duration": "13 días",
+      "route": [
+        "Fez",
+        "Chefchaouen",
+        "Asilah",
+        "Rabat",
+        "Casablanca",
+        "Essaouira",
+        "Marrakech",
+        "Dades",
+        "Merzouga",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Aeropuerto – Fez",
+          "text": "Recepción en el aeropuerto y traslado al riad."
+        },
+        {
+          "title": "Fez: visita a la medina y a los monumentos",
+          "text": "Visita guiada por el Palacio Real, el Mellah, la medina con sus artesanos y la universidad más antigua del mundo. Tarde en una fábrica de cerámica y zellige. Noche en riad."
+        },
+        {
+          "title": "Fez – Volubilis – Chefchaouen",
+          "text": "Ruinas de Volubilis y llegada a Chefchaouen, la perla azul del Rif. Lavaderos tradicionales, kasbah y vistas desde la Mezquita Blanca. Noche en riad."
+        },
+        {
+          "title": "Chefchaouen – Asilah",
+          "text": "Mañana en Chefchaouen y tarde en Asilah, a orillas del Atlántico, con su medina de murales. Noche en riad."
+        },
+        {
+          "title": "Asilah – Rabat",
+          "text": "Torre Hassan, Mausoleo de Mohammed V y Kasbah de los Oudayas. Noche en riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Essaouira",
+          "text": "Mezquita de Hassan II, ruta por la costa con almuerzo en El Jadida y paso por Safi. Noche en Essaouira."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "Medina y fortificaciones portuguesas de Essaouira, artesanía y pescado fresco. Por la tarde, Marrakech. Noche en riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Día libre: Jemaa el-Fna, Medersa Ben Youssef, Palacio Bahía, Koutoubia, Jardines Majorelle y gastronomía local. Noche en riad."
+        },
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Ouarzazate – Dades",
+          "text": "Tizi N'Tichka, cooperativa de argán, kasbah de Ait Ben Haddou y Ouarzazate. Valle de las Rosas y Gargantas del Dades. Cena y noche en riad."
+        },
+        {
+          "title": "Dades – Gargantas del Todra – Campamento en el desierto",
+          "text": "Gargantas del Todra y llegada a Merzouga. Paseo en dromedario, atardecer, cena y música bereber. Noche en haima."
+        },
+        {
+          "title": "Merzouga – Khamlia – Visita a nómadas – Merzouga",
+          "text": "Amanecer y recorrido en 4×4 por Erg Chebbi: Tissardmin, asentamiento bereber, mirador y concierto gnawa en Khamlia. Cena y noche en riad."
+        },
+        {
+          "title": "Merzouga – Valle del Ziz – Midelt – Azrou – Ifrane – Fez",
+          "text": "Erfoud, Valle del Ziz, almuerzo en Midelt, bosque de cedros con el Gran Cedro Gouraud y llegada a Fez. Noche en riad."
+        },
+        {
+          "title": "Fez – Aeropuerto",
+          "text": "Desayuno y traslado al aeropuerto."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/tour-privado-completo-de-marruecos/\">Tour privado completo de Marruecos</a> o <a href=\"/tours/gran-tour-al-desierto-desde-casablanca/\">14 días por Marruecos: de Chefchaouen a Essaouira</a>.</p>",
+      "includes": [
+        "Traslados aeropuerto – hotel – aeropuerto",
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "Guía local en Fez",
+        "9 noches en riad en Marrakech (2), Rabat, Asilah, Chefchaouen, Fez (3) y Essaouira, alojamiento y desayuno",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "2 noches en riad en Merzouga y Dades, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Paseo en 4×4 por las dunas de Erg Chebbi",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "13-day-grand-tour-of-morocco-from-fez",
+      "name": "13-Day Grand Tour of Morocco from Fez",
+      "seoTitle": "13-Day Grand Tour of Morocco from Fez",
+      "description": "Grand 13-day tour of Morocco from Fez: Chefchaouen, Asilah, Rabat, Essaouira, Marrakech, kasbahs and a night in a haima in Merzouga.",
+      "summary": "Thirteen days across the whole country: Fez, Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, the kasbahs and the desert, returning to Fez.",
+      "imageAlt": "Dye pits of a traditional Moroccan tannery",
+      "duration": "13 days",
+      "route": [
+        "Fez",
+        "Chefchaouen",
+        "Asilah",
+        "Rabat",
+        "Casablanca",
+        "Essaouira",
+        "Marrakech",
+        "Dades Gorges",
+        "Merzouga",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Airport – Fez",
+          "text": "Meet and greet at the airport and transfer to the riad."
+        },
+        {
+          "title": "Fez: Medina and Monuments Tour",
+          "text": "Guided tour of the Royal Palace, the Mellah, the medina with its craftsmen and the oldest university in the world. Afternoon at a ceramics and zellige workshop. Overnight in a riad."
+        },
+        {
+          "title": "Fez – Volubilis – Chefchaouen",
+          "text": "The ruins of Volubilis and arrival in Chefchaouen, the blue pearl of the Rif. Traditional wash houses, the kasbah and views from the White Mosque. Overnight in a riad."
+        },
+        {
+          "title": "Chefchaouen – Asilah",
+          "text": "Morning in Chefchaouen and afternoon in Asilah, on the Atlantic shore, with its medina of murals. Overnight in a riad."
+        },
+        {
+          "title": "Asilah – Rabat",
+          "text": "Hassan Tower, the Mausoleum of Mohammed V and the Kasbah of the Oudayas. Overnight in a riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Essaouira",
+          "text": "The Hassan II Mosque, then the coastal road with lunch in El Jadida and a drive past Safi. Overnight in Essaouira."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "The medina and Portuguese fortifications of Essaouira, handicrafts and fresh fish. In the afternoon, Marrakech. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Free day: Jemaa el-Fna, the Ben Youssef Madrasa, Bahia Palace, the Koutoubia Mosque, the Majorelle Garden and local food. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Ouarzazate – Dades",
+          "text": "The Tizi n'Tichka pass, an argan cooperative, the kasbah of Ait Ben Haddou and Ouarzazate. The Valley of the Roses and the Dades Gorges. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Dades – Todra Gorges – Desert Camp",
+          "text": "The Todra Gorges and arrival in Merzouga. A dromedary ride, sunset, dinner and Berber music. Night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Khamlia – Nomad Visit – Merzouga",
+          "text": "Sunrise and a 4×4 drive around Erg Chebbi: Tissardmin, a Berber settlement, a viewpoint and a Gnawa concert in Khamlia. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Merzouga – Ziz Valley – Midelt – Azrou – Ifrane – Fez",
+          "text": "Erfoud, the Ziz Valley, lunch in Midelt, the cedar forest with the Gouraud Cedar and arrival in Fez. Overnight in a riad."
+        },
+        {
+          "title": "Fez – Airport",
+          "text": "Breakfast and transfer to the airport."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/12-day-complete-private-tour-of-morocco/\">12-Day Complete Private Tour of Morocco</a> or <a href=\"/en/tours/14-day-grand-desert-tour-from-casablanca/\">14-Day Grand Desert Tour from Casablanca</a>.</p>",
+      "includes": [
+        "Airport – hotel – airport transfers",
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "Local guide in Fez",
+        "9 nights in a riad in Marrakech (2), Rabat, Asilah, Chefchaouen, Fez (3) and Essaouira, bed and breakfast",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "2 nights in a riad in Merzouga and Dades, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "4×4 drive around the Erg Chebbi dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "grosse-marokko-rundreise-ab-fes-13-tage",
+      "name": "Große Marokko-Rundreise ab Fès – 13 Tage",
+      "h1": "Ganz Marokko ab Fès: Küste, Marrakesch und Wüste, 13 Tage",
+      "seoTitle": "Ganz Marokko ab Fès: Küste, Marrakesch und Wüste, 13 Tage",
+      "description": "Ganz Marokko ab Fès in 13 Tagen: Küste mit Asilah, Rabat und Essaouira, dazu Chefchaouen, Marrakesch, Kasbahs und eine Nacht im Zelt in Merzouga.",
+      "summary": "Dreizehn Tage durchs ganze Land: Fès, Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakesch, die Kasbahs und die Wüste, mit Rückkehr nach Fès.",
+      "imageAlt": "Farbbecken einer traditionellen marokkanischen Gerberei",
+      "duration": "13 Tage",
+      "route": [
+        "Fès",
+        "Chefchaouen",
+        "Asilah",
+        "Rabat",
+        "Casablanca",
+        "Essaouira",
+        "Marrakesch",
+        "Dadès-Schlucht",
+        "Merzouga",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Flughafen – Fès",
+          "text": "Empfang am Flughafen und Transfer zum Riad."
+        },
+        {
+          "title": "Fès: Besuch der Medina und der Monumente",
+          "text": "Geführter Rundgang durch den Königspalast, den Mellah, die Medina mit ihren Handwerkern und die älteste Universität der Welt. Nachmittag in einer Keramik- und Zellige-Manufaktur. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès – Volubilis – Chefchaouen",
+          "text": "Ruinen von Volubilis und Ankunft in Chefchaouen, der blauen Perle im Rif. Traditionelle Waschplätze, Kasbah und Aussicht von der Weißen Moschee. Übernachtung im Riad."
+        },
+        {
+          "title": "Chefchaouen – Asilah",
+          "text": "Vormittag in Chefchaouen und Nachmittag in Asilah am Atlantik mit seiner Medina voller Wandbilder. Übernachtung im Riad."
+        },
+        {
+          "title": "Asilah – Rabat",
+          "text": "Hassan-Turm, Mausoleum von Mohammed V. und Kasbah des Oudayas. Übernachtung im Riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Essaouira",
+          "text": "Hassan-II.-Moschee, Fahrt entlang der Küste mit Mittagessen in El Jadida und Durchfahrt durch Safi. Übernachtung in Essaouira."
+        },
+        {
+          "title": "Essaouira – Marrakesch",
+          "text": "Medina und portugiesische Befestigungen von Essaouira, Kunsthandwerk und frischer Fisch. Am Nachmittag Marrakesch. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch",
+          "text": "Freier Tag: Djemaa el-Fna, Ben-Youssef-Medersa, Bahia-Palast, Koutoubia-Moschee, Majorelle-Garten und lokale Küche. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Ouarzazate – Dadès-Tal",
+          "text": "Tizi-n-Tichka-Pass, Arganöl-Kooperative, Kasbah von Ait Ben Haddou und Ouarzazate. Rosental und Dadès-Schlucht. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Dadès-Tal – Todra-Schlucht – Wüstencamp",
+          "text": "Todra-Schlucht und Ankunft in Merzouga. Dromedartour, Sonnenuntergang, Abendessen und berberische Musik. Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Khamlia – Besuch bei Nomaden – Merzouga",
+          "text": "Sonnenaufgang und Fahrt im 4×4 durch den Erg Chebbi: Tissardmin, berberische Siedlung, Aussichtspunkt und Gnawa-Konzert in Khamlia. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Merzouga – Ziz-Tal – Midelt – Azrou – Ifrane – Fès",
+          "text": "Erfoud, Ziz-Tal, Mittagessen in Midelt, Zedernwald mit der Großen Zeder Gouraud und Ankunft in Fès. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès – Flughafen",
+          "text": "Frühstück und Transfer zum Flughafen."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/marokko-komplett-als-privatreise-12-tage/\">Marokko komplett als Privatreise – 12 Tage</a> oder <a href=\"/de/tours/grosse-wuestenreise-ab-casablanca-14-tage/\">Große Wüstenreise ab Casablanca – 14 Tage</a>.</p>",
+      "includes": [
+        "Transfers Flughafen – Hotel – Flughafen",
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Lokale Reiseleitung in Fès",
+        "9 Übernachtungen im Riad in Marrakesch (2), Rabat, Asilah, Chefchaouen, Fès (3) und Essaouira, Übernachtung mit Frühstück",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "2 Übernachtungen im Riad in Merzouga und Dadès, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "4×4-Fahrt durch die Dünen des Erg Chebbi",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "grand-circuit-du-maroc-depuis-fes-en-13-jours",
+      "name": "Grand circuit du Maroc depuis Fès en 13 jours",
+      "h1": "Tout le Maroc depuis Fès en 13 jours, côte et désert",
+      "seoTitle": "Tout le Maroc depuis Fès en 13 jours, côte et désert",
+      "description": "Grand circuit du Maroc en 13 jours depuis Fès : Chefchaouen, Asilah, Rabat, Essaouira, Marrakech, kasbahs et nuit en haima à Merzouga.",
+      "summary": "Treize jours à travers tout le pays : Fès, Chefchaouen, Asilah, Rabat, Casablanca, Essaouira, Marrakech, les kasbahs et le désert, avec retour à Fès.",
+      "imageAlt": "Bassins de teinture d’une tannerie traditionnelle marocaine",
+      "duration": "13 jours",
+      "route": [
+        "Fès",
+        "Chefchaouen",
+        "Asilah",
+        "Rabat",
+        "Casablanca",
+        "Essaouira",
+        "Marrakech",
+        "Dadès",
+        "Merzouga",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Aéroport – Fès",
+          "text": "Accueil à l’aéroport et transfert au riad."
+        },
+        {
+          "title": "Fès : visite de la médina et des monuments",
+          "text": "Visite guidée du Palais royal, du Mellah, de la médina avec ses artisans et de la plus ancienne université du monde. Après-midi dans une fabrique de céramique et de zellige. Nuit en riad."
+        },
+        {
+          "title": "Fès – Volubilis – Chefchaouen",
+          "text": "Ruines de Volubilis et arrivée à Chefchaouen, la perle bleue du Rif. Lavoirs traditionnels, kasbah et vue depuis la mosquée Blanche. Nuit en riad."
+        },
+        {
+          "title": "Chefchaouen – Asilah",
+          "text": "Matinée à Chefchaouen et après-midi à Asilah, au bord de l’Atlantique, avec sa médina aux fresques murales. Nuit en riad."
+        },
+        {
+          "title": "Asilah – Rabat",
+          "text": "Tour Hassan, mausolée Mohammed V et kasbah des Oudayas. Nuit en riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Essaouira",
+          "text": "Mosquée Hassan II, route par la côte avec déjeuner à El Jadida et passage par Safi. Nuit à Essaouira."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "Médina et fortifications portugaises d’Essaouira, artisanat et poisson frais. L’après-midi, Marrakech. Nuit en riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Journée libre : Jemaa el-Fna, médersa Ben Youssef, palais de la Bahia, Koutoubia, jardins Majorelle et gastronomie locale. Nuit en riad."
+        },
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Ouarzazate – Vallée du Dadès",
+          "text": "Tizi n’Tichka, coopérative d’argan, kasbah d’Aït Ben Haddou et Ouarzazate. Vallée des Roses et gorges du Dadès. Dîner et nuit en riad."
+        },
+        {
+          "title": "Vallée du Dadès – Gorges du Todra – Camp dans le désert",
+          "text": "Gorges du Todra et arrivée à Merzouga. Balade en dromadaire, coucher de soleil, dîner et musique berbère. Nuit en haima."
+        },
+        {
+          "title": "Merzouga – Khamlia – Visite chez les nomades – Merzouga",
+          "text": "Lever du soleil et circuit en 4×4 dans l’Erg Chebbi : Tissardmin, campement berbère, belvédère et concert gnaoua à Khamlia. Dîner et nuit en riad."
+        },
+        {
+          "title": "Merzouga – Vallée du Ziz – Midelt – Azrou – Ifrane – Fès",
+          "text": "Erfoud, vallée du Ziz, déjeuner à Midelt, forêt de cèdres avec le Grand Cèdre Gouraud et arrivée à Fès. Nuit en riad."
+        },
+        {
+          "title": "Fès – Aéroport",
+          "text": "Petit-déjeuner et transfert à l’aéroport."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/circuit-prive-complet-du-maroc-en-12-jours/\">Circuit privé complet du Maroc en 12 jours</a> ou <a href=\"/fr/tours/grand-circuit-desert-depuis-casablanca-en-14-jours/\">Grand circuit désert depuis Casablanca en 14 jours</a>.</p>",
+      "includes": [
+        "Transferts aéroport – hôtel – aéroport",
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "Guide local à Fès",
+        "9 nuits avec petit-déjeuner en riad à Marrakech (2), Rabat, Asilah, Chefchaouen, Fès (3) et Essaouira",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "2 nuits en riad à Merzouga et Dadès, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Balade en 4×4 dans les dunes de l’Erg Chebbi",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

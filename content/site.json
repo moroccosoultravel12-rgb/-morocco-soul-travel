@@ -1,0 +1,57 @@
+{
+  "url": "https://moroccosoultravel.com",
+  "name": "Morocco Soul Travel",
+  "tel": "+212691501559",
+  "whatsapp": "212691501559",
+  "phone": "+212 691 501 559",
+  "email": "info@moroccosoultravel.com",
+  "googleReviews": "https://share.google/3q8GBUfDaHWam1ffq",
+  "social": [
+    "https://www.instagram.com/morocco_soul_travel/",
+    "https://www.facebook.com/profile.php?id=100091667648619",
+    "https://www.tiktok.com/@morocco.soul.travel",
+    "https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html"
+  ],
+  "tours": [
+    "zagora-2",
+    "merzouga-3",
+    "marrakech-fez-4",
+    "merzouga-5",
+    "imperiales-marrakech-6",
+    "sahara-8",
+    "marrakech-10",
+    "privado-12",
+    "fez-merzouga-2",
+    "fez-marrakech-5",
+    "imperiales-fez-6",
+    "fez-13",
+    "casablanca-8",
+    "casablanca-14",
+    "tanger-6",
+    "tanger-9",
+    "exc-ait-ben-haddou",
+    "exc-merzouga-2",
+    "exc-ourika",
+    "exc-essaouira"
+  ],
+  "featured": [
+    "marrakech-fez-4",
+    "tanger-6",
+    "merzouga-3",
+    "fez-marrakech-5",
+    "casablanca-8"
+  ],
+  "groups": [
+    "marrakech",
+    "fez",
+    "casablanca",
+    "tanger",
+    "excursiones"
+  ],
+  "excursionsPage": [
+    "exc-essaouira",
+    "exc-ourika",
+    "exc-ait-ben-haddou",
+    "exc-merzouga-2"
+  ]
+}

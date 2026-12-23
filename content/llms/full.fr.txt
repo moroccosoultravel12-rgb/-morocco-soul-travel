@@ -1,0 +1,13 @@
+# Morocco Soul Travel (Français)
+
+> Agence de voyages locale proposant des circuits privés et en groupe au Maroc, fondée par le guide Ibrahim Alaoui et basée à Marrakech. Départs de Marrakech, Fès, Casablanca et Tanger, réservation en ligne et paiement au moment de la rencontre.
+
+Nous sommes une agence de voyages locale proposant des circuits privés et en groupe au Maroc. Nous proposons des circuits personnalisés, conçus selon vos préférences de voyageur, avec des guides locaux multilingues toujours au fait des meilleures expériences.
+
+Notre plateforme de réservation en ligne est rapide et simple, et vous pouvez payer au moment de la rencontre. Nous sommes disponibles 24 h/24 et 7 j/7 par téléphone, WhatsApp et e-mail pour vous aider à tout moment.
+
+- Téléphone et WhatsApp: {{site.phone}}
+- E-mail: {{site.email}}
+- Horaires: Disponibles 24 h/24, tous les jours
+- Où nous opérons: Basé à Marrakech, circuits dans tout le Maroc
+

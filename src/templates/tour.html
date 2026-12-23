@@ -1,0 +1,53 @@
+<main id="main" class="page-top">
+<div class="wrap">
+  <nav class="crumbs" aria-label="{{t.crumbs}}"><ol><li><a href="{{home}}">{{t.homeName}}</a></li><li><a href="{{crumbHref}}">{{crumbName}}</a></li><li><span aria-current="page">{{name}}</span></li></ol></nav>
+  <section class="tour-hero"><div class="cols">
+    <div>
+      <p class="eyebrow">{{groupName}}</p>
+      <h1>{{h1}}</h1>
+      <p class="lead">{{lead}}</p>
+      {{{lead2}}}
+      <div class="pills"><span class="hl">{{duration}}</span>{{{pills}}}</div>{{{points}}}
+      <div class="btns">
+        <a class="btn btn-sun" href="#pedir">{{t.quoteBtn}} {{{icon.arrow}}}</a>
+        <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waTour}}" target="_blank" rel="noopener">{{{icon.whatsapp}}} WhatsApp</a>
+      </div>
+    </div>
+    <div class="photo"><img src="/img/tours/{{id}}.webp" alt="{{alt}}" width="960" height="600" fetchpriority="high" decoding="async"></div>
+  </div></section>
+
+  <div class="layout">
+    <div>
+      <section class="block" style="padding:0"><h2>{{t.facts}}</h2><dl class="facts">
+  <div><dt>{{t.duration}}</dt><dd>{{duration}}</dd></div>
+  <div><dt>{{t.departure}}</dt><dd>{{departure}}</dd></div>
+  <div class="wide"><dt>{{t.route}}</dt><dd>{{route}}</dd></div>
+  <div><dt>{{t.guide}}</dt><dd>{{t.guideText}}</dd></div>
+  <div><dt>{{t.payment}}</dt><dd>{{t.paymentText}}</dd></div>
+  <div class="wide"><dt>{{t.price}}</dt><dd>{{price}}</dd></div>
+</dl></section>
+      <section class="block" style="padding:0"><h2>{{t.itinerary}}</h2><div class="timeline">{{{days}}}</div>{{{routeLinks}}}</section>
+      {{{faq}}}
+      <section class="block" style="padding:0"><div class="incl">
+        <div class="yes"><h3>{{t.includes}}</h3><ul>{{{includes}}}</ul></div>
+        <div class="no"><h3>{{t.excludes}}</h3><ul>{{{excludes}}}</ul></div>
+      </div>{{{note}}}</section>
+    </div>
+    <aside class="quote" id="pedir" aria-label="{{t.formTitleTour}}">
+      {{{form}}}
+      <div class="quote-alt">
+        <a class="btn btn-ghost" href="mailto:{{site.email}}?subject={{mailSubject}}">{{{icon.mail}}} {{t.writeMail}}</a>
+        <a class="btn btn-ghost" href="tel:{{site.tel}}">{{{icon.phone}}} {{site.phone}}</a>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<section class="related">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{t.relatedTitle}}</h2></div>
+    <div class="grid">{{{related}}}</div>
+    <p class="note"><a href="{{home}}#tours"><span class="bk">{{t.allTours}} →</span></a></p>
+  </div>
+</section>
+</main>

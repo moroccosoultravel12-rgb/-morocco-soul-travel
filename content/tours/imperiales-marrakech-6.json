@@ -1,0 +1,279 @@
+{
+  "id": "imperiales-marrakech-6",
+  "group": "marrakech",
+  "lastmod": "2026-12-05",
+  "related": [
+    "zagora-2",
+    "casablanca-8",
+    "marrakech-fez-4"
+  ],
+  "langs": {
+    "es": {
+      "slug": "ciudades-imperiales-desde-marrakech",
+      "name": "Ciudades imperiales desde Marrakech",
+      "h1": "Ruta imperial desde Marrakech: Fez, Volubilis y Meknes",
+      "seoTitle": "Ruta imperial desde Marrakech: Fez, Volubilis y Meknes",
+      "description": "Circuito de 6 días desde Marrakech y regreso: ciudades imperiales, Fez con guía el día 3, Volubilis, Rabat y Casablanca.",
+      "summary": "Seis días con inicio y final en Marrakech: cruzas el Medio Atlas hacia Fez, visitas su medina con guía el tercer día y continúas por Volubilis, Meknes, Rabat y Casablanca.",
+      "imageAlt": "Minarete de ladrillo y palmeras bajo el cielo de Marrakech",
+      "duration": "6 días",
+      "route": [
+        "Marrakech",
+        "Ifrane",
+        "Fez",
+        "Volubilis",
+        "Meknes",
+        "Rabat",
+        "Casablanca"
+      ],
+      "introHtml": "<p class=\"alt-tour\">¿Prefieres salir desde otra ciudad? Mira <a href=\"/tours/ciudades-imperiales-desde-fez/\">Ciudades imperiales desde Fez</a>.</p>",
+      "days": [
+        {
+          "title": "Aeropuerto – Marrakech",
+          "text": "Recepción en el aeropuerto y traslado al riad. Tarde libre para pasear por la plaza Jemaa el-Fna, la mezquita Koutoubia y el zoco, y tomar un té en una terraza al atardecer."
+        },
+        {
+          "title": "Marrakech – Fez",
+          "text": "Cruzamos el Medio Atlas con paradas en Ifrane, la Suiza marroquí, y en un bosque de cedros habitado por monos. Llegada a Fez y tarde libre en la medina. Noche en riad."
+        },
+        {
+          "title": "Fez: visita a la medina y monumentos",
+          "text": "Visita guiada por la ciudad nueva con el Palacio Real y el Barrio Judío. Después, la medina Patrimonio de la Humanidad: artesanos, curtidores, la universidad más antigua del mundo y una fábrica de zellige. Noche en riad."
+        },
+        {
+          "title": "Fez – Volubilis – Meknes – Rabat",
+          "text": "Ruinas romanas de Volubilis y visita de Meknes con el Mausoleo de Moulay Ismail. Continuamos a Rabat: Torre Hassan, Mausoleo de Mohammed V y la Kasbah de los Oudayas frente al Atlántico. Noche en riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Marrakech",
+          "text": "Visita de la Mezquita de Hassan II en Casablanca, la tercera más grande del mundo. Regreso a Marrakech y tiempo libre. Noche en riad."
+        },
+        {
+          "title": "Marrakech – Aeropuerto",
+          "text": "Desayuno y, según la hora del vuelo, tiempo libre en Marrakech antes del traslado al aeropuerto. Recomendamos añadir un día extra para explorar la ciudad."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/ciudades-imperiales-desde-fez/\">Ruta imperial desde Fez: Rabat, Casablanca y Beni Mellal</a> o <a href=\"/tours/tour-privado-completo-de-marruecos/\">Tour privado completo de Marruecos</a>.</p>",
+      "includes": [
+        "Traslados aeropuerto – hotel – aeropuerto",
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "Guía local en Fez",
+        "5 noches en riad en cada etapa, alojamiento y desayuno",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "6-day-imperial-cities-tour-from-marrakech",
+      "name": "6-Day Imperial Cities Tour from Marrakech",
+      "h1": "6-Day Imperial Cities Tour from Marrakech via Fez and Rabat",
+      "seoTitle": "6-Day Imperial Cities Tour from Marrakech via Fez and Rabat",
+      "description": "Morocco imperial cities tour of 6 days from Marrakech and back: Fez first with a guided medina day, then Volubilis, Meknes, Rabat and Casablanca.",
+      "summary": "Begin and end in Marrakech on this six-day circuit: cross the Middle Atlas to Fez, explore its medina with a guide on day three, then visit Volubilis, Meknes, Rabat and Casablanca.",
+      "imageAlt": "Brick minaret and palm trees under the Marrakech sky",
+      "duration": "6 days",
+      "route": [
+        "Marrakech",
+        "Ifrane",
+        "Fez",
+        "Volubilis",
+        "Meknes",
+        "Rabat",
+        "Casablanca",
+        "Marrakech"
+      ],
+      "introHtml": "<p class=\"lead lead-2\">You start and end in Marrakech. Day 2 takes you across the Middle Atlas to Fez, day 3 is a guided visit of the Fez medina, and Rabat and Casablanca follow before the return to Marrakech on day 5.</p><p class=\"alt-tour\">Want to start from a different city? See the <a href=\"/en/tours/6-day-imperial-cities-tour-from-fez/\">6-Day Imperial Cities Tour from Fez</a>.</p>",
+      "points": [
+        "Start and end in Marrakech",
+        "Private transport",
+        "Guided medina visit in Fez",
+        "Personal quote for your dates and group"
+      ],
+      "days": [
+        {
+          "title": "Airport – Marrakech",
+          "text": "Meet and greet at the airport and transfer to the riad. Free afternoon to stroll around Jemaa el-Fna square, the Koutoubia Mosque and the souk, and to have tea on a terrace at sunset."
+        },
+        {
+          "title": "Marrakech – Fez",
+          "text": "We cross the Middle Atlas with stops in Ifrane, the Moroccan Switzerland, and in a cedar forest inhabited by monkeys. Arrival in Fez and a free afternoon in the medina. Overnight in a riad."
+        },
+        {
+          "title": "Fez: Medina and Monuments Tour",
+          "text": "Guided tour of the new town with the Royal Palace and the Jewish Quarter. Then the World Heritage medina: craftsmen, tanners, the oldest university in the world and a zellige workshop. Overnight in a riad."
+        },
+        {
+          "title": "Fez – Volubilis – Meknes – Rabat",
+          "text": "The Roman ruins of Volubilis and a visit to Meknes with the Mausoleum of Moulay Ismail. We continue to Rabat: Hassan Tower, the Mausoleum of Mohammed V and the Kasbah of the Oudayas, facing the Atlantic. Overnight in a riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Marrakech",
+          "text": "Visit the Hassan II Mosque in Casablanca, the third largest in the world. Return to Marrakech and free time. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech – Airport",
+          "text": "Breakfast and, depending on your flight time, free time in Marrakech before the transfer to the airport. We recommend adding an extra day to explore the city."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/6-day-imperial-cities-tour-from-fez/\">6-Day Imperial Cities Tour from Fez, Back via Beni Mellal</a> or <a href=\"/en/tours/12-day-complete-private-tour-of-morocco/\">12-Day Complete Private Tour of Morocco</a>.</p>",
+      "includes": [
+        "Airport – hotel – airport transfers",
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "Local guide in Fez",
+        "5 nights in a riad at each stop, bed and breakfast",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "koenigsstaedte-ab-marrakesch-6-tage",
+      "name": "Königsstädte ab Marrakesch – 6 Tage",
+      "h1": "Marrakesch – Fès – Rabat – Marrakesch in 6 Tagen",
+      "seoTitle": "Marrakesch – Fès – Rabat – Marrakesch in 6 Tagen",
+      "description": "In 6 Tagen ab und bis Marrakesch zu den Königsstädten: Führung in Fès am dritten Tag, Volubilis, Meknès, Rabat und Casablanca.",
+      "summary": "Sechs Tage mit Start und Ziel Marrakesch: Sie fahren über den Mittleren Atlas nach Fès, besichtigen die Medina am dritten Tag mit Führung und reisen über Volubilis, Meknès, Rabat und Casablanca zurück.",
+      "imageAlt": "Backsteinminarett und Palmen unter dem Himmel von Marrakesch",
+      "duration": "6 Tage",
+      "route": [
+        "Marrakesch",
+        "Ifrane",
+        "Fès",
+        "Volubilis",
+        "Meknès",
+        "Rabat",
+        "Casablanca"
+      ],
+      "introHtml": "<p class=\"alt-tour\">Lieber von einer anderen Stadt aus starten? Sehen Sie <a href=\"/de/tours/koenigsstaedte-ab-fes-6-tage/\">Königsstädte ab Fès – 6 Tage</a>.</p>",
+      "days": [
+        {
+          "title": "Flughafen – Marrakesch",
+          "text": "Empfang am Flughafen und Transfer zum Riad. Freier Nachmittag für einen Spaziergang über den Platz Djemaa el-Fna, zur Koutoubia-Moschee und durch den Souk und für einen Tee auf einer Terrasse bei Sonnenuntergang."
+        },
+        {
+          "title": "Marrakesch – Fès",
+          "text": "Wir überqueren den Mittleren Atlas mit Halt in Ifrane, der marokkanischen Schweiz, und in einem Zedernwald mit Affen. Ankunft in Fès und freier Nachmittag in der Medina. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès: Besuch der Medina und der Monumente",
+          "text": "Geführter Rundgang durch die Neustadt mit dem Königspalast und dem jüdischen Viertel. Danach die Medina, die zum Weltkulturerbe gehört: Handwerker, Gerber, die älteste Universität der Welt und eine Zellige-Manufaktur. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès – Volubilis – Meknès – Rabat",
+          "text": "Römische Ruinen von Volubilis und Besuch von Meknès mit dem Mausoleum von Moulay Ismail. Weiter nach Rabat: Hassan-Turm, Mausoleum von Mohammed V. und Kasbah des Oudayas am Atlantik. Übernachtung im Riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Marrakesch",
+          "text": "Besuch der Hassan-II.-Moschee in Casablanca, der drittgrößten der Welt. Rückfahrt nach Marrakesch und freie Zeit. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch – Flughafen",
+          "text": "Frühstück und, je nach Abflugzeit, freie Zeit in Marrakesch vor dem Transfer zum Flughafen. Wir empfehlen, einen zusätzlichen Tag einzuplanen, um die Stadt zu erkunden."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/koenigsstaedte-ab-fes-6-tage/\">Rundreise ab Fès – 6 Tage über Beni Mellal</a> oder <a href=\"/de/tours/marokko-komplett-als-privatreise-12-tage/\">Marokko komplett als Privatreise – 12 Tage</a>.</p>",
+      "includes": [
+        "Transfers Flughafen – Hotel – Flughafen",
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Lokale Reiseleitung in Fès",
+        "5 Übernachtungen im Riad an jeder Etappe, Übernachtung mit Frühstück",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "villes-imperiales-depuis-marrakech-en-6-jours",
+      "name": "Villes impériales depuis Marrakech en 6 jours",
+      "h1": "Marrakech – Fès – Rabat – Marrakech en 6 jours",
+      "seoTitle": "Marrakech – Fès – Rabat – Marrakech en 6 jours",
+      "description": "Circuit de 6 jours depuis Marrakech et retour : villes impériales, Fès avec guide le jour 3, Volubilis, Meknès, Rabat et Casablanca.",
+      "summary": "Six jours au départ de Marrakech avec retour dans la même ville : traversez le Moyen Atlas vers Fès, visitez sa médina avec un guide le troisième jour, puis découvrez Volubilis, Meknès, Rabat et Casablanca.",
+      "imageAlt": "Minaret en brique et palmiers sous le ciel de Marrakech",
+      "duration": "6 jours",
+      "route": [
+        "Marrakech",
+        "Ifrane",
+        "Fès",
+        "Volubilis",
+        "Meknès",
+        "Rabat",
+        "Casablanca"
+      ],
+      "introHtml": "<p class=\"alt-tour\">Vous préférez partir d’une autre ville ? Découvrez <a href=\"/fr/tours/villes-imperiales-depuis-fes-en-6-jours/\">Villes impériales depuis Fès en 6 jours</a>.</p>",
+      "days": [
+        {
+          "title": "Aéroport – Marrakech",
+          "text": "Accueil à l’aéroport et transfert au riad. Après-midi libre pour flâner sur la place Jemaa el-Fna, voir la mosquée Koutoubia et le souk, et prendre un thé sur une terrasse au coucher du soleil."
+        },
+        {
+          "title": "Marrakech – Fès",
+          "text": "Nous traversons le Moyen Atlas, avec des arrêts à Ifrane, « la Suisse marocaine », et dans une forêt de cèdres peuplée de singes. Arrivée à Fès et après-midi libre dans la médina. Nuit en riad."
+        },
+        {
+          "title": "Fès : visite de la médina et des monuments",
+          "text": "Visite guidée de la ville nouvelle avec le Palais royal et le quartier juif. Puis la médina, classée au patrimoine mondial : artisans, tanneurs, la plus ancienne université du monde et une fabrique de zellige. Nuit en riad."
+        },
+        {
+          "title": "Fès – Volubilis – Meknès – Rabat",
+          "text": "Ruines romaines de Volubilis et visite de Meknès avec le mausolée de Moulay Ismaïl. Nous poursuivons vers Rabat : tour Hassan, mausolée Mohammed V et kasbah des Oudayas face à l’Atlantique. Nuit en riad."
+        },
+        {
+          "title": "Rabat – Casablanca – Marrakech",
+          "text": "Visite de la mosquée Hassan II à Casablanca, la troisième plus grande du monde. Retour à Marrakech et temps libre. Nuit en riad."
+        },
+        {
+          "title": "Marrakech – Aéroport",
+          "text": "Petit-déjeuner puis, selon l’heure du vol, temps libre à Marrakech avant le transfert à l’aéroport. Nous recommandons d’ajouter une journée supplémentaire pour explorer la ville."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/villes-imperiales-depuis-fes-en-6-jours/\">Boucle depuis Fès – 6 jours via Marrakech et Beni Mellal</a> ou <a href=\"/fr/tours/circuit-prive-complet-du-maroc-en-12-jours/\">Circuit privé complet du Maroc en 12 jours</a>.</p>",
+      "includes": [
+        "Transferts aéroport – hôtel – aéroport",
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "Guide local à Fès",
+        "5 nuits avec petit-déjeuner en riad, à chaque étape",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

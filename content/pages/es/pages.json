@@ -1,0 +1,29 @@
+{
+  "404": {
+    "title": "Página no encontrada · Morocco Soul Travel",
+    "description": "No encontramos lo que buscas, pero las dunas siguen en su sitio. Vuelve al inicio o mira nuestros tours."
+  },
+  "home": {
+    "path": "/",
+    "title": "Tours privados al desierto de Marruecos · Morocco Soul Travel",
+    "description": "Agencia de viajes local: tours privados y en grupo por Marruecos desde Marrakech, Fez, Casablanca y Tánger. Tours al desierto, ciudades imperiales.",
+    "ogImageAlt": "Caravana de dromedarios cruzando las dunas del Sahara",
+    "lastmod": "2026-11-21",
+    "listName": "Nuestros tours"
+  },
+  "excursions": {
+    "path": "/excursiones-desde-marrakech/",
+    "title": "Excursiones desde Marrakech: Essaouira, Ourika y más",
+    "description": "Excursiones privadas desde Marrakech con guía local: Essaouira, el valle de Ourika, Ait Ben Haddou y Ouarzazate, o una noche en las dunas de Merzouga.",
+    "ogImageAlt": "Cabras subidas a un árbol de argán",
+    "lastmod": "2026-11-21"
+  },
+  "privacy": {
+    "path": "/privacy/",
+    "title": "Privacidad · Morocco Soul Travel",
+    "description": "Cómo trata Morocco Soul Travel los datos: sin cookies de seguimiento ni analítica. Envío del formulario por correo electrónico o WhatsApp.",
+    "crumb": "Política de privacidad",
+    "ogImageAlt": "Privacidad · Morocco Soul Travel",
+    "lastmod": "2026-11-21"
+  }
+}

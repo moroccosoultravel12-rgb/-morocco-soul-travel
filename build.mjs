@@ -1,0 +1,234 @@
+// Builds the static website into dist/. No dependencies: run `npm run build`.
+import fs from 'node:fs';
+import path from 'node:path';
+import { createHash } from 'node:crypto';
+
+const ROOT = import.meta.dirname;
+const DIST = path.join(ROOT, 'dist');
+const LANGS = ['es', 'en', 'de', 'fr'];
+const LANG_NAMES = { es: 'Español', en: 'English', de: 'Deutsch', fr: 'Français' };
+const LOCALES = { es: 'es_ES', en: 'en_GB', de: 'de_DE', fr: 'fr_FR' };
+
+const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+const json = (f) => JSON.parse(read(f));
+const write = (f, s) => {
+  const p = path.join(DIST, f);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, s);
+};
+
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+const unesc = (s) => s.replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const urlenc = (s) => encodeURIComponent(s).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+
+// {{name}} is HTML-escaped, {{{name}}} is inserted as is. An unknown name stops the build.
+const render = (tpl, data, raw = false) => tpl.replace(/\{\{(\{?)([\w.]+)\}\}\}?/g, (_, html, key) => {
+  const v = key.split('.').reduce((o, k) => o?.[k], data);
+  if (v === undefined || v === null) throw new Error(`Unknown template value: ${key}`);
+  return html || raw ? v : esc(v);
+});
+
+// ---------- content
+const site = json('content/site.json');
+const icon = json('src/icons.json');
+icon.stars = icon.star.repeat(5);
+const i18n = Object.fromEntries(LANGS.map((l) => [l, json(`content/i18n/${l}.json`)]));
+const pages = Object.fromEntries(LANGS.map((l) => [l, json(`content/pages/${l}/pages.json`)]));
+const tpl = Object.fromEntries(['layout', 'tour', 'card', 'form'].map((n) => [n, read(`src/templates/${n}.html`)]));
+const homeOf = (l) => (l === 'es' ? '/' : `/${l}/`);
+
+const tours = site.tours.map((id) => json(`content/tours/${id}.json`));
+const byId = Object.fromEntries(tours.map((t) => [t.id, t]));
+const listed = new Set(site.tours);
+for (const f of fs.readdirSync(path.join(ROOT, 'content/tours'))) {
+  if (!listed.has(f.replace('.json', ''))) throw new Error(`content/tours/${f} is missing from "tours" in content/site.json`);
+}
+for (const t of tours) {
+  if (!site.groups.includes(t.group)) throw new Error(`${t.id}: unknown group ${t.group}`);
+  t.path = {};
+  for (const l of LANGS) {
+    if (!t.langs[l]) throw new Error(`${t.id}: missing language ${l}`);
+    t.path[l] = `${homeOf(l)}tours/${t.langs[l].slug}/`;
+  }
+  for (const r of t.related) if (!byId[r]) throw new Error(`${t.id}: unknown related tour ${r}`);
+}
+const inGroup = (g) => tours.filter((t) => t.group === g);
+const homeOrder = [...site.featured.map((id) => byId[id]), ...tours.filter((t) => !site.featured.includes(t.id))];
+const count = { all: tours.length, ...Object.fromEntries(site.groups.map((g) => [g, inGroup(g).length])) };
+
+// ---------- assets (the file name carries a hash of its content, so browsers can cache it forever)
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
+const asset = (name, ext) => {
+  const body = read(`src/assets/${name}.${ext}`);
+  const file = `/assets/${name}.${createHash('sha256').update(body).digest('hex').slice(0, 8)}.${ext}`;
+  write(file, body);
+  return file;
+};
+const assets = { css: asset('style', 'css'), js: asset('app', 'js') };
+
+// ---------- shared pieces
+const li = (items) => items.map((x) => `<li>${esc(x)}</li>`).join('');
+const link = (href, text) => `<li><a href="${href}">${esc(text)}</a></li>`;
+const abs = (p) => site.url + p;
+const ref = (id) => ({ '@id': id });
+
+const organisation = (l) => ({
+  '@type': 'TravelAgency', '@id': abs('/#org'), name: site.name, url: abs(homeOf(l)),
+  logo: { '@type': 'ImageObject', url: abs('/img/logo.png'), width: 231, height: 216 },
+  image: abs('/img/og.jpg'), description: i18n[l].orgDescription, telephone: site.tel, email: site.email,
+  address: { '@type': 'PostalAddress', addressLocality: 'Marrakech', addressCountry: 'MA' },
+  areaServed: { '@type': 'Country', name: 'Morocco' },
+  contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: site.tel, email: site.email, availableLanguage: ['Spanish', 'English', 'French', 'German'] },
+  openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' },
+  founder: { '@type': 'Person', name: 'Ibrahim Alaoui', alternateName: 'Ibra', jobTitle: i18n[l].founderTitle, image: abs('/img/ibrahim.webp') },
+  sameAs: site.social,
+});
+const breadcrumb = (url, items) => ({
+  '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`,
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+});
+const tourList = (list, l) => list.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.langs[l].name, url: abs(t.path[l]) }));
+const parseFaq = (html) => [...html.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p><\/details>/g)].map((m) => [m[1], m[2]].map((s) => unesc(s.replace(/<[^>]+>/g, ''))));
+const faqPage = (faq, l, id) => ({
+  '@type': 'FAQPage', ...(id && { '@id': id }), inLanguage: l,
+  mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+});
+
+const card = (t, l, home) => {
+  const c = t.langs[l];
+  return render(tpl.card, {
+    icon, t: i18n[l], id: t.id, group: t.group, url: t.path[l], alt: c.imageAlt, duration: c.duration,
+    recommended: site.featured.includes(t.id) ? `<span class="chip top">${esc(i18n[l].recommended)}</span>` : '',
+    groupName: i18n[l].groups[t.group], cardTitle: c.cardTitle ?? c.name,
+    open: home ? '<div class="ph">' : '<h3>', close: home ? '</div>' : '</h3>',
+    stops: li(c.route.slice(0, 4)), summary: home ? `<p class="sum">${esc(c.summary)}</p>` : '',
+  });
+};
+
+const form = (l, tour) => {
+  const t = i18n[l];
+  const select = () => {
+    const groups = site.groups.map((g) => `<optgroup label="${esc(t.groups[g])}">${inGroup(g).map((x) => `<option value="${x.id}">${esc(x.langs[l].name)}</option>`).join('')}</optgroup>`).join('');
+    return `<div class="field"><label for="f-home-tour">${esc(t.form.tour)}</label><select id="f-home-tour" name="tour">${groups}<option value="custom">${esc(t.form.custom)}</option></select></div>`;
+  };
+  return render(tpl.form, {
+    icon, site, t, lang: l, formId: tour ? 'f-tour' : 'f-home', formTitle: tour ? t.formTitleTour : t.formTitleHome,
+    tourAttr: tour ? ` data-tour="${esc(tour.langs[l].name)}"` : '', tourSelect: tour ? '' : select(),
+    categories: t.form.categories.map((c) => `<option>${esc(c)}</option>`).join(''),
+  });
+};
+
+const footerTours = (l) => {
+  const t = i18n[l];
+  const block = (g) => `<p class="fh">${esc(t.groups[g])}</p><ul>${inGroup(g).map((x) => link(x.path[l], x.langs[l].name)).join('')}</ul>`;
+  const [first, ...rest] = site.groups.filter((g) => g !== 'excursiones');
+  return `      <div>${block(first)}</div>\n      <div>${rest.map(block).join('')}</div>\n`
+    + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`)}`;
+};
+
+// ---------- page layout
+const sitemap = [];
+const page = ({ l, paths, title, description, main, ogType = 'website', ogImage = '/img/og.jpg', ogImageAlt = title, preload, graph, quote, isHome, lastmod, priority, file }) => {
+  const t = i18n[l];
+  const url = paths ? paths[l] : '/';
+  const alternates = paths && [...LANGS.map((x) => [x, abs(paths[x])]), ['x-default', abs(paths.es)]];
+  const html = render(tpl.layout, {
+    icon, site, t, assets, lang: l, langCode: l.toUpperCase(), title, description, main,
+    robots: paths ? 'index,follow,max-image-preview:large,max-snippet:-1' : 'noindex,follow',
+    alternates: paths ? `<link rel="canonical" href="${abs(url)}">\n${alternates.map(([h, u]) => `<link rel="alternate" hreflang="${h}" href="${u}">\n`).join('')}` : '',
+    preload: preload ? `<link rel="preload" as="image" href="${preload}" fetchpriority="high">\n` : '',
+    ogType, url: abs(url), ogImage: abs(ogImage), ogImageAlt,
+    ogLocales: `<meta property="og:locale" content="${LOCALES[l]}">\n${LANGS.filter((x) => x !== l).map((x) => `<meta property="og:locale:alternate" content="${LOCALES[x]}">\n`).join('')}`,
+    jsonld: graph ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>\n` : '',
+    home: homeOf(l), anchor: isHome ? '' : homeOf(l), quoteHref: quote ?? `${homeOf(l)}#contacto`,
+    langMenu: `<ul>${LANGS.map((x) => `<li><a href="${paths ? paths[x] : homeOf(x)}" hreflang="${x}" lang="${x}"${x === l ? ' aria-current="page"' : ''}>${LANG_NAMES[x]}<span class="lc">${x.toUpperCase()}</span></a></li>`).join('')}</ul>`,
+    footerTours: footerTours(l), waGeneral: urlenc(t.waGeneral), privacyUrl: pages[l].privacy.path,
+    footerLangs: `<ul>${LANGS.map((x) => `<li><a href="${homeOf(x)}" hreflang="${x}" lang="${x}">${LANG_NAMES[x]}</a></li>`).join('')}</ul>`,
+  });
+  write(file ?? `${url}index.html`, html);
+  if (paths) sitemap.push(`<url><loc>${abs(url)}</loc><lastmod>${lastmod}</lastmod><priority>${priority}</priority>${alternates.map(([h, u]) => `<xhtml:link rel="alternate" hreflang="${h}" href="${u}"/>`).join('')}</url>`);
+};
+const pathsOf = (key) => Object.fromEntries(LANGS.map((l) => [l, pages[l][key].path]));
+const body = (l, key, extra) => render(read(`content/pages/${l}/${key}.html`).trimEnd(), { icon, site, count, waGeneral: urlenc(i18n[l].waGeneral), ...extra });
+
+// ---------- home
+const homeFaq = {};
+for (const l of LANGS) {
+  const p = pages[l].home;
+  const main = body(l, 'home', { cards: homeOrder.map((t) => card(t, l, true)).join(''), form: form(l) });
+  homeFaq[l] = parseFaq(main);
+  page({
+    l, ...p, paths: pathsOf('home'), main, preload: '/img/hero.webp', quote: '#contacto', isHome: true, priority: '1.0',
+    graph: [organisation(l),
+      { '@type': 'WebSite', '@id': abs('/#website'), url: abs('/'), name: site.name, publisher: ref(abs('/#org')), inLanguage: LANGS },
+      { '@type': 'WebPage', '@id': `${abs(p.path)}#webpage`, url: abs(p.path), name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), about: ref(abs('/#org')), primaryImageOfPage: { '@type': 'ImageObject', url: abs('/img/hero.webp') } },
+      { '@type': 'ItemList', name: p.listName, itemListElement: tourList(homeOrder, l) },
+      faqPage(homeFaq[l], l)],
+  });
+}
+
+// ---------- tours
+for (const x of tours) for (const l of LANGS) {
+  const t = i18n[l], c = x.langs[l], url = abs(x.path[l]), image = `/img/tours/${x.id}.webp`;
+  const title = c.seoTitle ?? `${c.name} | ${site.name}`;
+  const [crumbHref, crumbName] = x.group === 'excursiones' ? [pages[l].excursions.path, t.excursionsName] : [`${homeOf(l)}#tours`, t.nav.tours];
+  const days = c.days.map((d, i) => `<details${i ? '' : ' open'}><summary><span class="day">${esc(t.day)}<span class="dn">${i + 1}</span></span><span class="dt">${esc(d.title)}</span></summary>${d.text.split('\n\n').map((p) => `<p>${esc(p)}</p>`).join('')}</details>`).join('');
+  const main = render(tpl.tour, {
+    icon, site, t, id: x.id, home: homeOf(l), crumbHref, crumbName, name: c.name, h1: c.h1 ?? c.name, lead: c.description,
+    lead2: c.introHtml ?? '', alt: c.imageAlt, duration: c.duration, groupName: t.groups[x.group], departure: t.groups[x.group],
+    price: c.price ?? t.defaultPrice, route: c.route.join(' → '), pills: c.route.slice(0, 3).map((s) => `<span>${esc(s)}</span>`).join(''),
+    points: c.points ? `<ul class="quote-points">${li(c.points)}</ul>` : '',
+    waTour: urlenc(t.waTour.replace('{name}', c.name)), mailSubject: urlenc(c.name), days, routeLinks: c.routeLinksHtml ?? '',
+    faq: c.faqHtml ?? '', includes: li(c.includes), excludes: li(c.excludes),
+    note: c.note ? `<div class="callout"><span class="ct">${esc(t.note)}:</span> ${esc(c.note)}</div>` : '',
+    form: form(l, x), related: x.related.map((r) => card(byId[r], l, false)).join(''),
+  });
+  page({
+    l, paths: x.path, title, description: c.description, main, ogType: 'article', ogImage: `/img/tours/${x.id}-og.jpg`, ogImageAlt: c.imageAlt,
+    preload: image, quote: '#pedir', lastmod: x.lastmod, priority: site.featured.includes(x.id) ? '0.9' : '0.6',
+    graph: [organisation(l),
+      breadcrumb(url, [[t.homeName, abs(homeOf(l))], [crumbName, abs(crumbHref)], [c.name, url]]),
+      { '@type': 'TouristTrip', '@id': `${url}#trip`, name: c.name, description: c.summary, url, inLanguage: l, image: [abs(image)], provider: ref(abs('/#org')), itinerary: { '@type': 'ItemList', numberOfItems: c.days.length, itemListElement: c.days.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: `${t.day} ${i + 1}: ${d.title}`, description: d.text })) } },
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description: c.description, inLanguage: l, isPartOf: ref(abs('/#website')), mainEntity: ref(`${url}#trip`), breadcrumb: ref(`${url}#breadcrumb`), primaryImageOfPage: { '@type': 'ImageObject', url: abs(image) } },
+      ...(c.faqHtml ? [faqPage(parseFaq(c.faqHtml), l, `${url}#faq`)] : [])],
+  });
+}
+
+// ---------- day trips, privacy, 404
+for (const l of LANGS) {
+  const p = pages[l].excursions, url = abs(p.path), list = site.excursionsPage.map((id) => byId[id]);
+  page({
+    l, ...p, paths: pathsOf('excursions'), main: body(l, 'excursions', { cards: list.map((t) => card(t, l, false)).join('') }), ogImage: `/img/tours/${list[0].id}-og.jpg`, priority: '0.7',
+    graph: [breadcrumb(url, [[i18n[l].homeName, abs(homeOf(l))], [i18n[l].excursionsName, url]]),
+      { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), breadcrumb: ref(`${url}#breadcrumb`), mainEntity: { '@type': 'ItemList', itemListElement: tourList(list, l) } }],
+  });
+}
+for (const l of LANGS) {
+  const p = pages[l].privacy, url = abs(p.path);
+  page({
+    l, ...p, paths: pathsOf('privacy'), main: body(l, 'privacy'), priority: '0.2',
+    graph: [breadcrumb(url, [[i18n[l].homeName, abs(homeOf(l))], [p.crumb, url]]),
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: l, breadcrumb: ref(`${url}#breadcrumb`) }],
+  });
+  page({ l, ...pages[l]['404'], main: body(l, '404'), file: `${homeOf(l)}404.html` });
+}
+
+// ---------- sitemap and text files for AI assistants
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${sitemap.join('\n')}\n</urlset>\n`);
+let index = render(read('content/llms/index.txt'), { site, count }, true);
+for (const l of ['en', 'es', 'de', 'fr']) {
+  const t = i18n[l], p = pages[l];
+  index += `## ${LANG_NAMES[l]}\n\n- [Home](${abs(p.home.path)})${l === 'en' ? ': overview, FAQ and contact' : ''}\n- [${t.excursionsName}](${abs(p.excursions.path)}): ${p.excursions.description}\n`
+    + homeOrder.map((x) => `- [${x.langs[l].name}](${abs(x.path[l])}): ${x.langs[l].description}\n`).join('')
+    + `\nFull text${l === 'en' ? ' of all tours in English' : ''}: ${abs(`/llms-full.${l}.txt`)}\n${l === 'fr' ? '' : '\n'}`;
+  const blocks = homeOrder.map((x) => {
+    const c = x.langs[l];
+    return [`### ${c.name}`, `URL: ${abs(x.path[l])}`, `- ${t.duration}: ${c.duration}\n- ${t.departure}: ${t.groups[x.group]}\n- ${t.route}: ${c.route.join(' → ')}`, c.summary,
+      `#### ${t.itinerary}`, ...c.days.map((d, i) => `${t.day} ${i + 1}: ${d.title}\n${d.text}`),
+      `#### ${t.includes}`, c.includes.map((s) => `- ${s}`).join('\n'), `#### ${t.excludes}`, c.excludes.map((s) => `- ${s}`).join('\n'), ...(c.note ? [`${t.note}: ${c.note}`] : [])].join('\n\n');
+  });
+  write(`llms-full.${l}.txt`, [render(read(`content/llms/full.${l}.txt`), { site }, true).trimEnd(), `## ${t.llms.faq}`, ...homeFaq[l].map(([q, a]) => `### ${q}\n\n${a}`), `## ${t.llms.tours}`, ...blocks].join('\n\n') + '\n');
+}
+write('llms.txt', index);
+console.log(`Built ${sitemap.length} pages into dist/`);

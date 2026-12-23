@@ -1,0 +1,11 @@
+{
+  "name": "morocco-soul-travel",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs && node check.mjs && node --test",
+    "dev": "node build.mjs && wrangler dev"
+  }
+}

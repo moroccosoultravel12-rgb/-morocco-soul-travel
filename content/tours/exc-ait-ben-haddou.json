@@ -1,0 +1,151 @@
+{
+  "id": "exc-ait-ben-haddou",
+  "group": "excursiones",
+  "lastmod": "2026-12-05",
+  "related": [
+    "exc-merzouga-2",
+    "tanger-6",
+    "merzouga-3"
+  ],
+  "langs": {
+    "es": {
+      "slug": "ait-ben-haddou-y-ouarzazate-en-un-dia",
+      "name": "Ait Ben Haddou y Ouarzazate en un día",
+      "h1": "Excursión a Ait Ben Haddou y Ouarzazate desde Marrakech",
+      "seoTitle": "Excursión a Ait Ben Haddou y Ouarzazate desde Marrakech",
+      "description": "Excursión de un día desde Marrakech a Ait Ben Haddou y Ouarzazate por el puerto de Tizi N'Tichka, con regreso hacia las 19:00.",
+      "summary": "Desde Marrakech a las 8:00: el puerto de Tizi N'Tichka, el ksar de Ait Ben Haddou y Ouarzazate, con regreso hacia las 19:00.",
+      "imageAlt": "Kasbah de adobe con dos torres en el sur de Marruecos",
+      "duration": "1 día",
+      "route": [
+        "Marrakech",
+        "Tizi N'Tichka",
+        "Ait Ben Haddou",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Ouarzazate – Marrakech",
+          "text": "La recogida en tu alojamiento de Marrakech es a las 8:00. Desde allí cruzas el Alto Atlas por el puerto de Tizi N'Tichka, a 2.260 metros, pasando por aldeas bereberes. Este tramo de montaña precede a la visita del ksar de Ait Ben Haddou, la fortaleza de adobe declarada Patrimonio de la Humanidad. El recorrido permite conocer el ksar y situarlo dentro de una jornada que enlaza el Atlas con Ouarzazate.\n\nEn esta ciudad dispones de tiempo libre para la kasbah de Taourirt o los estudios Atlas, según lo que prefieras visitar. Son dos opciones para orientar esa parte del día hacia la arquitectura de la kasbah o hacia los estudios de cine. También existe la posibilidad de hacer un recorrido en quad por el desierto como actividad opcional. El quad y las entradas a los monumentos no están incluidos, al igual que las comidas.\n\nLa excursión incluye el transporte privado y el guía/conductor local para el desplazamiento. Al terminar la estancia en Ouarzazate, regresas a Marrakech, con llegada prevista hacia las 19:00. La visita de Ait Ben Haddou y Ouarzazate queda así reunida en un día con salida desde tu alojamiento."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/valle-de-ourika-desde-marrakech/\">Excursión al valle de Ourika desde Marrakech</a> o <a href=\"/tours/marrakech-al-desierto-de-zagora/\">Marrakech al desierto de Zagora</a>.</p>",
+      "includes": [
+        "Transporte privado",
+        "Guía/conductor local",
+        "Salida a las 8:00"
+      ],
+      "excludes": [
+        "Comidas",
+        "Entradas a monumentos",
+        "Actividades opcionales como el quad"
+      ],
+      "faqHtml": "<section class=\"block faq-tour\" style=\"padding:0\"><h2>Preguntas sobre esta excursión</h2><div class=\"faq-list\"><details><summary>¿Qué se puede ver en Ait Ben Haddou?</summary><p>El ksar de Ait Ben Haddou es un pueblo fortificado de adobe declarado Patrimonio de la Humanidad por la UNESCO. Ha aparecido en películas como Gladiator y en la serie Juego de Tronos. En esta excursión se combina con el puerto de Tizi N&#x27;Tichka y con tiempo libre en Ouarzazate para la kasbah de Taourirt o los estudios Atlas.</p></details><details><summary>¿Dónde está Ait Ben Haddou?</summary><p>Ait Ben Haddou está en el sur de Marruecos, más allá del Alto Atlas y cerca de Ouarzazate. Desde Marrakech se llega por el puerto de Tizi N&#x27;Tichka, a 2.260 metros. Nuestra excursión sale de tu alojamiento en Marrakech a las 8:00 y regresa hacia las 19:00.</p></details><details><summary>¿Están incluidas las comidas?</summary><p>No. Las comidas, las entradas a los monumentos y el recorrido opcional en quad no están incluidos, así que eliges y pagas tu almuerzo durante el día.</p></details><details><summary>¿Qué películas se rodaron en Ait Ben Haddou?</summary><p>Ait Ben Haddou se ha usado como escenario de rodaje, entre otras para Gladiator y la serie Juego de Tronos. En nuestra excursión también puedes visitar los estudios Atlas de Ouarzazate, que son igualmente estudios de cine.</p></details></div></section>"
+    },
+    "en": {
+      "slug": "ait-ben-haddou-and-ouarzazate-day-trip",
+      "name": "Ait Ben Haddou and Ouarzazate Day Trip",
+      "seoTitle": "Ait Ben Haddou and Ouarzazate Day Trip",
+      "description": "Day trip from Marrakech to Ait Ben Haddou and Ouarzazate over the Tizi n'Tichka pass, with private transport and guide, back around 7:00 pm.",
+      "summary": "From Marrakech at 8:00 am: the Tizi n'Tichka pass, the ksar of Ait Ben Haddou and Ouarzazate, returning around 7:00 pm.",
+      "imageAlt": "Mud-brick kasbah with two towers in southern Morocco",
+      "duration": "1 day",
+      "route": [
+        "Marrakech",
+        "Tizi n'Tichka",
+        "Ait Ben Haddou",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Ouarzazate – Marrakech",
+          "text": "Your day begins with collection from your accommodation in Marrakech at 8:00 am. Cross the High Atlas over the Tizi n'Tichka pass, at 2,260 metres, passing Berber villages on the way. This mountain crossing leads to the ksar of Ait Ben Haddou, the mud-brick fortress listed as a World Heritage Site. The visit places the ksar at the centre of a day linking the Atlas with Ouarzazate.\n\nIn Ouarzazate, you have free time for Taourirt Kasbah or the Atlas Studios, depending on what you would like to visit. These options let you focus this part of the day on the kasbah's architecture or on the film studios. A quad bike ride through the desert is also available as an optional activity. The quad bike ride and entrance fees to monuments are excluded, as are meals.\n\nYour excursion includes private transport and a local guide/driver for the journey. After your time in Ouarzazate, return to Marrakech, with arrival expected around 7:00 pm. Ait Ben Haddou and Ouarzazate are thus brought together in a single day starting from your accommodation."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/ourika-valley-day-trip-from-marrakech/\">Ourika Valley Day Trip from Marrakech</a> or <a href=\"/en/tours/2-day-marrakech-to-zagora-desert-tour/\">2-Day Marrakech to Zagora Desert Tour</a>.</p>",
+      "includes": [
+        "Private transport",
+        "Local guide/driver",
+        "Departure at 8:00 am"
+      ],
+      "excludes": [
+        "Meals",
+        "Entrance fees to monuments",
+        "Optional activities such as the quad bike ride"
+      ],
+      "faqHtml": "<section class=\"block faq-tour\" style=\"padding:0\"><h2>Questions about this trip</h2><div class=\"faq-list\"><details><summary>What is there to see in Ait Ben Haddou?</summary><p>The ksar of Ait Ben Haddou is a fortified village of mud-brick buildings listed as a UNESCO World Heritage Site. It has appeared in films such as Gladiator and in the series Game of Thrones. On this day trip it is combined with the Tizi n&#x27;Tichka pass and free time in Ouarzazate, for the Taourirt Kasbah or the Atlas Studios.</p></details><details><summary>Where is Ait Ben Haddou?</summary><p>Ait Ben Haddou lies in southern Morocco, beyond the High Atlas and close to Ouarzazate. From Marrakech you reach it over the Tizi n&#x27;Tichka pass at 2,260 metres. Our day trip starts at your accommodation in Marrakech at 8:00 am and returns around 7:00 pm.</p></details><details><summary>Are meals included?</summary><p>No. Meals, entrance fees to monuments and the optional quad bike ride are not included, so you choose and pay for your lunch yourself during the day.</p></details><details><summary>Which films were shot in Ait Ben Haddou?</summary><p>Ait Ben Haddou has been used as a film location, including for Gladiator and the series Game of Thrones. On our day trip you can also visit the Atlas Studios in Ouarzazate, which are film studios as well.</p></details></div></section>"
+    },
+    "de": {
+      "slug": "ait-ben-haddou-und-ouarzazate-an-einem-tag",
+      "name": "Ait Ben Haddou und Ouarzazate an einem Tag",
+      "h1": "Tagestour Ait Ben Haddou und Ouarzazate ab Marrakesch",
+      "seoTitle": "Tagestour Ait Ben Haddou und Ouarzazate ab Marrakesch",
+      "description": "Tagestour ab Marrakesch nach Ait Ben Haddou und Ouarzazate über den Tizi-n-Tichka-Pass, mit privatem Transport und Rückkehr gegen 19:00 Uhr.",
+      "summary": "Ab Marrakesch um 8:00 Uhr: der Tizi-n-Tichka-Pass, das Ksar von Ait Ben Haddou und Ouarzazate, mit Rückkehr gegen 19:00 Uhr.",
+      "imageAlt": "Lehmkasbah mit zwei Türmen im Süden Marokkos",
+      "duration": "1 Tag",
+      "route": [
+        "Marrakesch",
+        "Tizi-n-Tichka-Pass",
+        "Ait Ben Haddou",
+        "Ouarzazate",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Ouarzazate – Marrakesch",
+          "text": "Sie werden um 8:00 Uhr an Ihrer Unterkunft in Marrakesch abgeholt. Die Fahrt führt durch den Hohen Atlas über den Tizi-n-Tichka-Pass auf 2.260 Metern Höhe und an Berberdörfern vorbei. Auf die Gebirgsstrecke folgt der Besuch des Ksar von Ait Ben Haddou. Die Festung aus Lehm gehört zum Weltkulturerbe und bildet einen Schwerpunkt der Route zwischen dem Atlas und Ouarzazate. Bei diesem Tagesausflug lernen Sie beide Orte an einem Tag kennen.\n\nIn Ouarzazate haben Sie freie Zeit für die Kasbah Taourirt oder die Atlas-Studios. Je nach Interesse können Sie diesen Teil des Tages damit der Architektur der Kasbah oder den Filmstudios widmen. Zusätzlich besteht die Möglichkeit, eine Quad-Tour durch die Wüste zu unternehmen. Diese Fahrt ist eine optionale Aktivität und gehört ebenso wie die Eintrittsgelder für Sehenswürdigkeiten zu den nicht enthaltenen Leistungen. Auch die Mahlzeiten bezahlen Sie selbst.\n\nEnthalten sind der Privattransport und die lokale Reiseleitung bzw. der Fahrer für die Strecke. Nach dem Aufenthalt in Ouarzazate geht es nach Marrakesch zurück. Die Rückkehr ist gegen 19:00 Uhr vorgesehen, sodass der Besuch des Ksar und die freie Zeit in Ouarzazate an einem Tag stattfinden."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/ourika-tal-ab-marrakesch/\">Tagestour Ourika-Tal ab Marrakesch</a> oder <a href=\"/de/tours/marrakesch-in-die-wueste-zagora-2-tage/\">Marrakesch in die Wüste Zagora – 2 Tage</a>.</p>",
+      "includes": [
+        "Privattransport",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Abfahrt um 8:00 Uhr"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Optionale Aktivitäten wie die Quad-Tour"
+      ],
+      "faqHtml": "<section class=\"block faq-tour\" style=\"padding:0\"><h2>Fragen zu diesem Ausflug</h2><div class=\"faq-list\"><details><summary>Was gibt es in Ait Ben Haddou zu sehen?</summary><p>Der Ksar von Ait Ben Haddou ist ein befestigtes Dorf aus Lehmbauten und gehört zum UNESCO-Weltkulturerbe. Er war Kulisse für Filme wie Gladiator und für die Serie Game of Thrones. Bei diesem Tagesausflug wird er mit dem Tizi-n-Tichka-Pass und freier Zeit in Ouarzazate für die Kasbah Taourirt oder die Atlas-Studios verbunden.</p></details><details><summary>Wo liegt Ait Ben Haddou?</summary><p>Ait Ben Haddou liegt im Süden Marokkos, hinter dem Hohen Atlas und nahe Ouarzazate. Von Marrakesch erreichen Sie den Ort über den Tizi-n&#x27;Tichka-Pass auf 2.260 Metern. Unser Tagesausflug startet um 8:00 Uhr an Ihrer Unterkunft in Marrakesch und endet gegen 19:00 Uhr.</p></details><details><summary>Sind Mahlzeiten enthalten?</summary><p>Nein. Mahlzeiten, Eintrittsgelder für Sehenswürdigkeiten und die optionale Quad-Tour sind nicht enthalten, Ihr Mittagessen wählen und bezahlen Sie also selbst.</p></details><details><summary>Welche Filme wurden in Ait Ben Haddou gedreht?</summary><p>Ait Ben Haddou diente als Filmkulisse, unter anderem für Gladiator und die Serie Game of Thrones. Bei unserem Tagesausflug können Sie außerdem die Atlas-Studios in Ouarzazate besuchen, die ebenfalls Filmstudios sind.</p></details></div></section>"
+    },
+    "fr": {
+      "slug": "ait-ben-haddou-et-ouarzazate-en-une-journee",
+      "name": "Aït Ben Haddou et Ouarzazate en une journée",
+      "h1": "Excursion à Aït Ben Haddou et Ouarzazate depuis Marrakech",
+      "seoTitle": "Excursion à Aït Ben Haddou et Ouarzazate depuis Marrakech",
+      "description": "Excursion d’une journée de Marrakech à Aït Ben Haddou et Ouarzazate par le col du Tizi n’Tichka, avec retour vers 19 h 00.",
+      "summary": "Départ de Marrakech à 8 h 00 : le col du Tizi n’Tichka, le ksar d’Aït Ben Haddou et Ouarzazate, avec retour vers 19 h 00.",
+      "imageAlt": "Kasbah en terre crue à deux tours dans le sud du Maroc",
+      "duration": "1 jour",
+      "route": [
+        "Marrakech",
+        "Col du Tizi n’Tichka",
+        "Aït Ben Haddou",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Ouarzazate – Marrakech",
+          "text": "Vous êtes pris en charge à votre hébergement à Marrakech à 8 h 00. Vous traversez ensuite le Haut Atlas par le col du Tizi n’Tichka, à 2 260 mètres d’altitude, en passant par des villages berbères. Cette étape de montagne précède la visite du ksar d’Aït Ben Haddou, la forteresse en terre crue classée au patrimoine mondial. Le ksar constitue un temps fort de cette journée qui relie l’Atlas à Ouarzazate.\n\nDans cette ville, vous disposez de temps libre pour la kasbah de Taourirt ou les studios Atlas, selon vos centres d’intérêt. Vous pouvez ainsi consacrer cette partie de la visite à l’architecture de la kasbah ou aux studios de cinéma. Une balade en quad dans le désert est également proposée en option. Cette activité, les droits d’entrée aux monuments et les repas ne sont pas compris dans les prestations.\n\nL’excursion inclut le transport privé et le guide/chauffeur local pour le trajet. Après votre séjour à Ouarzazate, vous reprenez la route de Marrakech, avec un retour prévu vers 19 h 00. La visite d’Aït Ben Haddou et le temps libre à Ouarzazate sont ainsi réunis dans une seule journée au départ de votre hébergement."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/vallee-de-l-ourika-depuis-marrakech/\">Excursion dans la vallée de l’Ourika depuis Marrakech</a> ou <a href=\"/fr/tours/de-marrakech-au-desert-de-zagora-en-2-jours/\">De Marrakech au désert de Zagora en 2 jours</a>.</p>",
+      "includes": [
+        "Transport privé",
+        "Guide/chauffeur local",
+        "Départ à 8 h 00"
+      ],
+      "excludes": [
+        "Repas",
+        "Droits d’entrée aux monuments",
+        "Activités en option, comme le quad"
+      ],
+      "faqHtml": "<section class=\"block faq-tour\" style=\"padding:0\"><h2>Questions sur cette excursion</h2><div class=\"faq-list\"><details><summary>Que voir à Aït Ben Haddou ?</summary><p>Le ksar d’Aït Ben Haddou est un village fortifié en terre crue classé au patrimoine mondial de l’UNESCO. Il a servi de décor à des films comme Gladiator et à la série Game of Thrones. Pendant cette excursion, il est associé au col du Tizi n’Tichka et à du temps libre à Ouarzazate pour la kasbah de Taourirt ou les studios Atlas.</p></details><details><summary>Où se trouve Aït Ben Haddou ?</summary><p>Aït Ben Haddou se trouve dans le sud du Maroc, au-delà du Haut Atlas et près d’Ouarzazate. Depuis Marrakech, on y accède par le col du Tizi n’Tichka, à 2 260 mètres. Notre excursion part de votre hébergement à Marrakech à 8 h 00 et revient vers 19 h 00.</p></details><details><summary>Les repas sont-ils compris ?</summary><p>Non. Les repas, les droits d’entrée aux monuments et la balade en quad optionnelle ne sont pas compris : vous choisissez et payez votre déjeuner vous-même pendant la journée.</p></details><details><summary>Quels films ont été tournés à Aït Ben Haddou ?</summary><p>Aït Ben Haddou a servi de décor de tournage, notamment pour Gladiator et la série Game of Thrones. Pendant notre excursion, vous pouvez aussi visiter les studios Atlas à Ouarzazate, qui sont eux aussi des studios de cinéma.</p></details></div></section>"
+    }
+  }
+}

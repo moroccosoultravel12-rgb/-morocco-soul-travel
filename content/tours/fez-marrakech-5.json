@@ -1,0 +1,277 @@
+{
+  "id": "fez-marrakech-5",
+  "group": "fez",
+  "lastmod": "2026-12-05",
+  "related": [
+    "casablanca-8",
+    "marrakech-fez-4",
+    "tanger-6"
+  ],
+  "langs": {
+    "es": {
+      "slug": "de-fez-a-marrakech-por-el-desierto",
+      "name": "De Fez a Marrakech por el desierto",
+      "h1": "Tour de Fez a Marrakech por el desierto en 5 días",
+      "cardTitle": "Tour de Fez a Marrakech por el desierto en 5 días",
+      "seoTitle": "Fez a Marrakech por el desierto en 5 días",
+      "description": "Tour privado de Fez a Marrakech por el desierto en 5 días: Merzouga, Todra, Dades y Boutagrar, con noche en haima y recorrido por Erg Chebbi.",
+      "summary": "De Fez a Marrakech por el desierto en 5 días: cruza el Medio Atlas hasta Merzouga, duerme en haima y recorre Erg Chebbi en 4×4. Continúa por el Todra y el Dades, visita a una familia nómada en Boutagrar y llega a Marrakech por Ouarzazate y Ait Ben Haddou.",
+      "imageAlt": "Edificio de adobe con tiendas de artesanía en el sur de Marruecos",
+      "duration": "5 días",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Khamlia",
+        "Todra",
+        "Dades",
+        "Boutagrar",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Midelt – Valle del Ziz – Campamento en el desierto",
+          "text": "Medio Atlas, bosque de cedros con el Gran Cedro Gouraud, almuerzo en Midelt y Valle del Ziz. En Merzouga, té de bienvenida y caravana de dromedarios al campamento con parada para el atardecer. Cena, música bereber y noche en haima."
+        },
+        {
+          "title": "Merzouga – Visita a nómadas – Khamlia – Merzouga",
+          "text": "Amanecer a las 6:00 sobre las dunas y regreso en dromedario para desayunar. En 4×4 por Erg Chebbi: oasis de Tissardmin, asentamiento nómada y música gnawa en Khamlia. Tarde libre. Cena y noche en riad."
+        },
+        {
+          "title": "Merzouga – Gargantas del Todra – Valle del Dades",
+          "text": "Rissani y Erfoud con la fábrica de mármol fosilizado, palmerales de Touroug y Tinjdad y las Gargantas del Todra. Por la tarde, el Valle del Dades. Cena y noche en riad."
+        },
+        {
+          "title": "Valle del Dades – Valle de las Rosas – Boutagrar – Palmeral de Skoura – Ouarzazate",
+          "text": "Mirador del Dades, kasbah de Ait Youl y pista por el Alto Atlas Central hasta una familia nómada en Boutagrar. Almuerzo en Kelaa Mgouna, palmeral de Skoura y llegada a Ouarzazate. Cena y noche en hotel."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – Alto Atlas – Marrakech",
+          "text": "Kasbah de Taourirt y estudios de cine, kasbah de Ait Ben Haddou y cruce del Alto Atlas por Tizi N'Tichka con paradas panorámicas. Llegada a Marrakech."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/de-marrakech-a-fez-por-el-desierto/\">Tour privado de Marrakech a Fez por el desierto en 4 días</a> o <a href=\"/tours/fez-a-merzouga-por-el-desierto/\">Fez a Merzouga por el desierto</a>.</p>",
+      "includes": [
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "3 noches en riad en Merzouga, Dades y Ouarzazate, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Paseo en 4×4 por las dunas de Erg Chebbi",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ],
+      "note": "Opcional: alojamiento en Fez y en Marrakech con traslados incluidos."
+    },
+    "en": {
+      "slug": "5-day-desert-tour-from-fez-to-marrakech",
+      "name": "5-Day Desert Tour from Fez to Marrakech",
+      "h1": "Fez to Marrakech Desert Tour – 5 Days via Boutagrar",
+      "seoTitle": "Fez to Marrakech Desert Tour – 5 Days via Boutagrar",
+      "description": "5 days from Fez to Marrakech: meet nomads in Boutagrar, spend a night in a haima in Merzouga and travel through Todra and Dades Gorges.",
+      "summary": "Five days from Fez to Marrakech, including a leg through Boutagrar to visit a nomad family. Merzouga, Todra and Dades lead on to Ouarzazate and Ait Ben Haddou.",
+      "imageAlt": "Mud-brick building with craft shops in southern Morocco",
+      "duration": "5 days",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Khamlia",
+        "Todra Gorges",
+        "Dades Gorges",
+        "Boutagrar",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Midelt – Ziz Valley – Desert Camp",
+          "text": "The Middle Atlas, the cedar forest with the Gouraud Cedar, lunch in Midelt and the Ziz Valley. In Merzouga, welcome tea and a dromedary caravan to the camp, with a stop for the sunset. Dinner, Berber music and a night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Nomad Visit – Khamlia – Merzouga",
+          "text": "Sunrise at 6:00 am over the dunes and a dromedary ride back for breakfast. By 4×4 around Erg Chebbi: the Tissardmin oasis, a nomad settlement and Gnawa music in Khamlia. Free afternoon. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Merzouga – Todra Gorges – Dades Valley",
+          "text": "Rissani and Erfoud with the fossilised marble factory, the palm groves of Touroug and Tinjdad and the Todra Gorges. In the afternoon, the Dades Valley. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Dades Valley – Valley of the Roses – Boutagrar – Skoura Palm Grove – Ouarzazate",
+          "text": "The Dades viewpoint, Ait Youl Kasbah and a track through the Central High Atlas to a nomad family in Boutagrar. Lunch in Kelaa Mgouna, the Skoura palm grove and arrival in Ouarzazate. Dinner and overnight in a hotel."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – High Atlas – Marrakech",
+          "text": "Taourirt Kasbah and the film studios, the kasbah of Ait Ben Haddou and a crossing of the High Atlas over the Tizi n'Tichka pass with panoramic stops. Arrival in Marrakech."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/4-day-desert-tour-from-marrakech-to-fez/\">Marrakech to Fez Desert Tour – 4 Days, 2 Nights in Merzouga</a> or <a href=\"/en/tours/2-day-fez-to-merzouga-desert-tour/\">2-Day Fez to Merzouga Desert Tour</a>.</p>",
+      "includes": [
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "3 nights in a riad in Merzouga, Dades and Ouarzazate, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "4×4 drive around the Erg Chebbi dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ],
+      "note": "Optional: accommodation in Fez and Marrakech with transfers included."
+    },
+    "de": {
+      "slug": "von-fes-durch-die-wueste-nach-marrakesch-5-tage",
+      "name": "Von Fès durch die Wüste nach Marrakesch – 5 Tage",
+      "h1": "Fès nach Marrakesch – 5 Tage über Boutagrar",
+      "seoTitle": "Fès nach Marrakesch – 5 Tage über Boutagrar",
+      "description": "Wüstentour von Fès nach Marrakesch in 5 Tagen: Besuch bei einer Nomadenfamilie in Boutagrar, eine Nacht in Merzouga sowie Todra- und Dadès-Schlucht.",
+      "summary": "Fünf Tage von Fès nach Marrakesch mit einer Etappe durch Boutagrar zum Besuch einer Nomadenfamilie. Auf Merzouga, Todra und Dadès folgen Ouarzazate und Ait Ben Haddou.",
+      "imageAlt": "Lehmgebäude mit Kunsthandwerksläden im Süden Marokkos",
+      "duration": "5 Tage",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Khamlia",
+        "Todra-Schlucht",
+        "Dadès-Schlucht",
+        "Boutagrar",
+        "Ouarzazate",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Midelt – Ziz-Tal – Wüstencamp",
+          "text": "Mittlerer Atlas, Zedernwald mit der Großen Zeder Gouraud, Mittagessen in Midelt und Ziz-Tal. In Merzouga Willkommenstee und Dromedarkarawane zum Camp mit Halt zum Sonnenuntergang. Abendessen, berberische Musik und Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Besuch bei Nomaden – Khamlia – Merzouga",
+          "text": "Sonnenaufgang um 6:00 Uhr über den Dünen und Rückkehr per Dromedar zum Frühstück. Mit dem 4×4 durch den Erg Chebbi: Oase Tissardmin, Nomadensiedlung und Gnawa-Musik in Khamlia. Freier Nachmittag. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Merzouga – Todra-Schlucht – Dadès-Tal",
+          "text": "Rissani und Erfoud mit der Fabrik für Fossilienmarmor, Palmenhaine von Touroug und Tinjdad und die Todra-Schlucht. Am Nachmittag das Dadès-Tal. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Dadès-Tal – Rosental – Boutagrar – Palmenhain von Skoura – Ouarzazate",
+          "text": "Aussichtspunkt über dem Dadès-Tal, Kasbah Ait Youl und Piste durch den Zentralen Hohen Atlas zu einer Nomadenfamilie in Boutagrar. Mittagessen in Kelaat M'Gouna, Palmenhain von Skoura und Ankunft in Ouarzazate. Abendessen und Übernachtung im Hotel."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – Hoher Atlas – Marrakesch",
+          "text": "Kasbah Taourirt und Filmstudios, Kasbah von Ait Ben Haddou und Überquerung des Hohen Atlas über den Tizi-n-Tichka-Pass mit Panoramahalten. Ankunft in Marrakesch."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/von-marrakesch-nach-fes-durch-die-wueste-4-tage/\">Marrakesch nach Fès – 4 Tage, 2 Nächte in Merzouga</a> oder <a href=\"/de/tours/fes-in-die-wueste-merzouga-2-tage/\">Fès in die Wüste Merzouga – 2 Tage</a>.</p>",
+      "includes": [
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "3 Übernachtungen im Riad in Merzouga, Dadès und Ouarzazate, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "4×4-Fahrt durch die Dünen des Erg Chebbi",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "note": "Optional: Übernachtung in Fès und in Marrakesch inklusive Transfers."
+    },
+    "fr": {
+      "slug": "de-fes-a-marrakech-par-le-desert-en-5-jours",
+      "name": "De Fès à Marrakech par le désert en 5 jours",
+      "h1": "Fès à Marrakech – 5 jours via Boutagrar",
+      "seoTitle": "Fès à Marrakech – 5 jours via Boutagrar | Morocco Soul Travel",
+      "description": "5 jours de Fès à Marrakech avec visite d’une famille nomade à Boutagrar, nuit en haima à Merzouga et passage par les gorges du Todra et du Dadès.",
+      "summary": "Cinq jours de Fès à Marrakech, avec une étape à Boutagrar pour rencontrer une famille nomade. Après Merzouga, le Todra et le Dadès, découvrez Ouarzazate et Aït Ben Haddou.",
+      "imageAlt": "Bâtiment en terre crue avec boutiques d’artisanat dans le sud du Maroc",
+      "duration": "5 jours",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Khamlia",
+        "Todra",
+        "Dadès",
+        "Boutagrar",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Midelt – Vallée du Ziz – Camp dans le désert",
+          "text": "Moyen Atlas, forêt de cèdres avec le Grand Cèdre Gouraud, déjeuner à Midelt et vallée du Ziz. À Merzouga, thé de bienvenue et caravane de dromadaires jusqu’au camp, avec un arrêt pour le coucher du soleil. Dîner, musique berbère et nuit en haima (tente berbère)."
+        },
+        {
+          "title": "Merzouga – Visite chez les nomades – Khamlia – Merzouga",
+          "text": "Lever du soleil à 6 h 00 sur les dunes et retour à dos de dromadaire pour le petit-déjeuner. En 4×4 dans l’Erg Chebbi : oasis de Tissardmin, campement nomade et musique gnaoua à Khamlia. Après-midi libre. Dîner et nuit en riad."
+        },
+        {
+          "title": "Merzouga – Gorges du Todra – Vallée du Dadès",
+          "text": "Rissani et Erfoud avec la fabrique de marbre fossilisé, palmeraies de Touroug et de Tinjdad et gorges du Todra. L’après-midi, vallée du Dadès. Dîner et nuit en riad."
+        },
+        {
+          "title": "Vallée du Dadès – Vallée des Roses – Boutagrar – Palmeraie de Skoura – Ouarzazate",
+          "text": "Belvédère du Dadès, kasbah d’Aït Youl et piste à travers le Haut Atlas central jusqu’à une famille nomade à Boutagrar. Déjeuner à Kelaat M’Gouna, palmeraie de Skoura et arrivée à Ouarzazate. Dîner et nuit à l’hôtel."
+        },
+        {
+          "title": "Ouarzazate – Aït Ben Haddou – Haut Atlas – Marrakech",
+          "text": "Kasbah de Taourirt et studios de cinéma, kasbah d’Aït Ben Haddou et traversée du Haut Atlas par le Tizi n’Tichka, avec des arrêts panoramiques. Arrivée à Marrakech."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-marrakech-a-fes-par-le-desert-en-4-jours/\">Marrakech à Fès – 4 jours, 2 nuits à Merzouga</a> ou <a href=\"/fr/tours/de-fes-au-desert-de-merzouga-en-2-jours/\">De Fès au désert de Merzouga en 2 jours</a>.</p>",
+      "includes": [
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "3 nuits en riad à Merzouga, Dadès et Ouarzazate, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Balade en 4×4 dans les dunes de l’Erg Chebbi",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "note": "En option : hébergement à Fès et à Marrakech, transferts inclus."
+    }
+  }
+}

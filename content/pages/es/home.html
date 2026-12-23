@@ -1,0 +1,114 @@
+<main id="main">
+<section class="hero">
+  <img src="/img/hero.webp" alt="Caravana de dromedarios cruzando las dunas del Sahara" width="1080" height="653" fetchpriority="high" decoding="async">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">Tours privados y en grupo · Guías locales multilingües</p>
+    <h1>Descubre <em>Marruecos</em> y su desierto con guías locales</h1>
+    <p class="lead">Tours al desierto y tours personalizados por Marruecos, diseñados según tus preferencias como viajero. Ciudades imperiales, montañas y costa, con salidas desde Marrakech, Fez, Casablanca y Tánger.</p>
+    <div class="hero-cta">
+      <a class="btn btn-sun" href="#tours">Ver los {{count.all}} tours {{{icon.arrow}}}</a>
+      <a class="btn btn-ghost" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waGeneral}}" target="_blank" rel="noopener">{{{icon.whatsapp}}} Escríbenos por WhatsApp</a>
+    </div>
+    <a class="trust" href="{{site.googleReviews}}" target="_blank" rel="noopener">
+      <span class="stars" aria-hidden="true">{{{icon.stars}}}</span>
+      <span><span class="tv"><span data-g-score>5,0</span> en Google · <span data-g-count>43</span> opiniones</span> <span class="trust-cta">Leer opiniones {{{icon.arrow}}}</span></span>
+    </a>
+    <div class="stats"><div class="stat"><div class="sn">{{count.all}}</div><span>rutas de ejemplo</span></div><div class="stat"><div class="sn">4</div><span>ciudades de salida</span></div><div class="stat"><div class="sn">24/7</div><span>atención</span></div><div class="stat"><div class="sn">0</div><span>pago anticipado</span></div></div>
+  </div>
+</section>
+
+<section id="salidas">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Elige tu salida</p><h2>¿Desde qué ciudad <em>empiezas</em>?</h2><p class="lead">Recogemos en aeropuertos, puertos, hoteles y riads. Elige tu ciudad y descubre las rutas.</p></div>
+    <div class="tiles"><a class="tile reveal" href="#tours" data-filter-link="marrakech">
+  <img src="/img/tours/imperiales-marrakech-6.webp" srcset="/img/tours/imperiales-marrakech-6-480.webp 480w, /img/tours/imperiales-marrakech-6.webp 960w" sizes="(max-width:760px) calc(100vw - 48px), (min-width:1248px) 576px, calc((100vw - 62px) / 2)" alt="Minarete de ladrillo y palmeras bajo el cielo de Marrakech" width="960" height="600" loading="lazy" decoding="async">
+  <span class="tile-body"><span class="tn">Desde Marrakech</span><small>{{count.marrakech}} rutas</small></span>
+</a><a class="tile reveal" href="#tours" data-filter-link="fez">
+  <img src="/img/tours/fez-13.webp" srcset="/img/tours/fez-13-480.webp 480w, /img/tours/fez-13.webp 960w" sizes="(min-width:1248px) 576px, calc((100vw - 62px) / 2)" alt="Pozas de tintes de una curtiduría tradicional marroquí" width="960" height="600" loading="lazy" decoding="async">
+  <span class="tile-body"><span class="tn">Desde Fez</span><small>{{count.fez}} rutas</small></span>
+</a><a class="tile reveal" href="#tours" data-filter-link="casablanca">
+  <img src="/img/tours/casablanca-8.webp" srcset="/img/tours/casablanca-8-480.webp 480w, /img/tours/casablanca-8.webp 960w" sizes="(min-width:1248px) 576px, calc((100vw - 62px) / 2)" alt="Minarete de la Mezquita de Hassan II en Casablanca" width="960" height="600" loading="lazy" decoding="async">
+  <span class="tile-body"><span class="tn">Desde Casablanca</span><small>{{count.casablanca}} rutas</small></span>
+</a><a class="tile reveal" href="#tours" data-filter-link="tanger">
+  <img src="/img/tours/tanger-9.webp" srcset="/img/tours/tanger-9-480.webp 480w, /img/tours/tanger-9.webp 960w" sizes="(min-width:1248px) 576px, calc((100vw - 62px) / 2)" alt="Entrada blanca con puerta turquesa y banderas de Marruecos" width="960" height="600" loading="lazy" decoding="async">
+  <span class="tile-body"><span class="tn">Desde Tánger</span><small>{{count.tanger}} rutas</small></span>
+</a><a class="tile reveal" href="#tours" data-filter-link="excursiones">
+  <img src="/img/tours/exc-essaouira.webp" srcset="/img/tours/exc-essaouira-480.webp 480w, /img/tours/exc-essaouira.webp 960w" sizes="(min-width:1248px) 576px, calc((100vw - 62px) / 2)" alt="Cabras subidas a un árbol de argán" width="960" height="600" loading="lazy" decoding="async">
+  <span class="tile-body"><span class="tn">Excursiones</span><small>{{count.excursiones}} rutas</small></span>
+</a></div>
+  </div>
+</section>
+
+<section class="tours" id="tours">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Nuestros tours</p><h2>Rutas por el <em>desierto</em>, las ciudades imperiales y la costa</h2><p class="lead">Cada itinerario es un punto de partida: ajustamos duración, categoría de alojamiento y actividades a tus fechas y a tu grupo.</p></div>
+    <div class="filters" role="group" aria-label="Filtrar por ciudad de salida"><button class="filter" type="button" data-filter="all" aria-pressed="true">Todos<small>{{count.all}}</small></button><button class="filter" type="button" data-filter="marrakech" aria-pressed="false">Desde Marrakech<small>{{count.marrakech}}</small></button><button class="filter" type="button" data-filter="fez" aria-pressed="false">Desde Fez<small>{{count.fez}}</small></button><button class="filter" type="button" data-filter="casablanca" aria-pressed="false">Desde Casablanca<small>{{count.casablanca}}</small></button><button class="filter" type="button" data-filter="tanger" aria-pressed="false">Desde Tánger<small>{{count.tanger}}</small></button><button class="filter" type="button" data-filter="excursiones" aria-pressed="false">Excursiones<small>{{count.excursiones}}</small></button></div>
+    <div class="grid">{{{cards}}}</div>
+    <p class="note">Nuestros tours enumerados son solo ejemplos. Si tienes un itinerario privado en mente, lo organizamos juntos.</p>
+    <p class="note">¿Solo tienes un día? Mira nuestras <a href="/excursiones-desde-marrakech/">excursiones desde Marrakech</a>.</p>
+  </div>
+</section>
+
+<section class="why" id="porque">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Por qué viajar con nosotros</p><h2>Un equipo <em>local</em>, un trato cercano</h2><p class="lead">Nos esforzamos por mejorar continuamente nuestros servicios y ofrecer precios asequibles.</p></div>
+    <div class="feats"><div class="feat reveal">{{{icon.compass}}}<div class="ph">Guías locales multilingües</div><p>Personas de la región que conocen cada rincón y siempre están al día de las mejores experiencias.</p></div><div class="feat reveal">{{{icon.wallet}}}<div class="ph">Paga al llegar</div><p>Reserva online de forma rápida y sencilla, sin pagar por adelantado. El pago se hace al momento del encuentro.</p></div><div class="feat reveal">{{{icon.moon}}}<div class="ph">Disponibles 24/7</div><p>Antes, durante y después del viaje estamos a tu lado por teléfono, WhatsApp y correo electrónico.</p></div><div class="feat reveal">{{{icon.route}}}<div class="ph">Tu tour, a tu medida</div><p>Los itinerarios son ejemplos. Ajustamos duración, alojamiento y actividades, con categorías estándar, con encanto, superior o lujo.</p></div></div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Cómo reservar</p><h2>Tres pasos y estás en <em>camino</em></h2></div>
+    <ol class="steps"><li class="step reveal"><div class="ph">Cuéntanos tu viaje</div><p>Escríbenos por WhatsApp o con el formulario: fechas, número de personas y el tour que te interesa.</p></li><li class="step reveal"><div class="ph">Recibe tu propuesta</div><p>Te enviamos el itinerario con presupuesto según la categoría de alojamiento. Lo ajustamos hasta que encaje.</p></li><li class="step reveal"><div class="ph">Confirma y paga al llegar</div><p>Confirmas la reserva sin pagar nada por adelantado. El pago se realiza al momento del encuentro.</p></li></ol>
+  </div>
+</section>
+
+<section class="reviews" id="opiniones">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Opiniones</p><h2>Lo que cuentan nuestros <em>viajeros</em></h2></div>
+    <div class="rev-grid"><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="es"><p>«Gracias Ibra por hacer de este viaje el viaje de mi vida...ha sido una experiencia mágica, gracias por abrirnos las puertas a tu país y enseñarnos a amarlo..Nos vemos pronto.»</p></blockquote><figcaption><span class="av" aria-hidden="true">V</span><span><span class="rn">Vanessa M.</span><small>Google · Local Guide · ES</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="de"><p>„Mit Ibra zu reisen war ein echtes Vergnügen. Er hat eine fantastische Route für uns geplant, war unglaublich aufmerksam und hat uns bei allem, was wir brauchten, ungemein geholfen. Ich kann ihn uneingeschränkt empfehlen.“</p></blockquote><figcaption><span class="av" aria-hidden="true">L</span><span><span class="rn">Lucía L.</span><small>Google · Local Guide · DE · traducido por Google</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="en"><p>“Amazing trip with Morocco Soul Travel Personalized desert tour Fes-Marrakech<br>We booked a personalized desert family trip for us (one couple + one child of 6 year old) starting from Fes ending in Marrakech for 4 days to break the trip …”</p></blockquote><figcaption><span class="av" aria-hidden="true">L</span><span><span class="rn">Lara M.</span><small>Google · Local Guide · EN</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="pl"><p>„Jestem zadwolona z wyjazdu z Ibrahimem, z którym pojechałam na Day Trip to Essouria. Dużym plusem jest jego elastyczność – mogłam zmieniać plan w trakcie wycieczki, zatrzymywać się w ciekawych miejscach i poznawać lokalne życie. Ibrahim jest miły i uprzejmy. Zabrał na lokalne jedzenie. Potrafi dobrze zorganizowac czas, nie nudzilam się z nim nawet przez chwilę.”</p></blockquote><figcaption><span class="av" aria-hidden="true">S</span><span><span class="rn">Szu M.</span><small>Google · Local Guide · PL</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="de"><p>„Wir haben vier Tage mit Ibra verbracht und es war wunderbar. Er hat sich sehr aufmerksam um all unsere Bedürfnisse gekümmert. Absolut empfehlenswert.“</p></blockquote><figcaption><span class="av" aria-hidden="true">T</span><span><span class="rn">Tamara H.</span><small>Google · Local Guide · DE · traducido por Google</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="en"><p>“I believe that if you are a good person, goodness comes back to you. In Morocco, this hits hard. […] If you are ever looking for someone whose heart is truly in the right place, contact Ibra. Chukran Ibrahim.”</p></blockquote><figcaption><span class="av" aria-hidden="true">K</span><span><span class="rn">Kasia K.</span><small>Google · Local Guide · EN</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="de"><p>„Das zweite Jahr in Folge mit Ibrahim – und bestimmt nicht das letzte! Ibrahim ist ein fantastischer Reiseleiter.“</p></blockquote><figcaption><span class="av" aria-hidden="true">M</span><span><span class="rn">Mercedes D.</span><small>Google · DE · traducido por Google</small></span></figcaption></figure><figure class="rev reveal"><span class="stars" aria-hidden="true">{{{icon.stars}}}</span><blockquote lang="de"><p>„Ibrahim ist der perfekte Guide für alle, die Marokko in all seinen Facetten kennenlernen …“</p></blockquote><figcaption><span class="av" aria-hidden="true">N</span><span><span class="rn">Neeve B.</span><small>Google · DE</small></span></figcaption></figure></div>
+    <p class="rev-foot reveal"><a class="btn btn-dark" href="{{site.googleReviews}}" target="_blank" rel="noopener">Ver las <span data-g-count>43</span> opiniones en Google {{{icon.arrow}}}</a><span>Opiniones de Google, extractos. Los textos marcados como traducidos los tradujo Google del español.</span></p>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="wrap cols">
+    <div class="reveal">
+      <p class="eyebrow">Sobre nosotros</p>
+      <h2>Marruecos, contado por <em>quienes lo viven</em></h2>
+      <p>Somos una agencia de viajes local con tours privados y en grupo por Marruecos. Ofrecemos tours personalizados, diseñados según tus preferencias como viajero, con guías locales multilingües siempre actualizados sobre las mejores experiencias.</p>
+      <p>Nuestra plataforma de reservas en línea es rápida y sencilla, y puedes pagar al momento del encuentro. Estamos disponibles 24/7 por teléfono, WhatsApp y correo electrónico para asistirte en todo momento.</p>
+      <div class="person"><img class="pimg" src="/img/ibrahim.webp" alt="Ibrahim Alaoui, fundador y guía de Morocco Soul Travel, sonríe con gafas de sol ante las paredes rojas de un desfiladero" width="480" height="480" loading="lazy" decoding="async"><div><span class="pn">Ibrahim Alaoui</span><small>Fundador y guía</small><p>Ibrahim Alaoui es el fundador de Morocco Soul Travel. Desde 2017/2018 organiza tours privados, en grupo y personalizados por todo Marruecos. Originario de Merzouga y hoy con base en Marrakech, acompaña él mismo a sus viajeros: planifica la ruta contigo, la adapta sobre la marcha y te enseña el lado auténtico del país.</p><p class="pquote">“Tu viaje, a tu ritmo, tu Marruecos.”</p></div></div>
+    </div>
+    <div class="photo reveal"><img src="/img/equipo.webp" alt="Un guía bereber con turbante atiende a dos viajeros sobre una alfombra en las dunas del Sahara" width="800" height="1000" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que más nos <em>preguntan</em></h2></div>
+    <div class="faq-list reveal"><details><summary>¿Cómo reservo un tour?</summary><p>Escríbenos por WhatsApp, por correo electrónico o con el formulario de esta página indicando fechas, número de personas y el tour que te interesa. Te enviamos una propuesta con itinerario y presupuesto y, cuando la confirmas, la reserva queda hecha.</p></details><details><summary>¿Tengo que pagar por adelantado?</summary><p>No. La reserva se hace online y el pago se realiza al momento del encuentro.</p></details><details><summary>¿Puedo personalizar mi tour por Marruecos?</summary><p>Sí. Los tours que ves son solo ejemplos. Si tienes un itinerario privado en mente, lo organizamos juntos y ajustamos duración, alojamiento y actividades.</p></details><details><summary>¿Qué categorías de alojamiento hay?</summary><p>En la mayoría de los tours puedes elegir entre categoría estándar, con encanto, superior y lujo, en riad o en campamento del desierto según la ruta.</p></details><details><summary>¿Qué incluyen los tours y qué no?</summary><p>Incluyen transporte privado en vehículo 4×4 confortable y climatizado, guía o conductor local, el alojamiento indicado en cada ruta y las actividades del itinerario, como la excursión en dromedario y la noche musical en las rutas del desierto. Por lo general no incluyen vuelos, comidas del mediodía, bebidas, entradas, propinas, gastos personales ni seguro de viaje. El detalle está en cada tour.</p></details><details><summary>¿Desde qué ciudades salen los tours?</summary><p>Desde Marrakech, Fez, Casablanca y Tánger, además de excursiones de un día desde Marrakech y una excursión de dos días a Merzouga. Recogemos en aeropuertos, puertos, hoteles y riads según la ruta.</p></details><details><summary>¿En qué idiomas son los guías?</summary><p>Trabajamos con guías locales multilingües. Indícanos tu idioma cuando nos consultes.</p></details><details><summary>¿Cuál es la mejor época para el desierto?</summary><p>La primavera y el otoño suelen ser las épocas más agradables. En pleno verano hace mucho calor en el desierto y en invierno las noches son frías. Cuéntanos tus fechas y te aconsejamos.</p></details><details><summary>¿Cómo me pongo en contacto?</summary><p>Estamos disponibles 24/7 por teléfono, WhatsApp y correo electrónico. Encontrarás los datos en la sección de contacto.</p></details><details><summary>¿Ofrecéis también tours en grupo?</summary><p>Sí. Además de los tours privados, Ibrahim organiza tours en grupo. Cuéntanos tus fechas y cuántos viajeros sois, y te decimos qué opciones hay.</p></details><details><summary>¿Ofrecéis tours privados con guía por Marruecos para viajeros de España y Latinoamérica?</summary><p>Sí. Los tours privados con guía son nuestra oferta principal y los viajeros de España, Latinoamérica y de todo el mundo son bienvenidos: viajas con guías locales multilingües, te enviamos un presupuesto personal según tus fechas y tu grupo, y pagas cuando nos encontramos en Marruecos.</p></details><details><summary>¿Sois una agencia de viajes o un operador turístico en Marruecos?</summary><p>Morocco Soul Travel es una agencia de viajes y operador turístico local con base en Marrakech, fundada por el guía Ibrahim Alaoui. Planificamos las rutas, organizamos el transporte privado y el alojamiento y te acompañamos con guías locales.</p></details><details><summary>¿Ofrecéis paquetes de viaje a Marruecos?</summary><p>Nuestros tours funcionan como paquetes de viaje completos a Marruecos: incluyen el transporte privado, un guía o conductor local, el alojamiento indicado en cada ruta y las actividades del itinerario. Lo que está incluido y lo que no figura en la página de cada tour.</p></details><details><summary>¿Ofrecéis viajes de lujo por Marruecos?</summary><p>Sí. En la mayoría de los tours puedes elegir entre categoría estándar, con encanto, superior y lujo, en riad o en campamento del desierto según la ruta. Dinos qué categoría prefieres y tu presupuesto personal se basará en ella.</p></details><details><summary>¿Qué excursiones al desierto del Sahara ofrecéis desde Marrakech?</summary><p>Desde Marrakech ofrecemos una excursión de 2 días al desierto de Zagora, un tour de 3 días al desierto de Merzouga, un tour de 4 días por el desierto hasta Fez y una ida y vuelta de 5 días a Merzouga. Incluyen una noche en haima (tienda bereber) junto a las dunas y un paseo en dromedario, y se pueden reservar como experiencia privada en el Sahara.</p></details><details><summary>¿Incluye el paseo en camello por Merzouga?</summary><p>Sí. Nuestros tours al desierto de Merzouga incluyen un paseo en dromedario (camello) por las dunas y una noche en una tienda bereber en el campamento del desierto.</p></details><details><summary>¿Por qué elegir Morocco Soul Travel para tu viaje a Marruecos?</summary><p>Viajas con una agencia local fundada por el guía Ibrahim Alaoui, que planifica la ruta contigo y acompaña él mismo a sus viajeros. Pagas cuando nos encontramos, y las opiniones de nuestros viajeros en Google y Tripadvisor muestran cómo fueron los viajes.</p></details></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Contacto</p><h2>Hablemos de tu <em>viaje</em></h2><p class="lead">Estamos disponibles 24/7. Escríbenos por WhatsApp y te atendemos al momento.</p></div>
+    <div class="cols">
+      <div class="reveal">
+        <ul class="info">
+          <li><span class="ic">{{{icon.phone}}}</span><div><small>Teléfono y WhatsApp</small><a href="tel:{{site.tel}}">{{site.phone}}</a></div></li>
+          <li><span class="ic">{{{icon.mail}}}</span><div><small>Correo electrónico</small><a href="mailto:{{site.email}}">{{site.email}}</a></div></li>
+          <li><span class="ic">{{{icon.pin}}}</span><div><small>Dónde operamos</small><span class="iv">Con base en Marrakech, tours por todo Marruecos</span></div></li>
+          <li><span class="ic">{{{icon.clock}}}</span><div><small>Horario</small><span class="iv">Disponibles 24 horas, todos los días</span></div></li>
+        </ul>
+        <div class="info-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone={{site.whatsapp}}&amp;text={{waGeneral}}" target="_blank" rel="noopener">{{{icon.whatsapp}}} Abrir WhatsApp</a>
+          <a class="btn btn-dark" href="tel:{{site.tel}}">{{{icon.phone}}} Llamar ahora</a>
+        </div>
+      </div>
+      <div class="reveal">{{{form}}}</div>
+    </div>
+  </div>
+</section>
+</main>

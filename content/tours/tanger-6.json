@@ -1,0 +1,301 @@
+{
+  "id": "tanger-6",
+  "group": "tanger",
+  "lastmod": "2026-12-05",
+  "related": [
+    "merzouga-3",
+    "fez-marrakech-5",
+    "casablanca-8"
+  ],
+  "langs": {
+    "es": {
+      "slug": "tanger-a-marrakech-con-noche-en-el-desierto",
+      "name": "Tánger a Marrakech con noche en el desierto",
+      "h1": "Tour de Tánger a Marrakech por el desierto en 6 días",
+      "cardTitle": "Tour de Tánger a Marrakech por el desierto en 6 días",
+      "seoTitle": "Tánger a Marrakech por el desierto en 6 días",
+      "description": "Tour privado de Tánger a Marrakech por el desierto en 6 días: Chefchaouen, Fez, noche en haima en Merzouga y traslado final al aeropuerto.",
+      "summary": "Este tour privado de Tánger a Marrakech por el desierto empieza en el puerto o aeropuerto de Tánger. En 6 días enlaza Chefchaouen y Fez con una noche en haima en Merzouga, las gargantas del Todra y el Valle del Dades. El último día incluye el traslado al aeropuerto de Marrakech.",
+      "imageAlt": "Puerta turquesa con arco de herradura en una fachada blanca almenada",
+      "duration": "6 días",
+      "route": [
+        "Tánger",
+        "Chefchaouen",
+        "Fez",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Todra",
+        "Dades",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Tánger – Chefchaouen",
+          "text": "Recogida en el aeropuerto o puerto de Tánger y salida hacia Chefchaouen: medina azul, plaza Uta el Hammam, cascada de Ras el Maa y artesanía. Noche en riad."
+        },
+        {
+          "title": "Chefchaouen – Fez",
+          "text": "Llegada a Fez: Palacio Real, Mellah y medina Patrimonio de la Humanidad. Noche en riad."
+        },
+        {
+          "title": "Fez – Ifrane – Midelt – Valle del Ziz – Desierto",
+          "text": "Medio Atlas, Ifrane y sus bosques de cedros, Midelt y el Valle del Ziz. En Merzouga, paseo en dromedario y noche en el campamento."
+        },
+        {
+          "title": "Merzouga – Gargantas del Todra – Valle del Dades",
+          "text": "Amanecer en el desierto, Rissani, Erfoud y las Gargantas del Todra. Noche en riad en el Valle del Dades."
+        },
+        {
+          "title": "Valle del Dades – Ouarzazate – Ait Ben Haddou – Marrakech",
+          "text": "Mirador del Dades, kasbah de Taourirt y estudios de cine en Ouarzazate, Ait Ben Haddou y llegada a Marrakech. Tarde libre."
+        },
+        {
+          "title": "Marrakech – Aeropuerto",
+          "text": "Desayuno y traslado al aeropuerto."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/tanger-a-marrakech-por-el-desierto/\">Tánger a Marrakech – 9 días vía Volubilis y Cap Spartel</a> o <a href=\"/tours/de-marrakech-a-fez-por-el-desierto/\">Tour privado de Marrakech a Fez por el desierto en 4 días</a>.</p>",
+      "includes": [
+        "Recepción en el aeropuerto o puerto de Tánger",
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "Guía local en Fez",
+        "2 noches en riad en Chefchaouen y Marrakech, alojamiento y desayuno",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "2 noches en riad en Fez y Dades, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Noche de música bereber en el campamento",
+        "Traslado de Marrakech al aeropuerto",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos o ferry",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "6-day-tangier-to-marrakech-desert-tour",
+      "name": "6-Day Tangier to Marrakech Desert Tour",
+      "h1": "Tangier to Marrakech – 6 Days, First Night in Chefchaouen",
+      "seoTitle": "Tangier to Marrakech – 6 Days, First Night in Chefchaouen",
+      "description": "6 days from Tangier to Marrakech: first night in Chefchaouen, then Fez, a night in a haima in Merzouga and the Todra and Dades Gorges.",
+      "summary": "From Tangier port or airport, head to Chefchaouen for your first night. This six-day route links Fez, the Merzouga camp and the Dades Valley with Marrakech.",
+      "imageAlt": "Turquoise door with a horseshoe arch in a white crenellated facade",
+      "duration": "6 days",
+      "route": [
+        "Tangier",
+        "Chefchaouen",
+        "Fez",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Todra Gorges",
+        "Dades Gorges",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Tangier – Chefchaouen",
+          "text": "Pick-up at Tangier airport or port and departure for Chefchaouen: the blue medina, Uta el Hammam square, the Ras el Maa waterfall and handicrafts. Overnight in a riad."
+        },
+        {
+          "title": "Chefchaouen – Fez",
+          "text": "Arrival in Fez: the Royal Palace, the Mellah and the World Heritage medina. Overnight in a riad."
+        },
+        {
+          "title": "Fez – Ifrane – Midelt – Ziz Valley – Desert",
+          "text": "The Middle Atlas, Ifrane and its cedar forests, Midelt and the Ziz Valley. In Merzouga, a dromedary ride and a night at the camp."
+        },
+        {
+          "title": "Merzouga – Todra Gorges – Dades Valley",
+          "text": "Sunrise in the desert, Rissani, Erfoud and the Todra Gorges. Overnight in a riad in the Dades Valley."
+        },
+        {
+          "title": "Dades Valley – Ouarzazate – Ait Ben Haddou – Marrakech",
+          "text": "The Dades viewpoint, Taourirt Kasbah and the film studios in Ouarzazate, Ait Ben Haddou and arrival in Marrakech. Free afternoon."
+        },
+        {
+          "title": "Marrakech – Airport",
+          "text": "Breakfast and transfer to the airport."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/9-day-tangier-to-marrakech-desert-tour/\">Tangier to Marrakech – 9 Days via Volubilis</a> or <a href=\"/en/tours/4-day-desert-tour-from-marrakech-to-fez/\">Marrakech to Fez Desert Tour – 4 Days, 2 Nights in Merzouga</a>.</p>",
+      "includes": [
+        "Meet and greet at Tangier airport or port",
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "Local guide in Fez",
+        "2 nights in a riad in Chefchaouen and Marrakech, bed and breakfast",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "2 nights in a riad in Fez and Dades, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "Evening of live Berber music at the camp",
+        "Transfer from Marrakech to the airport",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights or ferry",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "von-tanger-ueber-merzouga-nach-marrakesch-6-tage",
+      "name": "Von Tanger über Merzouga nach Marrakesch – 6 Tage",
+      "h1": "Tanger – Marrakesch: 6 Tage, erste Nacht in Chefchaouen",
+      "seoTitle": "Tanger – Marrakesch: 6 Tage, erste Nacht in Chefchaouen",
+      "description": "Wüstentour von Tanger nach Marrakesch in 6 Tagen: erste Nacht in Chefchaouen, Fès, Nacht in der Haima in Merzouga, Todra- und Dadès-Schlucht.",
+      "summary": "Vom Hafen oder Flughafen in Tanger fahren Sie zur ersten Übernachtung nach Chefchaouen. Die sechstägige Route führt über Fès, das Camp in Merzouga und das Dadès-Tal nach Marrakesch.",
+      "imageAlt": "Türkisfarbene Tür mit Hufeisenbogen an einer weißen Fassade mit Zinnen",
+      "duration": "6 Tage",
+      "route": [
+        "Tanger",
+        "Chefchaouen",
+        "Fès",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Todra-Schlucht",
+        "Dadès-Schlucht",
+        "Ouarzazate",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Tanger – Chefchaouen",
+          "text": "Abholung am Flughafen oder Hafen von Tanger und Fahrt nach Chefchaouen: blaue Medina, Plaza Uta el-Hammam, Ras-el-Maa-Wasserfall und Kunsthandwerk. Übernachtung im Riad."
+        },
+        {
+          "title": "Chefchaouen – Fès",
+          "text": "Ankunft in Fès: Königspalast, Mellah und die Medina, die zum Weltkulturerbe gehört. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès – Ifrane – Midelt – Ziz-Tal – Wüste",
+          "text": "Mittlerer Atlas, Ifrane mit seinen Zedernwäldern, Midelt und das Ziz-Tal. In Merzouga Dromedartour und Übernachtung im Camp."
+        },
+        {
+          "title": "Merzouga – Todra-Schlucht – Dadès-Tal",
+          "text": "Sonnenaufgang in der Wüste, Rissani, Erfoud und die Todra-Schlucht. Übernachtung im Riad im Dadès-Tal."
+        },
+        {
+          "title": "Dadès-Tal – Ouarzazate – Ait Ben Haddou – Marrakesch",
+          "text": "Aussichtspunkt über dem Dadès-Tal, Kasbah Taourirt und Filmstudios in Ouarzazate, Ait Ben Haddou und Ankunft in Marrakesch. Freier Nachmittag."
+        },
+        {
+          "title": "Marrakesch – Flughafen",
+          "text": "Frühstück und Transfer zum Flughafen."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/tanger-nach-marrakesch-durch-die-wueste-9-tage/\">Tanger nach Marrakesch – 9 Tage über Volubilis</a> oder <a href=\"/de/tours/von-marrakesch-nach-fes-durch-die-wueste-4-tage/\">Marrakesch nach Fès – 4 Tage, 2 Nächte in Merzouga</a>.</p>",
+      "includes": [
+        "Empfang am Flughafen oder Hafen von Tanger",
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Lokale Reiseleitung in Fès",
+        "2 Übernachtungen im Riad in Chefchaouen und Marrakesch, Übernachtung mit Frühstück",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "2 Übernachtungen im Riad in Fès und Dadès, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Transfer von Marrakesch zum Flughafen",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge oder Fähre",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "de-tanger-a-marrakech-via-fes-et-le-desert-en-6-jours",
+      "name": "De Tanger à Marrakech via Fès et le désert en 6 jours",
+      "h1": "Tanger à Marrakech – 6 jours, première nuit à Chefchaouen",
+      "seoTitle": "Tanger à Marrakech – 6 jours, première nuit à Chefchaouen",
+      "description": "6 jours de Tanger à Marrakech : première nuit à Chefchaouen, puis Fès, une nuit en haima à Merzouga et les gorges du Todra et du Dadès.",
+      "summary": "Depuis le port ou l’aéroport de Tanger, rejoignez Chefchaouen pour la première nuit. En six jours, reliez Fès, le camp de Merzouga et la vallée du Dadès à Marrakech.",
+      "imageAlt": "Porte turquoise en arc outrepassé sur une façade blanche crénelée",
+      "duration": "6 jours",
+      "route": [
+        "Tanger",
+        "Chefchaouen",
+        "Fès",
+        "Ifrane",
+        "Midelt",
+        "Merzouga",
+        "Todra",
+        "Dadès",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Tanger – Chefchaouen",
+          "text": "Accueil à l’aéroport ou au port de Tanger et départ pour Chefchaouen : médina bleue, place Outa el Hammam, cascade de Ras el-Maa et artisanat. Nuit en riad."
+        },
+        {
+          "title": "Chefchaouen – Fès",
+          "text": "Arrivée à Fès : Palais royal, Mellah et médina, classée au patrimoine mondial. Nuit en riad."
+        },
+        {
+          "title": "Fès – Ifrane – Midelt – Vallée du Ziz – Désert",
+          "text": "Moyen Atlas, Ifrane et ses forêts de cèdres, Midelt et la vallée du Ziz. À Merzouga, balade en dromadaire et nuit au camp."
+        },
+        {
+          "title": "Merzouga – Gorges du Todra – Vallée du Dadès",
+          "text": "Lever du soleil dans le désert, Rissani, Erfoud et gorges du Todra. Nuit en riad dans la vallée du Dadès."
+        },
+        {
+          "title": "Vallée du Dadès – Ouarzazate – Aït Ben Haddou – Marrakech",
+          "text": "Belvédère du Dadès, kasbah de Taourirt et studios de cinéma à Ouarzazate, Aït Ben Haddou et arrivée à Marrakech. Après-midi libre."
+        },
+        {
+          "title": "Marrakech – Aéroport",
+          "text": "Petit-déjeuner et transfert à l’aéroport."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-tanger-a-marrakech-par-le-desert-en-9-jours/\">Tanger à Marrakech – 9 jours via Volubilis</a> ou <a href=\"/fr/tours/de-marrakech-a-fes-par-le-desert-en-4-jours/\">Marrakech à Fès – 4 jours, 2 nuits à Merzouga</a>.</p>",
+      "includes": [
+        "Accueil à l’aéroport ou au port de Tanger",
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "Guide local à Fès",
+        "2 nuits avec petit-déjeuner en riad à Chefchaouen et Marrakech",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "2 nuits en riad à Fès et Dadès, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Soirée de musique berbère au camp",
+        "Transfert de Marrakech à l’aéroport",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols ou ferry",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

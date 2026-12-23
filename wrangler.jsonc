@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "morocco-soul-travel",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // The real domain is NOT connected here on purpose. Until it is, a deploy only
+  // updates the workers.dev test address.
+  "build": { "command": "node build.mjs" },
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "CONTACT_TO": "info@moroccosoultravel.com",
+    "CONTACT_FROM": "Morocco Soul Travel <info@moroccosoultravel.com>"
+  },
+  "ratelimits": [
+    { "name": "CONTACT_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ]
+  // Secrets, set in the Cloudflare dashboard and never in this file:
+  // RESEND_API_KEY, GOOGLE_PLACES_API_KEY, GOOGLE_PLACE_ID
+}

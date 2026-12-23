@@ -1,0 +1,29 @@
+{
+  "404": {
+    "title": "Page not found · Morocco Soul Travel",
+    "description": "We can't find what you're looking for, but the dunes are still right where they were. Go back to the home page or take a look at our tours."
+  },
+  "home": {
+    "path": "/en/",
+    "title": "Private Morocco Tours & Desert Tours · Morocco Soul Travel",
+    "description": "Local travel agency for private and group Morocco tours from Marrakech, Fez, Casablanca and Tangier: desert tours, imperial cities, day trips.",
+    "ogImageAlt": "A caravan of dromedaries crossing the Sahara dunes",
+    "lastmod": "2026-11-21",
+    "listName": "Our tours"
+  },
+  "excursions": {
+    "path": "/en/day-trips-from-marrakech/",
+    "title": "Day Trips from Marrakech: Essaouira, Ourika and More",
+    "description": "Private day trips from Marrakech with a local guide: Essaouira, the Ourika Valley, Ait Ben Haddou and Ouarzazate, or a night in the Merzouga dunes.",
+    "ogImageAlt": "Goats up in an argan tree",
+    "lastmod": "2026-11-21"
+  },
+  "privacy": {
+    "path": "/en/privacy/",
+    "title": "Privacy · Morocco Soul Travel",
+    "description": "How Morocco Soul Travel handles your data: no tracking cookies or analytics. Send the contact form by email or WhatsApp.",
+    "crumb": "Privacy policy for Morocco Soul Travel",
+    "ogImageAlt": "Privacy · Morocco Soul Travel",
+    "lastmod": "2026-11-21"
+  }
+}

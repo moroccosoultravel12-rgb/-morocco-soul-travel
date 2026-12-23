@@ -1,0 +1,190 @@
+{
+  "id": "zagora-2",
+  "group": "marrakech",
+  "lastmod": "2026-12-05",
+  "related": [
+    "merzouga-5",
+    "marrakech-fez-4",
+    "tanger-6"
+  ],
+  "langs": {
+    "es": {
+      "slug": "marrakech-al-desierto-de-zagora",
+      "name": "Marrakech al desierto de Zagora",
+      "description": "Escapada de 2 días desde Marrakech al desierto de Zagora: Ait Ben Haddou, paseo en dromedario y noche en haima. Tour privado con guía local.",
+      "summary": "La escapada más corta al desierto: Alto Atlas, Ait Ben Haddou y una noche en haima en las dunas de Zagora.",
+      "imageAlt": "Sombras de una caravana de dromedarios sobre las dunas al atardecer",
+      "duration": "2 días",
+      "route": [
+        "Marrakech",
+        "Ait Ben Haddou",
+        "Agdz",
+        "Zagora",
+        "Ouarzazate"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Agdz – Zagora",
+          "text": "Salida temprana cruzando el Alto Atlas por el paso de Tizi N'Tichka. Visita de la kasbah de Ait Ben Haddou, Patrimonio de la Humanidad, y comida en la aldea de Tazentoute. Continuamos por Agdz hasta Zagora, donde un paseo en dromedario nos lleva al campamento bereber para cenar y pasar la noche en haima."
+        },
+        {
+          "title": "Zagora – Agdz – Ouarzazate – Marrakech",
+          "text": "Desayuno en el desierto y regreso por Ouarzazate, con la opción de visitar la kasbah de Taourirt o los estudios de cine Atlas. Almuerzo, cruce del Atlas y parada en una cooperativa de mujeres productoras de aceite de argán. Llegada a Marrakech por la tarde-noche."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/marrakech-al-desierto-de-merzouga/\">Tour de Marrakech a Merzouga por el desierto en 3 días</a> o <a href=\"/tours/ait-ben-haddou-y-ouarzazate-en-un-dia/\">Excursión a Ait Ben Haddou y Ouarzazate desde Marrakech</a>.</p>",
+      "includes": [
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "1 noche en haima en el campamento",
+        "1 desayuno y 1 cena",
+        "Excursión en dromedario por las dunas",
+        "Noche de música bereber en el campamento"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "2-day-marrakech-to-zagora-desert-tour",
+      "name": "2-Day Marrakech to Zagora Desert Tour",
+      "description": "2-day escape from Marrakech to the Zagora desert: Ait Ben Haddou, a dromedary ride and a night in a Berber tent. Private tour with a local guide.",
+      "summary": "The shortest escape to the desert: the High Atlas, Ait Ben Haddou and a night in a haima (Berber tent) among the Zagora dunes.",
+      "imageAlt": "Shadows of a dromedary caravan on the dunes at sunset",
+      "duration": "2 days",
+      "route": [
+        "Marrakech",
+        "Ait Ben Haddou",
+        "Agdz",
+        "Zagora",
+        "Ouarzazate"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Agdz – Zagora",
+          "text": "An early start across the High Atlas over the Tizi n'Tichka pass. Visit the kasbah of Ait Ben Haddou, a World Heritage Site, and have lunch in the village of Tazentoute. We continue through Agdz to Zagora, where a dromedary ride takes us to the Berber camp for dinner and a night in a haima (Berber tent)."
+        },
+        {
+          "title": "Zagora – Agdz – Ouarzazate – Marrakech",
+          "text": "Breakfast in the desert, then back via Ouarzazate, with the option of visiting Taourirt Kasbah or the Atlas film studios. Lunch, a crossing of the Atlas and a stop at a women's argan oil cooperative. Arrival in Marrakech in the late afternoon or evening."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/3-day-marrakech-to-merzouga-desert-tour/\">3-Day Marrakech to Merzouga Desert Tour</a> or <a href=\"/en/tours/ait-ben-haddou-and-ouarzazate-day-trip/\">Ait Ben Haddou and Ouarzazate Day Trip</a>.</p>",
+      "includes": [
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "1 night in a haima (Berber tent) at the camp",
+        "1 breakfast and 1 dinner",
+        "Dromedary ride through the dunes",
+        "Evening of live Berber music at the camp"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "marrakesch-in-die-wueste-zagora-2-tage",
+      "name": "Marrakesch in die Wüste Zagora – 2 Tage",
+      "seoTitle": "Marrakesch in die Wüste Zagora – 2 Tage",
+      "description": "2-Tages-Ausflug ab Marrakesch in die Wüste Zagora: Ait Ben Haddou, Dromedartour und Nacht im Zelt. Privattour mit lokaler Reiseleitung.",
+      "summary": "Der kürzeste Ausflug in die Wüste: Hoher Atlas, Ait Ben Haddou und eine Nacht in der Haima (Berberzelt) in den Dünen von Zagora.",
+      "imageAlt": "Schatten einer Dromedarkarawane auf den Dünen bei Sonnenuntergang",
+      "duration": "2 Tage",
+      "route": [
+        "Marrakesch",
+        "Ait Ben Haddou",
+        "Agdz",
+        "Zagora",
+        "Ouarzazate"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Agdz – Zagora",
+          "text": "Früher Aufbruch über den Hohen Atlas und den Tizi-n-Tichka-Pass. Besuch der Kasbah von Ait Ben Haddou, die zum Weltkulturerbe gehört, und Mittagessen im Dorf Tazentoute. Weiter über Agdz nach Zagora, wo uns eine Dromedartour zum Berbercamp bringt, in dem wir zu Abend essen und in einer Haima (Berberzelt) übernachten."
+        },
+        {
+          "title": "Zagora – Agdz – Ouarzazate – Marrakesch",
+          "text": "Frühstück in der Wüste und Rückfahrt über Ouarzazate, wahlweise mit Besuch der Kasbah Taourirt oder der Atlas-Filmstudios. Mittagessen, Überquerung des Atlas und Halt an einer Frauenkooperative, die Arganöl herstellt. Ankunft in Marrakesch am späten Nachmittag oder Abend."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/marrakesch-in-die-wueste-merzouga-3-tage/\">3 Tage Wüstentour von Marrakesch nach Merzouga</a> oder <a href=\"/de/tours/ait-ben-haddou-und-ouarzazate-an-einem-tag/\">Tagestour Ait Ben Haddou und Ouarzazate ab Marrakesch</a>.</p>",
+      "includes": [
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "1 Übernachtung in der Haima (Berberzelt) im Camp",
+        "1 Frühstück und 1 Abendessen",
+        "Dromedartour durch die Dünen",
+        "Abend mit berberischer Live-Musik im Camp"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "de-marrakech-au-desert-de-zagora-en-2-jours",
+      "name": "De Marrakech au désert de Zagora en 2 jours",
+      "seoTitle": "De Marrakech au désert de Zagora en 2 jours",
+      "description": "Escapade de 2 jours de Marrakech au désert de Zagora : Aït Ben Haddou, balade en dromadaire et nuit en haima. Circuit privé avec guide local.",
+      "summary": "L’escapade la plus courte vers le désert : Haut Atlas, Aït Ben Haddou et une nuit en haima (tente berbère) dans les dunes de Zagora.",
+      "imageAlt": "Ombres d’une caravane de dromadaires sur les dunes au coucher du soleil",
+      "duration": "2 jours",
+      "route": [
+        "Marrakech",
+        "Aït Ben Haddou",
+        "Agdz",
+        "Zagora",
+        "Ouarzazate"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Agdz – Zagora",
+          "text": "Départ tôt le matin à travers le Haut Atlas par le col du Tizi n’Tichka. Visite de la kasbah d’Aït Ben Haddou, classée au patrimoine mondial, et déjeuner dans le village de Tazentoute. Nous poursuivons par Agdz jusqu’à Zagora, où une balade en dromadaire nous mène au camp berbère pour le dîner et la nuit en haima."
+        },
+        {
+          "title": "Zagora – Agdz – Ouarzazate – Marrakech",
+          "text": "Petit-déjeuner dans le désert, puis retour par Ouarzazate, avec la possibilité de visiter la kasbah de Taourirt ou les studios de cinéma Atlas. Déjeuner, traversée de l’Atlas et arrêt dans une coopérative de femmes productrices d’huile d’argan. Arrivée à Marrakech en fin de journée ou en soirée."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-marrakech-au-desert-de-merzouga-en-3-jours/\">Excursion de 3 jours de Marrakech au désert de Merzouga</a> ou <a href=\"/fr/tours/ait-ben-haddou-et-ouarzazate-en-une-journee/\">Excursion à Aït Ben Haddou et Ouarzazate depuis Marrakech</a>.</p>",
+      "includes": [
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "1 nuit en haima au camp",
+        "1 petit-déjeuner et 1 dîner",
+        "Balade en dromadaire dans les dunes",
+        "Soirée de musique berbère au camp"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

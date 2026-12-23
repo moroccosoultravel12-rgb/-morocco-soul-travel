@@ -1,0 +1,249 @@
+{
+  "id": "marrakech-fez-4",
+  "group": "marrakech",
+  "lastmod": "2026-12-05",
+  "related": [
+    "tanger-6",
+    "merzouga-3",
+    "fez-marrakech-5"
+  ],
+  "langs": {
+    "es": {
+      "slug": "de-marrakech-a-fez-por-el-desierto",
+      "name": "De Marrakech a Fez por el desierto",
+      "h1": "Tour privado de Marrakech a Fez por el desierto en 4 días",
+      "cardTitle": "Tour privado de Marrakech a Fez por el desierto en 4 días",
+      "seoTitle": "Marrakech a Fez por el desierto en 4 días",
+      "description": "Tour privado de Marrakech a Fez por el desierto en 4 días: Dades, Todra y dos noches en Merzouga, con haima, riad y visita a Khamlia.",
+      "summary": "De Marrakech a Fez por el desierto en 4 días: cruza el Alto Atlas y las gargantas del Dades y del Todra. Pasa dos noches en Merzouga, una en haima y otra en riad, y visita Khamlia antes de continuar por el Valle del Ziz hacia Fez.",
+      "imageAlt": "Puerta monumental de Rissani con un carro tirado por un caballo",
+      "duration": "4 días",
+      "route": [
+        "Marrakech",
+        "Dades",
+        "Todra",
+        "Merzouga",
+        "Khamlia",
+        "Midelt",
+        "Ifrane",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Valle del Dades",
+          "text": "Salida a las 8:00 desde vuestro riad. Puerto de Tizi N'Tichka, cooperativa de aceite de argán y kasbah de Ait Ben Haddou. Tras comer, Ouarzazate, el Valle de las Rosas y el palmeral de Skoura hasta las Gargantas del Dades. Cena y alojamiento en riad."
+        },
+        {
+          "title": "Valle del Dades – Gargantas del Todra – Dunas de Merzouga",
+          "text": "Sendero con vistas panorámicas de las gargantas del Dades y ruta de las kasbahs hasta las Gargantas del Todra. Por la tarde, té de bienvenida en Merzouga y caravana de dromedarios hasta el campamento con parada para ver la puesta de sol. Cena tradicional, música bereber y noche en haima."
+        },
+        {
+          "title": "Merzouga – Khamlia – Visita a nómadas – Merzouga",
+          "text": "Amanecer en las dunas y regreso al riad para desayunar. En 4×4 rodeamos Erg Chebbi, visitamos el oasis de Tissardmin y un asentamiento nómada. Té con música gnawa en Khamlia y almuerzo. Tarde en un albergue familiar para conocer la vida local. Noche en riad."
+        },
+        {
+          "title": "Merzouga – Valle del Ziz – Midelt – Azrou – Ifrane – Fez",
+          "text": "Parada en Erfoud y recorrido por el Valle del Ziz con sus más de 18.000 palmeras hasta Midelt, donde almorzamos. Bosque de cedros habitado por monos, paso por Ifrane, la Suiza marroquí, y llegada a Fez con su medina Patrimonio de la Humanidad."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/marrakech-al-desierto-de-merzouga/\">Tour de Marrakech a Merzouga por el desierto en 3 días</a> o <a href=\"/tours/de-fez-a-marrakech-por-el-desierto/\">Tour de Fez a Marrakech por el desierto en 5 días</a>.</p>",
+      "includes": [
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "2 noches en riad en Dades y Merzouga, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Paseo en 4×4 por las dunas de Erg Chebbi",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "4-day-desert-tour-from-marrakech-to-fez",
+      "name": "4-Day Desert Tour from Marrakech to Fez",
+      "h1": "Marrakech to Fez Desert Tour – 4 Days, 2 Nights in Merzouga",
+      "seoTitle": "Marrakech to Fez Desert Tour – 4 Days, 2 Nights in Merzouga",
+      "description": "4 days from Marrakech to Fez with two nights in Merzouga: one in a haima and one in a riad, Gnawa music in Khamlia and a 4×4 trip around Erg Chebbi.",
+      "summary": "Travel from Marrakech to Fez in four days, with one night in a haima and another in a riad in Merzouga. Explore Khamlia and Erg Chebbi by 4×4 before continuing to Fez.",
+      "imageAlt": "Monumental gate of Rissani with a horse-drawn cart",
+      "duration": "4 days",
+      "route": [
+        "Marrakech",
+        "Dades Gorges",
+        "Todra Gorges",
+        "Merzouga",
+        "Khamlia",
+        "Midelt",
+        "Ifrane",
+        "Fez"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Dades Valley",
+          "text": "Departure at 8:00 am from your riad. The Tizi n'Tichka pass, an argan oil cooperative and the kasbah of Ait Ben Haddou. After lunch, Ouarzazate, the Valley of the Roses and the Skoura palm grove, on to the Dades Gorges. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Dades Valley – Todra Gorges – Merzouga Dunes",
+          "text": "A walk with panoramic views of the Dades Gorges, then the road of the kasbahs to the Todra Gorges. In the afternoon, welcome tea in Merzouga and a dromedary caravan to the camp, with a stop to watch the sunset. Traditional dinner, Berber music and a night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Khamlia – Nomad Visit – Merzouga",
+          "text": "Sunrise in the dunes and back to the riad for breakfast. By 4×4 we drive around Erg Chebbi, visit the Tissardmin oasis and a nomad settlement. Tea with Gnawa music in Khamlia, and lunch. Afternoon at a family-run guesthouse to experience local life. Overnight in a riad."
+        },
+        {
+          "title": "Merzouga – Ziz Valley – Midelt – Azrou – Ifrane – Fez",
+          "text": "A stop in Erfoud and a drive through the Ziz Valley, with its more than 18,000 palm trees, to Midelt, where we have lunch. A cedar forest inhabited by monkeys, then Ifrane, the Moroccan Switzerland, and arrival in Fez with its World Heritage medina."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/3-day-marrakech-to-merzouga-desert-tour/\">3-Day Marrakech to Merzouga Desert Tour</a> or <a href=\"/en/tours/5-day-desert-tour-from-fez-to-marrakech/\">Fez to Marrakech Desert Tour – 5 Days via Boutagrar</a>.</p>",
+      "includes": [
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "2 nights in a riad in Dades and Merzouga, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "4×4 drive around the Erg Chebbi dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "von-marrakesch-nach-fes-durch-die-wueste-4-tage",
+      "name": "Von Marrakesch nach Fès durch die Wüste – 4 Tage",
+      "h1": "Marrakesch nach Fès – 4 Tage, 2 Nächte in Merzouga",
+      "seoTitle": "Marrakesch nach Fès – 4 Tage, 2 Nächte in Merzouga",
+      "description": "Wüstentour von Marrakesch nach Fès in 4 Tagen mit zwei Nächten in Merzouga (Haima und Riad), dazu Gnawa-Musik in Khamlia und Erg Chebbi im 4×4.",
+      "summary": "In vier Tagen von Marrakesch nach Fès: Sie schlafen in Merzouga eine Nacht in der Haima und eine im Riad, besuchen Khamlia und erkunden Erg Chebbi im 4×4.",
+      "imageAlt": "Monumentales Tor von Rissani mit einem Pferdewagen",
+      "duration": "4 Tage",
+      "route": [
+        "Marrakesch",
+        "Dadès-Schlucht",
+        "Todra-Schlucht",
+        "Merzouga",
+        "Khamlia",
+        "Midelt",
+        "Ifrane",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Dadès-Tal",
+          "text": "Abfahrt um 8:00 Uhr an Ihrem Riad. Tizi-n-Tichka-Pass, Arganöl-Kooperative und Kasbah von Ait Ben Haddou. Nach dem Mittagessen folgen Ouarzazate, das Rosental und der Palmenhain von Skoura bis zur Dadès-Schlucht. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Dadès-Tal – Todra-Schlucht – Dünen von Merzouga",
+          "text": "Wanderweg mit Panoramablicken auf die Dadès-Schlucht und Fahrt auf der Straße der Kasbahs bis zur Todra-Schlucht. Am Nachmittag Willkommenstee in Merzouga und Dromedarkarawane zum Camp, mit Halt zum Sonnenuntergang. Traditionelles Abendessen, berberische Musik und Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Khamlia – Besuch bei Nomaden – Merzouga",
+          "text": "Sonnenaufgang in den Dünen und Rückkehr zum Riad zum Frühstück. Mit dem 4×4 umfahren wir den Erg Chebbi, besuchen die Oase Tissardmin und eine Nomadensiedlung. Tee mit Gnawa-Musik in Khamlia und Mittagessen. Nachmittag in einer Familienunterkunft, um das Leben vor Ort kennenzulernen. Übernachtung im Riad."
+        },
+        {
+          "title": "Merzouga – Ziz-Tal – Midelt – Azrou – Ifrane – Fès",
+          "text": "Halt in Erfoud und Fahrt durch das Ziz-Tal mit seinen mehr als 18.000 Palmen bis nach Midelt, wo wir zu Mittag essen. Zedernwald mit Affen, Durchfahrt durch Ifrane, die marokkanische Schweiz, und Ankunft in Fès mit seiner Medina, die zum Weltkulturerbe gehört."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/marrakesch-in-die-wueste-merzouga-3-tage/\">3 Tage Wüstentour von Marrakesch nach Merzouga</a> oder <a href=\"/de/tours/von-fes-durch-die-wueste-nach-marrakesch-5-tage/\">Fès nach Marrakesch – 5 Tage über Boutagrar</a>.</p>",
+      "includes": [
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "2 Übernachtungen im Riad in Dadès und Merzouga, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "4×4-Fahrt durch die Dünen des Erg Chebbi",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "de-marrakech-a-fes-par-le-desert-en-4-jours",
+      "name": "De Marrakech à Fès par le désert en 4 jours",
+      "h1": "Marrakech à Fès – 4 jours, 2 nuits à Merzouga",
+      "seoTitle": "Marrakech à Fès – 4 jours, 2 nuits à Merzouga",
+      "description": "4 jours de Marrakech à Fès avec deux nuits à Merzouga : une en haima et une en riad, musique gnawa à Khamlia et tour de l’Erg Chebbi en 4×4.",
+      "summary": "De Marrakech à Fès en quatre jours, avec une nuit en haima et une en riad à Merzouga. Découvrez Khamlia et l’Erg Chebbi en 4×4 avant de poursuivre vers Fès.",
+      "imageAlt": "Porte monumentale de Rissani avec une charrette tirée par un cheval",
+      "duration": "4 jours",
+      "route": [
+        "Marrakech",
+        "Dadès",
+        "Todra",
+        "Merzouga",
+        "Khamlia",
+        "Midelt",
+        "Ifrane",
+        "Fès"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Vallée du Dadès",
+          "text": "Départ à 8 h 00 de votre riad. Col du Tizi n’Tichka, coopérative d’huile d’argan et kasbah d’Aït Ben Haddou. Après le déjeuner, Ouarzazate, la vallée des Roses et la palmeraie de Skoura jusqu’aux gorges du Dadès. Dîner et nuit en riad."
+        },
+        {
+          "title": "Vallée du Dadès – Gorges du Todra – Dunes de Merzouga",
+          "text": "Sentier avec vues panoramiques sur les gorges du Dadès, puis route des kasbahs jusqu’aux gorges du Todra. L’après-midi, thé de bienvenue à Merzouga et caravane de dromadaires jusqu’au camp, avec un arrêt pour le coucher du soleil. Dîner traditionnel, musique berbère et nuit en haima (tente berbère)."
+        },
+        {
+          "title": "Merzouga – Khamlia – Visite chez les nomades – Merzouga",
+          "text": "Lever du soleil sur les dunes, puis retour au riad pour le petit-déjeuner. En 4×4, nous faisons le tour de l’Erg Chebbi et visitons l’oasis de Tissardmin et un campement nomade. Thé et musique gnaoua à Khamlia, puis déjeuner. Après-midi dans une auberge familiale pour découvrir la vie locale. Nuit en riad."
+        },
+        {
+          "title": "Merzouga – Vallée du Ziz – Midelt – Azrou – Ifrane – Fès",
+          "text": "Arrêt à Erfoud, puis traversée de la vallée du Ziz et de ses plus de 18 000 palmiers jusqu’à Midelt, où nous déjeunons. Forêt de cèdres peuplée de singes, passage par Ifrane, « la Suisse marocaine », et arrivée à Fès, dont la médina est classée au patrimoine mondial."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-marrakech-au-desert-de-merzouga-en-3-jours/\">Excursion de 3 jours de Marrakech au désert de Merzouga</a> ou <a href=\"/fr/tours/de-fes-a-marrakech-par-le-desert-en-5-jours/\">Fès à Marrakech – 5 jours via Boutagrar</a>.</p>",
+      "includes": [
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "2 nuits en riad à Dadès et Merzouga, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Balade en 4×4 dans les dunes de l’Erg Chebbi",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

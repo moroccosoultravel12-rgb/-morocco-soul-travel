@@ -1,0 +1,160 @@
+{
+  "id": "exc-merzouga-2",
+  "group": "excursiones",
+  "lastmod": "2026-12-05",
+  "related": [
+    "exc-ait-ben-haddou",
+    "merzouga-3",
+    "fez-marrakech-5"
+  ],
+  "langs": {
+    "es": {
+      "slug": "noche-en-las-dunas-de-merzouga",
+      "name": "Noche en las dunas de Merzouga",
+      "description": "Excursión de 2 días a las dunas de Merzouga: traslado en 4×4, cena y música bereber en el campamento y amanecer en el Sahara.",
+      "summary": "Para quien ya está en Merzouga: salida por la tarde en 4×4 a las dunas, cena bajo las estrellas y amanecer en el Sahara.",
+      "imageAlt": "Dunas del Sahara junto a una laguna temporal",
+      "duration": "2 días",
+      "route": [
+        "Merzouga",
+        "Dunas de Erg Chebbi",
+        "Campamento",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Merzouga – Campamento en las dunas",
+          "text": "Esta salida está pensada para ti si ya te encuentras en Merzouga y quieres pasar una noche en las dunas de Erg Chebbi. Te recogemos por la tarde en tu alojamiento y te trasladamos en 4×4 hacia las dunas doradas. El recorrido incluye una parada para disfrutar del atardecer antes de la estancia en el campamento. Al llegar te espera un té de bienvenida; después, la cena bereber bajo el cielo estrellado y la música del campamento acompañan la velada. La noche transcurre en una haima, dentro del mismo campamento, de modo que el atardecer y el amanecer son los dos momentos que enmarcan la experiencia. El traslado de ida y vuelta desde tu alojamiento en Merzouga, la noche en haima, la cena, el desayuno y la música bereber forman parte de lo incluido. Las bebidas, las propinas y los gastos personales quedan aparte."
+        },
+        {
+          "title": "Campamento – Merzouga",
+          "text": "A la mañana siguiente contemplas el amanecer sobre las dunas y desayunas antes del regreso. El traslado de vuelta te lleva a Merzouga, donde te dejamos en tu riad. La salida termina así en la localidad en la que comenzó, después de una tarde, una noche en el campamento y la mañana siguiente en el desierto."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/fez-a-merzouga-por-el-desierto/\">Fez a Merzouga por el desierto</a> o <a href=\"/tours/marrakech-al-desierto-de-merzouga/\">Tour de Marrakech a Merzouga por el desierto en 3 días</a>.</p>",
+      "includes": [
+        "Traslado en 4×4 desde y hasta tu alojamiento en Merzouga",
+        "Noche en haima en el campamento",
+        "Cena y desayuno",
+        "Noche de música bereber en el campamento"
+      ],
+      "excludes": [
+        "Bebidas",
+        "Propinas",
+        "Gastos personales"
+      ]
+    },
+    "en": {
+      "slug": "overnight-in-the-merzouga-dunes",
+      "name": "Overnight in the Merzouga Dunes",
+      "description": "2-day excursion to the Merzouga dunes: 4×4 transfer, night in a Berber tent, dinner and Berber music at the camp, sunrise in the Sahara.",
+      "summary": "For those already in Merzouga: an afternoon 4×4 ride to the dunes, dinner under the stars and sunrise in the Sahara.",
+      "imageAlt": "Sahara dunes beside a temporary lake",
+      "duration": "2 days",
+      "route": [
+        "Merzouga",
+        "Erg Chebbi Dunes",
+        "Camp",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Merzouga – Camp in the Dunes",
+          "text": "This overnight excursion is for travellers who are already in Merzouga and would like to spend a night among the Erg Chebbi dunes. You are collected from your accommodation in the afternoon and transferred by 4×4 towards the golden dunes. There is a stop to enjoy the sunset before your stay at the camp. On arrival, have a welcome tea, followed by a Berber dinner under the starry sky and an evening of music at the camp. You spend the night in a haima, a Berber tent within the camp, with sunset and sunrise framing your stay in the desert. Return transfers from your accommodation in Merzouga, the night in the tent, dinner, breakfast and Berber music are included. Drinks, tips and personal expenses are paid separately."
+        },
+        {
+          "title": "Camp – Merzouga",
+          "text": "The following morning, watch the sunrise over the dunes and have breakfast before the return journey. Your transfer takes you back to Merzouga, where you are dropped at your riad. The excursion ends in the town where it began, after an afternoon in the dunes, a night at the camp and the following morning in the desert."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/2-day-fez-to-merzouga-desert-tour/\">2-Day Fez to Merzouga Desert Tour</a> or <a href=\"/en/tours/3-day-marrakech-to-merzouga-desert-tour/\">3-Day Marrakech to Merzouga Desert Tour</a>.</p>",
+      "includes": [
+        "4×4 transfer to and from your accommodation in Merzouga",
+        "Night in a haima (Berber tent) at the camp",
+        "Dinner and breakfast",
+        "Evening of live Berber music at the camp"
+      ],
+      "excludes": [
+        "Drinks",
+        "Tips",
+        "Personal expenses"
+      ]
+    },
+    "de": {
+      "slug": "nacht-in-den-duenen-von-merzouga",
+      "name": "Nacht in den Dünen von Merzouga",
+      "h1": "Wüstentour Merzouga: Nacht in den Dünen",
+      "seoTitle": "Wüstentour Merzouga: Nacht in den Dünen",
+      "description": "Wüstentour von 2 Tagen zu den Dünen von Merzouga: 4×4-Transfer, Abendessen und berberische Musik im Camp und Sonnenaufgang in der Sahara.",
+      "summary": "Für alle, die schon in Merzouga sind: Fahrt am Nachmittag im 4×4 zu den Dünen, Abendessen unter den Sternen und Sonnenaufgang in der Sahara.",
+      "imageAlt": "Dünen der Sahara neben einem zeitweiligen See",
+      "duration": "2 Tage",
+      "route": [
+        "Merzouga",
+        "Erg Chebbi",
+        "Wüstencamp",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Merzouga – Camp in den Dünen",
+          "text": "Dieser Ausflug richtet sich an Sie, wenn Sie bereits in Merzouga sind und eine Nacht in den Dünen von Erg Chebbi verbringen möchten. Am Nachmittag werden Sie an Ihrer Unterkunft abgeholt und fahren im 4×4 zu den goldenen Dünen. Unterwegs ist ein Halt vorgesehen, um den Sonnenuntergang zu genießen, bevor Sie im Wüstencamp übernachten. Im Camp erwartet Sie ein Willkommenstee. Danach folgen das berberische Abendessen unter dem Sternenhimmel und ein Abend mit berberischer Musik. Ihre Unterkunft für die Nacht ist eine Haima, ein Berberzelt im Camp. Sonnenuntergang und Sonnenaufgang bilden so den Rahmen für Ihren Aufenthalt in der Wüste. Die Hin- und Rückfahrt von Ihrer Unterkunft in Merzouga, die Übernachtung im Zelt sowie Abendessen, Frühstück und die Musik im Camp sind enthalten. Getränke, Trinkgelder und persönliche Ausgaben bezahlen Sie zusätzlich."
+        },
+        {
+          "title": "Camp – Merzouga",
+          "text": "Am folgenden Morgen erleben Sie den Sonnenaufgang über den Dünen und frühstücken vor der Rückfahrt. Der Transfer bringt Sie wieder nach Merzouga, wo wir Sie an Ihrem Riad absetzen. Damit endet der Ausflug an dem Ort, an dem er begonnen hat: nach einem Nachmittag bei den Dünen, einer Nacht im Camp und dem nächsten Morgen in der Wüste."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/fes-in-die-wueste-merzouga-2-tage/\">Fès in die Wüste Merzouga – 2 Tage</a> oder <a href=\"/de/tours/marrakesch-in-die-wueste-merzouga-3-tage/\">3 Tage Wüstentour von Marrakesch nach Merzouga</a>.</p>",
+      "includes": [
+        "4×4-Transfer von und zu Ihrer Unterkunft in Merzouga",
+        "1 Übernachtung in der Haima (Berberzelt) im Camp",
+        "Abendessen und Frühstück",
+        "Abend mit berberischer Live-Musik im Camp"
+      ],
+      "excludes": [
+        "Getränke",
+        "Trinkgelder",
+        "Persönliche Ausgaben"
+      ]
+    },
+    "fr": {
+      "slug": "nuit-dans-les-dunes-de-merzouga",
+      "name": "Nuit dans les dunes de Merzouga",
+      "h1": "Nuit dans les dunes de Merzouga : excursion de 2 jours",
+      "seoTitle": "Nuit dans les dunes de Merzouga : excursion de 2 jours",
+      "description": "Excursion de 2 jours dans les dunes de Merzouga : transfert en 4×4, dîner et musique berbère au camp, lever du soleil sur le Sahara.",
+      "summary": "Pour les voyageurs déjà à Merzouga : départ l’après-midi en 4×4 vers les dunes, dîner sous les étoiles et lever du soleil sur le Sahara.",
+      "imageAlt": "Dunes du Sahara près d’un lac temporaire",
+      "duration": "2 jours",
+      "route": [
+        "Merzouga",
+        "Dunes de l’Erg Chebbi",
+        "Camp",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Merzouga – Camp dans les dunes",
+          "text": "Cette sortie s’adresse à vous si vous êtes déjà à Merzouga et souhaitez passer une nuit dans les dunes de l’Erg Chebbi. Vous êtes pris en charge l’après-midi à votre hébergement, puis un transfert en 4×4 vous conduit vers les dunes dorées. Un arrêt permet de profiter du coucher du soleil avant votre séjour au camp. À l’arrivée, un thé de bienvenue vous est servi, puis le dîner berbère sous le ciel étoilé et la musique du camp accompagnent la soirée. Vous passez la nuit dans une haima, une tente berbère au sein du camp. Le coucher et le lever du soleil encadrent ainsi votre séjour dans le désert. Le transfert aller et retour depuis votre hébergement à Merzouga, la nuit en tente, le dîner, le petit-déjeuner et la musique berbère sont inclus. Les boissons, les pourboires et les dépenses personnelles restent à votre charge."
+        },
+        {
+          "title": "Camp – Merzouga",
+          "text": "Le lendemain matin, vous contemplez le lever du soleil sur les dunes et prenez le petit-déjeuner avant le retour. Le transfert vous ramène à Merzouga, où nous vous déposons à votre riad. L’excursion s’achève ainsi dans la localité où elle a commencé, après un après-midi dans les dunes, une nuit au camp et la matinée suivante dans le désert."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-fes-au-desert-de-merzouga-en-2-jours/\">De Fès au désert de Merzouga en 2 jours</a> ou <a href=\"/fr/tours/de-marrakech-au-desert-de-merzouga-en-3-jours/\">Excursion de 3 jours de Marrakech au désert de Merzouga</a>.</p>",
+      "includes": [
+        "Transfert en 4×4 depuis et jusqu’à votre hébergement à Merzouga",
+        "Nuit en haima (tente berbère) au camp",
+        "Dîner et petit-déjeuner",
+        "Soirée de musique berbère au camp"
+      ],
+      "excludes": [
+        "Boissons",
+        "Pourboires",
+        "Dépenses personnelles"
+      ]
+    }
+  }
+}

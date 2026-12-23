@@ -1,0 +1,21 @@
+# Morocco Soul Travel
+
+> Local travel agency for private and group tours of Morocco, founded by guide Ibrahim Alaoui and based in Marrakech. Departures from Marrakech, Fez, Casablanca and Tangier, online booking and payment when we meet.
+
+Morocco Soul Travel organises private, customised tours in Morocco. The tours on this website are examples; itineraries, duration, accommodation category and activities can be adjusted on request.
+
+## Key facts
+
+- Business type: travel agency offering private tours in Morocco (desert, imperial cities, Atlas Mountains, coast, day excursions)
+- Departure cities: Marrakech, Fez, Casablanca, Tangier (plus day excursions from Marrakech and a 2-day Merzouga excursion)
+- Number of example tours: 20
+- Founder and guide: Ibrahim Alaoui (guests call him Ibra), originally from Merzouga and based in Marrakech, organising private and group tours since 2017/2018 and accompanying guests personally
+- Location: based in Marrakech, tours across all of Morocco
+- Guides: multilingual local guides; the client states the preferred language when enquiring
+- Accommodation categories: standard, charming (con encanto), superior, luxury; riads and desert camps (haima)
+- Booking: request by WhatsApp, email or the form on the website; payment at the meeting point, no upfront payment
+- Prices: personalised quote by dates, group size and accommodation category (no fixed public price list)
+- Contact: WhatsApp and phone {{site.phone}}, email {{site.email}}, available 24/7
+- Reviews: https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html
+- Website languages: Spanish, English, German, French
+

@@ -1,0 +1,142 @@
+{
+  "id": "exc-essaouira",
+  "group": "excursiones",
+  "lastmod": "2026-12-05",
+  "related": [
+    "exc-ait-ben-haddou",
+    "casablanca-8",
+    "marrakech-fez-4"
+  ],
+  "langs": {
+    "es": {
+      "slug": "essaouira-desde-marrakech",
+      "name": "Essaouira desde Marrakech",
+      "h1": "Excursión de un día a Essaouira desde Marrakech",
+      "seoTitle": "Excursión de un día a Essaouira desde Marrakech",
+      "description": "Excursión de un día de Marrakech a Essaouira: cabras en los árboles de argán, fortaleza, puerto pesquero, medina y playa.",
+      "summary": "Un día en la Perla del Atlántico: las cabras en los árboles de argán, la fortaleza, el puerto pesquero, la medina y la playa.",
+      "imageAlt": "Cabras subidas a un árbol de argán",
+      "duration": "1 día",
+      "route": [
+        "Marrakech",
+        "Argán",
+        "Essaouira",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Essaouira – Marrakech",
+          "text": "Sales a las 8:00 desde tu hotel o riad en Marrakech para dedicar el día a Essaouira, la Perla del Atlántico. Durante el trayecto haces una parada para ver las cabras que trepan a los árboles de argán, antes de continuar hacia la ciudad costera.\n\nAllí dispones de tiempo libre: la fortaleza, el puerto pesquero, la medina y la playa son los lugares que puedes explorar durante la estancia. La fortaleza y las callejuelas de la medina te permiten centrar el paseo en la ciudad, mientras que el puerto y la playa acercan la jornada al Atlántico. Si te apetece probar marisco fresco, puedes hacerlo por tu cuenta en esta visita; las comidas no están incluidas en la excursión.\n\nEl transporte privado y el guía/conductor local se ocupan del desplazamiento de ida y vuelta, mientras que el recorrido por Essaouira se realiza en el tiempo libre previsto. Las entradas y las propinas tampoco forman parte de lo incluido. La vuelta a Marrakech está prevista hacia las 18:00. En total, son unas diez horas de excursión, con salida y regreso en el mismo día."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/desierto-del-sahara-y-essaouira-desde-marrakech/\">Desierto del Sahara y Essaouira desde Marrakech</a> o <a href=\"/tours/valle-de-ourika-desde-marrakech/\">Excursión al valle de Ourika desde Marrakech</a>.</p>",
+      "includes": [
+        "Transporte privado",
+        "Guía/conductor local",
+        "Salida a las 8:00"
+      ],
+      "excludes": [
+        "Comidas",
+        "Entradas",
+        "Propinas"
+      ]
+    },
+    "en": {
+      "slug": "essaouira-day-trip-from-marrakech",
+      "name": "Essaouira Day Trip from Marrakech",
+      "description": "Day trip from Marrakech to Essaouira: goats in the argan trees, fortress, fishing port, medina and beach. Departs at 8:00, back around 6:00 pm.",
+      "summary": "A day in the Pearl of the Atlantic: goats in the argan trees, the fortress, the fishing port, the medina and the beach.",
+      "imageAlt": "Goats up in an argan tree",
+      "duration": "1 day",
+      "route": [
+        "Marrakech",
+        "Argan",
+        "Essaouira",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Essaouira – Marrakech",
+          "text": "Leave your hotel or riad in Marrakech at 8:00 am for a day in Essaouira, the Pearl of the Atlantic. On the way, stop to see the goats climbing the argan trees before continuing to the coastal town.\n\nOnce there, you have free time to explore the fortress, the fishing port, the medina and the beach. The fortress and the winding lanes of the medina offer a way to focus your walk on the town itself, while the port and the beach bring you to the Atlantic. If you would like to try fresh seafood, you can do so at your own expense during the visit; meals are not included in the excursion.\n\nPrivate transport and a local guide/driver cover the journey to Essaouira and back, with the town visit taking place during the scheduled free time. Entrance fees and tips are also excluded. After your time in Essaouira, return to Marrakech, with arrival expected around 6:00 pm. The whole excursion lasts about ten hours, taking you from Marrakech to the coast and back on the same day."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/8-day-sahara-desert-and-essaouira-tour-from-marrakech/\">8-Day Sahara Desert and Essaouira Tour from Marrakech</a> or <a href=\"/en/tours/ourika-valley-day-trip-from-marrakech/\">Ourika Valley Day Trip from Marrakech</a>.</p>",
+      "includes": [
+        "Private transport",
+        "Local guide/driver",
+        "Departure at 8:00 am"
+      ],
+      "excludes": [
+        "Meals",
+        "Entrance fees",
+        "Tips"
+      ]
+    },
+    "de": {
+      "slug": "essaouira-ab-marrakesch",
+      "name": "Essaouira ab Marrakesch",
+      "h1": "Tagestour Essaouira ab Marrakesch",
+      "seoTitle": "Tagestour Essaouira ab Marrakesch | Morocco Soul Travel",
+      "description": "Tagestour von Marrakesch nach Essaouira: Ziegen in den Arganbäumen, Festung, Fischerhafen, Medina und Strand. Rückkehr gegen 18:00 Uhr.",
+      "summary": "Ein Tag in der Perle des Atlantiks: Ziegen in den Arganbäumen, die Festung, der Fischerhafen, die Medina und der Strand.",
+      "imageAlt": "Ziegen auf einem Arganbaum",
+      "duration": "1 Tag",
+      "route": [
+        "Marrakesch",
+        "Arganbäume",
+        "Essaouira",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Essaouira – Marrakesch",
+          "text": "Sie starten um 8:00 Uhr an Ihrem Hotel oder Riad in Marrakesch und fahren nach Essaouira, der Perle des Atlantiks. Unterwegs halten Sie bei den Arganbäumen, um die kletternden Ziegen zu sehen. Anschließend geht es weiter in die Küstenstadt.\n\nDort haben Sie freie Zeit für die Festung, den Fischerhafen, die Medina und den Strand. Bei Ihrem Spaziergang können Sie die Festung und die verwinkelten Gassen der Medina erkunden oder sich dem Hafen und dem Atlantik zuwenden. Wenn Sie frische Meeresfrüchte probieren möchten, besteht dazu während des Besuchs Gelegenheit auf eigene Kosten. Mahlzeiten gehören zu den Leistungen, die Sie selbst bezahlen.\n\nDer Privattransport mit lokaler Reiseleitung bzw. Fahrer übernimmt die Fahrt von Marrakesch nach Essaouira und wieder zurück; die Stadt erkunden Sie in der vorgesehenen freien Zeit. Auch Eintrittsgelder und Trinkgelder sind nicht enthalten. Nach Ihrem Aufenthalt in Essaouira treten Sie die Rückfahrt an. Die Ankunft in Marrakesch ist gegen 18:00 Uhr vorgesehen. Insgesamt dauert dieser Tagesausflug etwa zehn Stunden und verbindet die Fahrt zur Atlantikküste mit freier Zeit in der Stadt und der Rückkehr am selben Tag."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/sahara-und-essaouira-ab-marrakesch-8-tage/\">Sahara und Essaouira ab Marrakesch – 8 Tage</a> oder <a href=\"/de/tours/ourika-tal-ab-marrakesch/\">Tagestour Ourika-Tal ab Marrakesch</a>.</p>",
+      "includes": [
+        "Privattransport",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Abfahrt um 8:00 Uhr"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Eintrittsgelder",
+        "Trinkgelder"
+      ]
+    },
+    "fr": {
+      "slug": "essaouira-depuis-marrakech-en-une-journee",
+      "name": "Essaouira depuis Marrakech en une journée",
+      "h1": "Excursion à Essaouira depuis Marrakech en une journée",
+      "seoTitle": "Excursion à Essaouira depuis Marrakech en une journée",
+      "description": "Excursion d’une journée de Marrakech à Essaouira : chèvres dans les arganiers, forteresse, port de pêche, médina et plage.",
+      "summary": "Une journée dans la Perle de l’Atlantique : les chèvres dans les arganiers, la forteresse, le port de pêche, la médina et la plage.",
+      "imageAlt": "Chèvres perchées dans un arganier",
+      "duration": "1 jour",
+      "route": [
+        "Marrakech",
+        "Argan",
+        "Essaouira",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Essaouira – Marrakech",
+          "text": "Vous partez à 8 h 00 de votre hôtel ou riad à Marrakech pour une journée à Essaouira, la Perle de l’Atlantique. En chemin, un arrêt vous permet de voir les chèvres qui grimpent dans les arganiers, avant de poursuivre vers la ville côtière.\n\nSur place, vous disposez de temps libre pour explorer la forteresse, le port de pêche, la médina et la plage. La forteresse et les ruelles de la médina permettent de consacrer votre promenade à la ville, tandis que le port et la plage vous rapprochent de l’Atlantique. Si vous souhaitez goûter des fruits de mer frais pendant la visite, vous pouvez le faire à vos frais ; les repas ne sont pas compris dans l’excursion.\n\nLe transport privé avec guide/chauffeur local assure le trajet aller et retour depuis Marrakech, tandis que vous découvrez Essaouira pendant le temps libre prévu. Les droits d’entrée et les pourboires restent également à votre charge. Après votre séjour sur place, vous reprenez la route de Marrakech, avec une arrivée prévue vers 18 h 00. L’excursion dure environ dix heures et réunit le trajet vers la côte, la visite et le retour dans une seule journée."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/desert-du-sahara-et-essaouira-depuis-marrakech-en-8-jours/\">Désert du Sahara et Essaouira depuis Marrakech en 8 jours</a> ou <a href=\"/fr/tours/vallee-de-l-ourika-depuis-marrakech/\">Excursion dans la vallée de l’Ourika depuis Marrakech</a>.</p>",
+      "includes": [
+        "Transport privé",
+        "Guide/chauffeur local",
+        "Départ à 8 h 00"
+      ],
+      "excludes": [
+        "Repas",
+        "Droits d’entrée",
+        "Pourboires"
+      ]
+    }
+  }
+}

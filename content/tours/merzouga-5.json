@@ -1,0 +1,251 @@
+{
+  "id": "merzouga-5",
+  "group": "marrakech",
+  "lastmod": "2026-12-05",
+  "related": [
+    "zagora-2",
+    "fez-marrakech-5",
+    "casablanca-8"
+  ],
+  "langs": {
+    "es": {
+      "slug": "marrakech-a-merzouga-ida-y-vuelta",
+      "name": "Marrakech a Merzouga, ida y vuelta",
+      "description": "Ruta de 5 días con salida y vuelta a Marrakech: Merzouga, Valle del Draa, noche en haima, Todra, Dades y ruta de las mil kasbahs.",
+      "summary": "Cinco días con tiempo para todo: Ouarzazate, el Valle del Draa, dos días en el desierto y regreso por las gargantas y la ruta de las mil kasbahs.",
+      "imageAlt": "Hotel con piscina turquesa y arcos entre las dunas de Merzouga",
+      "duration": "5 días",
+      "route": [
+        "Marrakech",
+        "Ouarzazate",
+        "Draa",
+        "Alnif",
+        "Merzouga",
+        "Todra",
+        "Dades",
+        "Skoura"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Ouarzazate",
+          "text": "Recogida a las 8:00 y cruce del Alto Atlas por Tizi N'Tichka. Cooperativa de aceite de argán y kasbah de Ait Ben Haddou. Tras el almuerzo, Ouarzazate, el Hollywood de África, con visita opcional a la kasbah de Taourirt o los estudios de cine. Cena y noche en riad."
+        },
+        {
+          "title": "Ouarzazate – Valle del Draa – Alnif – Dunas de Merzouga",
+          "text": "Recorrido por el Valle del Draa con sus kasbahs de adobe y aldeas bereberes hasta Alnif, conocido por sus hallazgos paleontológicos. Por la tarde llegada a Merzouga, té de bienvenida y caravana de dromedarios hasta el campamento. Atardecer en las dunas, cena y música bereber. Noche en haima."
+        },
+        {
+          "title": "Merzouga – Visita a nómadas – Khamlia – Merzouga",
+          "text": "Amanecer en las dunas. En 4×4 rodeamos Erg Chebbi siguiendo la antigua pista del rally París-Dakar, con paradas en el oasis de Tissardmin y un asentamiento nómada. Concierto de música gnawa y comida en Khamlia. Tarde en un albergue familiar. Noche en riad."
+        },
+        {
+          "title": "Merzouga – Gargantas del Todra – Valle del Dades",
+          "text": "Salida hacia Rissani y Erfoud para visitar la fábrica de mármol fosilizado. Palmerales de Touroug y Tinjdad y llegada a las Gargantas del Todra. Por la tarde, el Valle del Dades pasando por Boumalne. Cena y noche en riad."
+        },
+        {
+          "title": "Valle del Dades – Skoura – Ouarzazate – Marrakech",
+          "text": "Ruta de las mil kasbahs, Valle de las Rosas y palmeral de Skoura. Visita de la kasbah de Taourirt en Ouarzazate, almuerzo y cruce del Atlas con paradas panorámicas. Llegada a Marrakech por la tarde-noche."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/marrakech-al-desierto-de-merzouga/\">Tour de Marrakech a Merzouga por el desierto en 3 días</a> o <a href=\"/tours/de-marrakech-a-fez-por-el-desierto/\">Tour privado de Marrakech a Fez por el desierto en 4 días</a>.</p>",
+      "includes": [
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "3 noches en riad en Ouarzazate, Merzouga y Dades, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Paseo en 4×4 por las dunas de Erg Chebbi",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Almuerzos",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Seguro de viaje"
+      ],
+      "note": "Opcional: añadir alojamiento en Marrakech con traslados incluidos."
+    },
+    "en": {
+      "slug": "5-day-marrakech-to-merzouga-round-trip",
+      "name": "5-Day Marrakech to Merzouga Round Trip",
+      "seoTitle": "5-Day Marrakech to Merzouga Round Trip",
+      "description": "5 days from Marrakech to the Merzouga desert: Draa Valley, a night in a haima, Todra and Dades Gorges and the Road of a Thousand Kasbahs.",
+      "summary": "Five days with time for everything: Ouarzazate, the Draa Valley, two days in the desert and a return through the gorges and the Road of a Thousand Kasbahs.",
+      "imageAlt": "Hotel with a turquoise pool and arches among the Merzouga dunes",
+      "duration": "5 days",
+      "route": [
+        "Marrakech",
+        "Ouarzazate",
+        "Draa Valley",
+        "Alnif",
+        "Merzouga",
+        "Todra Gorges",
+        "Dades Valley",
+        "Skoura"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Ouarzazate",
+          "text": "Pick-up at 8:00 am and a crossing of the High Atlas over the Tizi n'Tichka pass. An argan oil cooperative and the kasbah of Ait Ben Haddou. After lunch, Ouarzazate, the Hollywood of Africa, with an optional visit to Taourirt Kasbah or the film studios. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Ouarzazate – Draa Valley – Alnif – Merzouga Dunes",
+          "text": "Drive through the Draa Valley, with its mud-brick kasbahs and Berber villages, to Alnif, known for its fossil finds. In the afternoon we arrive in Merzouga for welcome tea and a dromedary caravan to the camp. Sunset in the dunes, dinner and Berber music. Night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Nomad Visit – Khamlia – Merzouga",
+          "text": "Sunrise in the dunes. By 4×4 we drive around Erg Chebbi along the old Paris-Dakar Rally track, with stops at the Tissardmin oasis and a nomad settlement. Gnawa music concert and lunch in Khamlia. Afternoon at a family-run guesthouse. Overnight in a riad."
+        },
+        {
+          "title": "Merzouga – Todra Gorges – Dades Valley",
+          "text": "Departure for Rissani and Erfoud to visit the fossilised marble factory. The palm groves of Touroug and Tinjdad, then arrival at the Todra Gorges. In the afternoon, the Dades Valley via Boumalne. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Dades Valley – Skoura – Ouarzazate – Marrakech",
+          "text": "The Road of a Thousand Kasbahs, the Valley of the Roses and the Skoura palm grove. Visit Taourirt Kasbah in Ouarzazate, lunch and a crossing of the Atlas with panoramic stops. Arrival in Marrakech in the late afternoon or evening."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/3-day-marrakech-to-merzouga-desert-tour/\">3-Day Marrakech to Merzouga Desert Tour</a> or <a href=\"/en/tours/4-day-desert-tour-from-marrakech-to-fez/\">Marrakech to Fez Desert Tour – 4 Days, 2 Nights in Merzouga</a>.</p>",
+      "includes": [
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "3 nights in a riad in Ouarzazate, Merzouga and Dades, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "4×4 drive around the Erg Chebbi dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Travel insurance"
+      ],
+      "note": "Optional: add accommodation in Marrakech with transfers included."
+    },
+    "de": {
+      "slug": "marrakesch-merzouga-und-zurueck-5-tage",
+      "name": "Marrakesch – Merzouga und zurück – 5 Tage",
+      "seoTitle": "Marrakesch – Merzouga und zurück – 5 Tage",
+      "description": "5 Tage von Marrakesch nach Merzouga und zurück: Draa-Tal, Nacht im Zelt, Todra- und Dadès-Schlucht und die Straße der tausend Kasbahs.",
+      "summary": "Fünf Tage mit Zeit für alles: Ouarzazate, das Draa-Tal, zwei Tage in der Wüste und Rückfahrt durch die Schluchten und über die Straße der tausend Kasbahs.",
+      "imageAlt": "Hotel mit türkisfarbenem Pool und Bögen zwischen den Dünen von Merzouga",
+      "duration": "5 Tage",
+      "route": [
+        "Marrakesch",
+        "Ouarzazate",
+        "Draa-Tal",
+        "Alnif",
+        "Merzouga",
+        "Todra-Schlucht",
+        "Dadès-Schlucht",
+        "Skoura"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Ouarzazate",
+          "text": "Abholung um 8:00 Uhr und Überquerung des Hohen Atlas über den Tizi-n-Tichka-Pass. Arganöl-Kooperative und Kasbah von Ait Ben Haddou. Nach dem Mittagessen folgt Ouarzazate, das Hollywood Afrikas, mit optionalem Besuch der Kasbah Taourirt oder der Filmstudios. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Ouarzazate – Draa-Tal – Alnif – Dünen von Merzouga",
+          "text": "Fahrt durch das Draa-Tal mit seinen Lehmkasbahs und Berberdörfern bis nach Alnif, bekannt für seine paläontologischen Funde. Am Nachmittag Ankunft in Merzouga, Willkommenstee und Dromedarkarawane zum Camp. Sonnenuntergang in den Dünen, Abendessen und berberische Musik. Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Besuch bei Nomaden – Khamlia – Merzouga",
+          "text": "Sonnenaufgang in den Dünen. Mit dem 4×4 umfahren wir den Erg Chebbi auf der alten Piste der Rallye Paris–Dakar, mit Halt in der Oase Tissardmin und in einer Nomadensiedlung. Gnawa-Konzert und Mittagessen in Khamlia. Nachmittag in einer Familienunterkunft. Übernachtung im Riad."
+        },
+        {
+          "title": "Merzouga – Todra-Schlucht – Dadès-Tal",
+          "text": "Fahrt nach Rissani und Erfoud mit Besuch der Fabrik für Fossilienmarmor. Palmenhaine von Touroug und Tinjdad und Ankunft an der Todra-Schlucht. Am Nachmittag weiter ins Dadès-Tal über Boumalne. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Dadès-Tal – Skoura – Ouarzazate – Marrakesch",
+          "text": "Straße der tausend Kasbahs, Rosental und Palmenhain von Skoura. Besuch der Kasbah Taourirt in Ouarzazate, Mittagessen und Überquerung des Atlas mit Panoramahalten. Ankunft in Marrakesch am späten Nachmittag oder Abend."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/marrakesch-in-die-wueste-merzouga-3-tage/\">3 Tage Wüstentour von Marrakesch nach Merzouga</a> oder <a href=\"/de/tours/von-marrakesch-nach-fes-durch-die-wueste-4-tage/\">Marrakesch nach Fès – 4 Tage, 2 Nächte in Merzouga</a>.</p>",
+      "includes": [
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "3 Übernachtungen im Riad in Ouarzazate, Merzouga und Dadès, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "4×4-Fahrt durch die Dünen des Erg Chebbi",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Reiseversicherung"
+      ],
+      "note": "Optional: zusätzliche Übernachtung in Marrakesch inklusive Transfers."
+    },
+    "fr": {
+      "slug": "aller-retour-marrakech-merzouga-en-5-jours",
+      "name": "Aller-retour Marrakech – Merzouga en 5 jours",
+      "seoTitle": "Aller-retour Marrakech – Merzouga en 5 jours",
+      "description": "5 jours de Marrakech à Merzouga, aller et retour : vallée du Drâa, nuit en haima, gorges du Todra et du Dadès et route des mille kasbahs.",
+      "summary": "Cinq jours pour prendre le temps : Ouarzazate, la vallée du Drâa, deux jours dans le désert et retour par les gorges et la route des mille kasbahs.",
+      "imageAlt": "Hôtel avec piscine turquoise et arcades au milieu des dunes de Merzouga",
+      "duration": "5 jours",
+      "route": [
+        "Marrakech",
+        "Ouarzazate",
+        "Drâa",
+        "Alnif",
+        "Merzouga",
+        "Todra",
+        "Dadès",
+        "Skoura"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Ouarzazate",
+          "text": "Prise en charge à 8 h 00 et traversée du Haut Atlas par le col du Tizi n’Tichka. Coopérative d’huile d’argan et kasbah d’Aït Ben Haddou. Après le déjeuner, Ouarzazate, « le Hollywood de l’Afrique », avec visite en option de la kasbah de Taourirt ou des studios de cinéma. Dîner et nuit en riad."
+        },
+        {
+          "title": "Ouarzazate – Vallée du Drâa – Alnif – Dunes de Merzouga",
+          "text": "Parcours dans la vallée du Drâa, avec ses kasbahs en terre crue et ses villages berbères, jusqu’à Alnif, connue pour ses découvertes paléontologiques. L’après-midi, arrivée à Merzouga, thé de bienvenue et caravane de dromadaires jusqu’au camp. Coucher de soleil sur les dunes, dîner et musique berbère. Nuit en haima (tente berbère)."
+        },
+        {
+          "title": "Merzouga – Visite chez les nomades – Khamlia – Merzouga",
+          "text": "Lever du soleil sur les dunes. En 4×4, nous faisons le tour de l’Erg Chebbi sur l’ancienne piste du rallye Paris-Dakar, avec des arrêts à l’oasis de Tissardmin et dans un campement nomade. Concert de musique gnaoua et déjeuner à Khamlia. Après-midi dans une auberge familiale. Nuit en riad."
+        },
+        {
+          "title": "Merzouga – Gorges du Todra – Vallée du Dadès",
+          "text": "Départ vers Rissani et Erfoud pour visiter la fabrique de marbre fossilisé. Palmeraies de Touroug et de Tinjdad, puis arrivée aux gorges du Todra. L’après-midi, vallée du Dadès en passant par Boumalne. Dîner et nuit en riad."
+        },
+        {
+          "title": "Vallée du Dadès – Skoura – Ouarzazate – Marrakech",
+          "text": "Route des mille kasbahs, vallée des Roses et palmeraie de Skoura. Visite de la kasbah de Taourirt à Ouarzazate, déjeuner et traversée de l’Atlas avec des arrêts panoramiques. Arrivée à Marrakech en fin de journée ou en soirée."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-marrakech-au-desert-de-merzouga-en-3-jours/\">Excursion de 3 jours de Marrakech au désert de Merzouga</a> ou <a href=\"/fr/tours/de-marrakech-a-fes-par-le-desert-en-4-jours/\">Marrakech à Fès – 4 jours, 2 nuits à Merzouga</a>.</p>",
+      "includes": [
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "3 nuits en riad à Ouarzazate, Merzouga et Dadès, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Balade en 4×4 dans les dunes de l’Erg Chebbi",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Assurance voyage"
+      ],
+      "note": "En option : hébergement à Marrakech, transferts inclus."
+    }
+  }
+}

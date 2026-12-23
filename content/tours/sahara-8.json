@@ -1,0 +1,316 @@
+{
+  "id": "sahara-8",
+  "group": "marrakech",
+  "lastmod": "2026-12-05",
+  "related": [
+    "zagora-2",
+    "marrakech-fez-4",
+    "tanger-6"
+  ],
+  "langs": {
+    "es": {
+      "slug": "desierto-del-sahara-y-essaouira-desde-marrakech",
+      "name": "Desierto del Sahara y Essaouira desde Marrakech",
+      "seoTitle": "Desierto del Sahara y Essaouira desde Marrakech",
+      "description": "8 días desde Marrakech al Sahara y Essaouira: desierto de Merzouga, kasbah de Telouet y costa atlántica. Tour privado con guía local.",
+      "summary": "Ocho días que combinan lo mejor del sur: el desierto de Merzouga, la ruta de las kasbahs y la costa atlántica en Essaouira.",
+      "imageAlt": "Puesta de sol sobre las dunas entre palmeras",
+      "duration": "8 días",
+      "route": [
+        "Marrakech",
+        "Dades",
+        "Todra",
+        "Merzouga",
+        "Rissani",
+        "Ouarzazate",
+        "Telouet",
+        "Essaouira"
+      ],
+      "days": [
+        {
+          "title": "Aeropuerto – Marrakech",
+          "text": "Recepción en el aeropuerto y traslado al riad. Día libre para conocer la plaza Jemaa el-Fna, el zoco y la mezquita Koutoubia."
+        },
+        {
+          "title": "Marrakech – Alto Atlas – Ait Ben Haddou – Valle del Dades",
+          "text": "Recogida a las 8:00. Puerto de Tizi N'Tichka, cooperativa de argán, kasbah de Ait Ben Haddou y Ouarzazate. Por el Valle de las Rosas hasta las Gargantas del Dades. Cena y noche en riad."
+        },
+        {
+          "title": "Valle del Dades – Gargantas del Todra – Campamento en el desierto",
+          "text": "Vistas panorámicas de las gargantas y ruta de las kasbahs hasta el Todra. Llegada a Merzouga, té de bienvenida y caravana de dromedarios con puesta de sol en las dunas. Cena, música bereber y noche en haima."
+        },
+        {
+          "title": "Merzouga – Erg Chebbi – Visita a nómadas – Khamlia – Merzouga",
+          "text": "Amanecer en las dunas. En 4×4 por las pistas del rally París-Dakar hasta el oasis de Tissardmin y un asentamiento nómada. Música gnawa y té en Khamlia. Tarde en un albergue familiar bereber. Cena y noche en riad."
+        },
+        {
+          "title": "Merzouga – Rissani – Valle del Draa – Ouarzazate",
+          "text": "Mercado de Rissani, el más importante del sur de Marruecos, y paisajes áridos hasta el Valle del Draa. Llegada a Ouarzazate. Cena y noche en hotel."
+        },
+        {
+          "title": "Ouarzazate – Telouet – Marrakech – Essaouira",
+          "text": "Ruta de las mil kasbahs hasta la kasbah de Telouet, antigua residencia del Pacha el Glaoui. Cruce del Atlas y continuación hasta la costa atlántica. Atardecer desde las murallas de Essaouira. Noche en riad."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "Día libre en la Perla del Atlántico: medina, playas y la ciudadela portuguesa. Por la tarde regreso a Marrakech. Noche en riad."
+        },
+        {
+          "title": "Marrakech – Aeropuerto",
+          "text": "Traslado al aeropuerto según la hora de salida del vuelo."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/marrakech-al-desierto-de-merzouga/\">Tour de Marrakech a Merzouga por el desierto en 3 días</a> o <a href=\"/tours/essaouira-desde-marrakech/\">Excursión de un día a Essaouira desde Marrakech</a>.</p>",
+      "includes": [
+        "Traslados aeropuerto – hotel – aeropuerto",
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "3 noches en riad en Marrakech (2) y Essaouira, alojamiento y desayuno",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "3 noches en riad en Dades, Merzouga y Ouarzazate, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Paseo en 4×4 por las dunas de Erg Chebbi",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "8-day-sahara-desert-and-essaouira-tour-from-marrakech",
+      "name": "8-Day Sahara Desert and Essaouira Tour from Marrakech",
+      "seoTitle": "8-Day Sahara Desert and Essaouira Tour from Marrakech",
+      "description": "8 days from Marrakech to the Sahara and Essaouira: Merzouga desert, Telouet kasbah and the Atlantic coast. Private tour with a local guide.",
+      "summary": "Eight days combining the best of the south: the Merzouga desert, the road of the kasbahs and the Atlantic coast at Essaouira.",
+      "imageAlt": "Sunset over the dunes among palm trees",
+      "duration": "8 days",
+      "route": [
+        "Marrakech",
+        "Dades Gorges",
+        "Todra Gorges",
+        "Merzouga",
+        "Rissani",
+        "Ouarzazate",
+        "Telouet",
+        "Essaouira"
+      ],
+      "days": [
+        {
+          "title": "Airport – Marrakech",
+          "text": "Meet and greet at the airport and transfer to the riad. Free day to explore Jemaa el-Fna square, the souk and the Koutoubia Mosque."
+        },
+        {
+          "title": "Marrakech – High Atlas – Ait Ben Haddou – Dades Valley",
+          "text": "Pick-up at 8:00 am. The Tizi n'Tichka pass, an argan cooperative, the kasbah of Ait Ben Haddou and Ouarzazate. Through the Valley of the Roses to the Dades Gorges. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Dades Valley – Todra Gorges – Desert Camp",
+          "text": "Panoramic views of the gorges and the road of the kasbahs to the Todra. Arrival in Merzouga, welcome tea and a dromedary caravan with sunset in the dunes. Dinner, Berber music and a night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Erg Chebbi – Nomad Visit – Khamlia – Merzouga",
+          "text": "Sunrise in the dunes. By 4×4 along the Paris-Dakar Rally tracks to the Tissardmin oasis and a nomad settlement. Gnawa music and tea in Khamlia. Afternoon at a family-run Berber guesthouse. Dinner and overnight in a riad."
+        },
+        {
+          "title": "Merzouga – Rissani – Draa Valley – Ouarzazate",
+          "text": "Rissani market, the most important in southern Morocco, and arid landscapes on the way to the Draa Valley. Arrival in Ouarzazate. Dinner and overnight in a hotel."
+        },
+        {
+          "title": "Ouarzazate – Telouet – Marrakech – Essaouira",
+          "text": "The Road of a Thousand Kasbahs to Telouet Kasbah, the former residence of Pasha El Glaoui. A crossing of the Atlas and on to the Atlantic coast. Sunset from the ramparts of Essaouira. Overnight in a riad."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "Free day in the Pearl of the Atlantic: the medina, the beaches and the Portuguese citadel. Return to Marrakech in the afternoon. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech – Airport",
+          "text": "Transfer to the airport according to your flight departure time."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/3-day-marrakech-to-merzouga-desert-tour/\">3-Day Marrakech to Merzouga Desert Tour</a> or <a href=\"/en/tours/essaouira-day-trip-from-marrakech/\">Essaouira Day Trip from Marrakech</a>.</p>",
+      "includes": [
+        "Airport – hotel – airport transfers",
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "3 nights in a riad in Marrakech (2) and Essaouira, bed and breakfast",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "3 nights in a riad in Dades, Merzouga and Ouarzazate, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "4×4 drive around the Erg Chebbi dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "sahara-und-essaouira-ab-marrakesch-8-tage",
+      "name": "Sahara und Essaouira ab Marrakesch – 8 Tage",
+      "seoTitle": "Sahara und Essaouira ab Marrakesch – 8 Tage",
+      "description": "8 Tage ab Marrakesch zur Sahara und nach Essaouira: Wüste Merzouga, Kasbah von Telouet und Atlantikküste. Mit lokaler Reiseleitung.",
+      "summary": "Acht Tage mit dem Besten des Südens: die Wüste Merzouga, die Straße der Kasbahs und die Atlantikküste bei Essaouira.",
+      "imageAlt": "Sonnenuntergang über den Dünen zwischen Palmen",
+      "duration": "8 Tage",
+      "route": [
+        "Marrakesch",
+        "Dadès-Schlucht",
+        "Todra-Schlucht",
+        "Merzouga",
+        "Rissani",
+        "Ouarzazate",
+        "Telouet",
+        "Essaouira"
+      ],
+      "days": [
+        {
+          "title": "Flughafen – Marrakesch",
+          "text": "Empfang am Flughafen und Transfer zum Riad. Freier Tag, um den Platz Djemaa el-Fna, den Souk und die Koutoubia-Moschee kennenzulernen."
+        },
+        {
+          "title": "Marrakesch – Hoher Atlas – Ait Ben Haddou – Dadès-Tal",
+          "text": "Abholung um 8:00 Uhr. Tizi-n-Tichka-Pass, Arganöl-Kooperative, Kasbah von Ait Ben Haddou und Ouarzazate. Durch das Rosental zur Dadès-Schlucht. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Dadès-Tal – Todra-Schlucht – Wüstencamp",
+          "text": "Panoramablicke auf die Schluchten und Fahrt auf der Straße der Kasbahs bis zur Todra-Schlucht. Ankunft in Merzouga, Willkommenstee und Dromedarkarawane mit Sonnenuntergang in den Dünen. Abendessen, berberische Musik und Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Erg Chebbi – Besuch bei Nomaden – Khamlia – Merzouga",
+          "text": "Sonnenaufgang in den Dünen. Mit dem 4×4 auf den Pisten der Rallye Paris–Dakar zur Oase Tissardmin und zu einer Nomadensiedlung. Gnawa-Musik und Tee in Khamlia. Nachmittag in einer berberischen Familienunterkunft. Abendessen und Übernachtung im Riad."
+        },
+        {
+          "title": "Merzouga – Rissani – Draa-Tal – Ouarzazate",
+          "text": "Markt von Rissani, dem wichtigsten im Süden Marokkos, und karge Landschaften bis zum Draa-Tal. Ankunft in Ouarzazate. Abendessen und Übernachtung im Hotel."
+        },
+        {
+          "title": "Ouarzazate – Telouet – Marrakesch – Essaouira",
+          "text": "Straße der tausend Kasbahs bis zur Kasbah von Telouet, der früheren Residenz des Paschas el Glaoui. Überquerung des Atlas und Weiterfahrt zur Atlantikküste. Sonnenuntergang auf den Stadtmauern von Essaouira. Übernachtung im Riad."
+        },
+        {
+          "title": "Essaouira – Marrakesch",
+          "text": "Freier Tag in der Perle des Atlantiks: Medina, Strände und die portugiesische Zitadelle. Am Nachmittag Rückfahrt nach Marrakesch. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch – Flughafen",
+          "text": "Transfer zum Flughafen je nach Abflugzeit."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/marrakesch-in-die-wueste-merzouga-3-tage/\">3 Tage Wüstentour von Marrakesch nach Merzouga</a> oder <a href=\"/de/tours/essaouira-ab-marrakesch/\">Tagestour Essaouira ab Marrakesch</a>.</p>",
+      "includes": [
+        "Transfers Flughafen – Hotel – Flughafen",
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "3 Übernachtungen im Riad in Marrakesch (2) und Essaouira, Übernachtung mit Frühstück",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "3 Übernachtungen im Riad in Dadès, Merzouga und Ouarzazate, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "4×4-Fahrt durch die Dünen des Erg Chebbi",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "desert-du-sahara-et-essaouira-depuis-marrakech-en-8-jours",
+      "name": "Désert du Sahara et Essaouira depuis Marrakech en 8 jours",
+      "seoTitle": "Désert du Sahara et Essaouira depuis Marrakech en 8 jours",
+      "description": "8 jours de Marrakech au Sahara et à Essaouira : désert de Merzouga, kasbah de Telouet et côte atlantique. Circuit privé avec guide local.",
+      "summary": "Huit jours qui réunissent le meilleur du sud : le désert de Merzouga, la route des kasbahs et la côte atlantique à Essaouira.",
+      "imageAlt": "Coucher de soleil sur les dunes parmi les palmiers",
+      "duration": "8 jours",
+      "route": [
+        "Marrakech",
+        "Dadès",
+        "Todra",
+        "Merzouga",
+        "Rissani",
+        "Ouarzazate",
+        "Telouet",
+        "Essaouira"
+      ],
+      "days": [
+        {
+          "title": "Aéroport – Marrakech",
+          "text": "Accueil à l’aéroport et transfert au riad. Journée libre pour découvrir la place Jemaa el-Fna, le souk et la mosquée Koutoubia."
+        },
+        {
+          "title": "Marrakech – Haut Atlas – Aït Ben Haddou – Vallée du Dadès",
+          "text": "Prise en charge à 8 h 00. Col du Tizi n’Tichka, coopérative d’argan, kasbah d’Aït Ben Haddou et Ouarzazate. Par la vallée des Roses jusqu’aux gorges du Dadès. Dîner et nuit en riad."
+        },
+        {
+          "title": "Vallée du Dadès – Gorges du Todra – Camp dans le désert",
+          "text": "Vues panoramiques sur les gorges et route des kasbahs jusqu’au Todra. Arrivée à Merzouga, thé de bienvenue et caravane de dromadaires avec coucher de soleil sur les dunes. Dîner, musique berbère et nuit en haima."
+        },
+        {
+          "title": "Merzouga – Erg Chebbi – Visite chez les nomades – Khamlia – Merzouga",
+          "text": "Lever du soleil sur les dunes. En 4×4 sur les pistes du rallye Paris-Dakar jusqu’à l’oasis de Tissardmin et un campement nomade. Musique gnaoua et thé à Khamlia. Après-midi dans une auberge familiale berbère. Dîner et nuit en riad."
+        },
+        {
+          "title": "Merzouga – Rissani – Vallée du Drâa – Ouarzazate",
+          "text": "Marché de Rissani, le plus important du sud du Maroc, et paysages arides jusqu’à la vallée du Drâa. Arrivée à Ouarzazate. Dîner et nuit à l’hôtel."
+        },
+        {
+          "title": "Ouarzazate – Telouet – Marrakech – Essaouira",
+          "text": "Route des mille kasbahs jusqu’à la kasbah de Telouet, ancienne résidence du pacha El Glaoui. Traversée de l’Atlas et poursuite jusqu’à la côte atlantique. Coucher de soleil depuis les remparts d’Essaouira. Nuit en riad."
+        },
+        {
+          "title": "Essaouira – Marrakech",
+          "text": "Journée libre dans la Perle de l’Atlantique : médina, plages et citadelle portugaise. L’après-midi, retour à Marrakech. Nuit en riad."
+        },
+        {
+          "title": "Marrakech – Aéroport",
+          "text": "Transfert à l’aéroport selon l’heure du vol."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-marrakech-au-desert-de-merzouga-en-3-jours/\">Excursion de 3 jours de Marrakech au désert de Merzouga</a> ou <a href=\"/fr/tours/essaouira-depuis-marrakech-en-une-journee/\">Excursion à Essaouira depuis Marrakech en une journée</a>.</p>",
+      "includes": [
+        "Transferts aéroport – hôtel – aéroport",
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "3 nuits avec petit-déjeuner en riad à Marrakech (2) et Essaouira",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "3 nuits en riad à Dadès, Merzouga et Ouarzazate, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Balade en 4×4 dans les dunes de l’Erg Chebbi",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

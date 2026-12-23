@@ -1,0 +1,193 @@
+{
+  "id": "fez-merzouga-2",
+  "group": "fez",
+  "lastmod": "2026-12-05",
+  "related": [
+    "imperiales-fez-6",
+    "fez-marrakech-5",
+    "casablanca-8"
+  ],
+  "langs": {
+    "es": {
+      "slug": "fez-a-merzouga-por-el-desierto",
+      "name": "Fez a Merzouga por el desierto",
+      "description": "2 días de Fez a Merzouga por el Medio Atlas y el Valle del Ziz, con noche en haima, caravana de dromedarios y música bereber.",
+      "summary": "Dos días intensos desde Fez: Medio Atlas, Valle del Ziz y una noche en las dunas de Merzouga.",
+      "imageAlt": "Campamento de lujo en el desierto con faroles y alfombra roja bajo un cielo estrellado",
+      "duration": "2 días",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Azrou",
+        "Midelt",
+        "Valle del Ziz",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Midelt – Valle del Ziz – Merzouga",
+          "text": "Salida temprana cruzando el Medio Atlas hasta Ifrane, la Suiza marroquí, y los bosques de cedros con sus monos de Gibraltar. Almuerzo en Midelt y descenso hacia el desierto por el Valle del Ziz. Té de bienvenida en Merzouga, caravana de dromedarios con parada para el atardecer, cena y noche en haima con música bereber."
+        },
+        {
+          "title": "Merzouga – Valle del Ziz – Midelt – Azrou – Ifrane – Fez",
+          "text": "Salida del sol entre las dunas y regreso en dromedario al hotel para desayunar. Vuelta por Erfoud y el Valle del Ziz, almuerzo en Midelt y llegada a Fez."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/de-fez-a-marrakech-por-el-desierto/\">Tour de Fez a Marrakech por el desierto en 5 días</a> o <a href=\"/tours/noche-en-las-dunas-de-merzouga/\">Noche en las dunas de Merzouga</a>.</p>",
+      "includes": [
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Noche de música bereber en el campamento",
+        "Categoría del campamento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ],
+      "note": "Opción de 3 días: añadimos un día de regreso más cómodo con excursión a las Gargantas del Todra."
+    },
+    "en": {
+      "slug": "2-day-fez-to-merzouga-desert-tour",
+      "name": "2-Day Fez to Merzouga Desert Tour",
+      "description": "2 days from Fez to Merzouga through the Middle Atlas and the Ziz Valley, with a night in a haima, a dromedary caravan and Berber music.",
+      "summary": "Two full days from Fez: the Middle Atlas, the Ziz Valley and a night in the Merzouga dunes.",
+      "imageAlt": "Luxury desert camp with lanterns and a red carpet under a starry sky",
+      "duration": "2 days",
+      "route": [
+        "Fez",
+        "Ifrane",
+        "Azrou",
+        "Midelt",
+        "Ziz Valley",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Fez – Ifrane – Azrou – Midelt – Ziz Valley – Merzouga",
+          "text": "An early start across the Middle Atlas to Ifrane, the Moroccan Switzerland, and the cedar forests with their Barbary macaques. Lunch in Midelt and the descent towards the desert through the Ziz Valley. Welcome tea in Merzouga, a dromedary caravan with a stop for the sunset, dinner and a night in a haima (Berber tent) with Berber music."
+        },
+        {
+          "title": "Merzouga – Ziz Valley – Midelt – Azrou – Ifrane – Fez",
+          "text": "Sunrise among the dunes and a dromedary ride back to the hotel for breakfast. The return passes through Erfoud and the Ziz Valley, with lunch in Midelt and arrival in Fez."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/5-day-desert-tour-from-fez-to-marrakech/\">Fez to Marrakech Desert Tour – 5 Days via Boutagrar</a> or <a href=\"/en/tours/overnight-in-the-merzouga-dunes/\">Overnight in the Merzouga Dunes</a>.</p>",
+      "includes": [
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of camp category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ],
+      "note": "3-day option: we add a more relaxed return day with an excursion to the Todra Gorges."
+    },
+    "de": {
+      "slug": "fes-in-die-wueste-merzouga-2-tage",
+      "name": "Fès in die Wüste Merzouga – 2 Tage",
+      "description": "2 Tage von Fès nach Merzouga durch den Mittleren Atlas und das Ziz-Tal, mit Nacht im Zelt, Dromedarkarawane und berberischer Musik.",
+      "summary": "Zwei intensive Tage ab Fès: Mittlerer Atlas, Ziz-Tal und eine Nacht in den Dünen von Merzouga.",
+      "imageAlt": "Luxuscamp in der Wüste mit Laternen und rotem Teppich unter einem Sternenhimmel",
+      "duration": "2 Tage",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Azrou",
+        "Midelt",
+        "Ziz-Tal",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Midelt – Ziz-Tal – Merzouga",
+          "text": "Früher Aufbruch durch den Mittleren Atlas nach Ifrane, der marokkanischen Schweiz, und durch die Zedernwälder mit ihren Berberaffen. Mittagessen in Midelt und Abstieg in die Wüste durch das Ziz-Tal. Willkommenstee in Merzouga, Dromedarkarawane mit Halt zum Sonnenuntergang, Abendessen und Übernachtung in der Haima (Berberzelt) mit berberischer Musik."
+        },
+        {
+          "title": "Merzouga – Ziz-Tal – Midelt – Azrou – Ifrane – Fès",
+          "text": "Sonnenaufgang zwischen den Dünen und Rückkehr per Dromedar zum Hotel zum Frühstück. Rückfahrt über Erfoud und das Ziz-Tal, Mittagessen in Midelt und Ankunft in Fès."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/von-fes-durch-die-wueste-nach-marrakesch-5-tage/\">Fès nach Marrakesch – 5 Tage über Boutagrar</a> oder <a href=\"/de/tours/nacht-in-den-duenen-von-merzouga/\">Wüstentour Merzouga: Nacht in den Dünen</a>.</p>",
+      "includes": [
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Camp-Kategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ],
+      "note": "Variante mit 3 Tagen: Wir fügen einen entspannteren Rückreisetag mit Ausflug zur Todra-Schlucht hinzu."
+    },
+    "fr": {
+      "slug": "de-fes-au-desert-de-merzouga-en-2-jours",
+      "name": "De Fès au désert de Merzouga en 2 jours",
+      "seoTitle": "De Fès au désert de Merzouga en 2 jours",
+      "description": "2 jours de Fès à Merzouga par le Moyen Atlas et la vallée du Ziz, avec nuit en haima, caravane de dromadaires et musique berbère.",
+      "summary": "Deux jours intenses depuis Fès : Moyen Atlas, vallée du Ziz et une nuit dans les dunes de Merzouga.",
+      "imageAlt": "Camp de luxe dans le désert avec lanternes et tapis rouge sous un ciel étoilé",
+      "duration": "2 jours",
+      "route": [
+        "Fès",
+        "Ifrane",
+        "Azrou",
+        "Midelt",
+        "Vallée du Ziz",
+        "Merzouga"
+      ],
+      "days": [
+        {
+          "title": "Fès – Ifrane – Azrou – Midelt – Vallée du Ziz – Merzouga",
+          "text": "Départ tôt le matin à travers le Moyen Atlas jusqu’à Ifrane, « la Suisse marocaine », puis les forêts de cèdres et leurs macaques de Barbarie. Déjeuner à Midelt et descente vers le désert par la vallée du Ziz. Thé de bienvenue à Merzouga, caravane de dromadaires avec un arrêt pour le coucher du soleil, dîner et nuit en haima (tente berbère) avec musique berbère."
+        },
+        {
+          "title": "Merzouga – Vallée du Ziz – Midelt – Azrou – Ifrane – Fès",
+          "text": "Lever du soleil entre les dunes et retour à dos de dromadaire jusqu’à l’hôtel pour le petit-déjeuner. Retour par Erfoud et la vallée du Ziz, déjeuner à Midelt et arrivée à Fès."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/de-fes-a-marrakech-par-le-desert-en-5-jours/\">Fès à Marrakech – 5 jours via Boutagrar</a> ou <a href=\"/fr/tours/nuit-dans-les-dunes-de-merzouga/\">Nuit dans les dunes de Merzouga : excursion de 2 jours</a>.</p>",
+      "includes": [
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Soirée de musique berbère au camp",
+        "Catégorie de camp au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ],
+      "note": "Option en 3 jours : nous ajoutons une journée de retour plus confortable, avec une excursion aux gorges du Todra."
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "id": "casablanca-8",
+  "group": "casablanca",
+  "lastmod": "2026-12-05",
+  "related": [
+    "marrakech-fez-4",
+    "tanger-6",
+    "merzouga-3"
+  ],
+  "langs": {
+    "es": {
+      "slug": "de-casablanca-a-marrakech-por-el-desierto",
+      "name": "De Casablanca a Marrakech por el desierto",
+      "h1": "Tour de Casablanca a Marrakech por el desierto en 8 días",
+      "cardTitle": "Tour de Casablanca a Marrakech por el desierto en 8 días",
+      "seoTitle": "Casablanca a Marrakech por el desierto en 8 días",
+      "description": "Tour privado de Casablanca a Marrakech por el desierto en 8 días: Rabat, Fez, Merzouga y kasbahs, con noche en haima y visitas con guía local.",
+      "summary": "Viaja de Casablanca a Marrakech por el desierto en 8 días, pasando por Rabat, Meknes, Volubilis y Fez. Cruza el Medio Atlas hasta Merzouga, pasa una noche en haima y continúa por las gargantas y las kasbahs. La ruta incluye visitas con guía local en Fez y Marrakech.",
+      "imageAlt": "Minarete de la Mezquita de Hassan II en Casablanca",
+      "duration": "8 días",
+      "route": [
+        "Casablanca",
+        "Rabat",
+        "Meknes",
+        "Fez",
+        "Boulaajoul",
+        "Merzouga",
+        "Todra",
+        "Dades",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Llegada al aeropuerto de Casablanca",
+          "text": "Recepción en el aeropuerto y, si el vuelo llega temprano, visita de la Mezquita de Hassan II, la Corniche y la Plaza de las Palomas. Noche en hotel."
+        },
+        {
+          "title": "Casablanca – Rabat – Meknes – Volubilis – Fez",
+          "text": "Torre Hassan y Mausoleo de Mohammed V en Rabat, Meknes con guía local y ruinas romanas de Volubilis. Llegada a Fez. Noche en riad."
+        },
+        {
+          "title": "Fez – Ifrane – Bosque de cedros – Boulaajoul",
+          "text": "Visita de Fez: Palacio Real, barrio judío, mirador y medina. Por la tarde, Ifrane y el bosque de cedros con el Gran Cedro Gouraud. Cena y noche en riad en Boulaajoul."
+        },
+        {
+          "title": "Boulaajoul – Midelt – Valle del Ziz – Campamento en el desierto",
+          "text": "Midelt, Valle del Ziz y almuerzo con una familia local en Erfoud. En Merzouga, té, dromedarios hasta el campamento y atardecer en las dunas. Cena, música bereber y noche en haima."
+        },
+        {
+          "title": "Merzouga – Rissani – Gargantas del Todra – Valle del Dades – Valle de las Rosas – Ouarzazate",
+          "text": "Amanecer en las dunas, mercado de Rissani, fábrica de mármol fosilizado en Erfoud, Gargantas del Todra, Valle del Dades y Valle de las Rosas. Cena y noche en riad en Ouarzazate."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – Alto Atlas – Marrakech",
+          "text": "Kasbah de Taourirt y estudios de cine, kasbah de Ait Ben Haddou y Tizi N'Tichka. Llegada a Marrakech. Noche en riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Visita con guía local: Koutoubia, medina y plaza Jemaa el-Fna. Tarde libre. Noche en riad."
+        },
+        {
+          "title": "Marrakech – Aeropuerto de Casablanca",
+          "text": "Traslado al aeropuerto de Casablanca o Marrakech según la salida del vuelo."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/gran-tour-al-desierto-desde-casablanca/\">14 días por Marruecos: de Chefchaouen a Essaouira</a> o <a href=\"/tours/de-fez-a-marrakech-por-el-desierto/\">Tour de Fez a Marrakech por el desierto en 5 días</a>.</p>",
+      "includes": [
+        "Traslados aeropuerto – hotel – aeropuerto",
+        "Transporte privado en vehículo 4×4 confortable y climatizado",
+        "Guía/conductor local",
+        "Guía local en Fez",
+        "Guía local en Marrakech",
+        "4 noches en riad en Casablanca, Fez y Marrakech (2), alojamiento y desayuno",
+        "1 noche en haima en el campamento del desierto, media pensión (cena y desayuno)",
+        "2 noches en riad en Boulaajoul y Ouarzazate, media pensión (cena y desayuno)",
+        "Excursión en dromedario por las dunas",
+        "Noche de música bereber en el campamento",
+        "Categoría de alojamiento a elegir: estándar, con encanto, superior o lujo"
+      ],
+      "excludes": [
+        "Vuelos",
+        "Comidas del mediodía",
+        "Bebidas",
+        "Entradas a monumentos",
+        "Propinas",
+        "Gastos personales",
+        "Seguro de viaje",
+        "Lo no especificado en el apartado incluye"
+      ]
+    },
+    "en": {
+      "slug": "8-day-casablanca-to-marrakech-desert-tour",
+      "name": "8-Day Casablanca to Marrakech Desert Tour",
+      "seoTitle": "8-Day Casablanca to Marrakech Desert Tour",
+      "description": "8-day Casablanca tour to Marrakech via the desert: Rabat, Fez, Merzouga, gorges and kasbahs, with local guides in Fez and Marrakech.",
+      "summary": "Eight days from north to south: Rabat, Meknes, Volubilis, Fez, the Middle Atlas, the desert and the kasbahs as far as Marrakech.",
+      "imageAlt": "Minaret of the Hassan II Mosque in Casablanca",
+      "duration": "8 days",
+      "route": [
+        "Casablanca",
+        "Rabat",
+        "Meknes",
+        "Fez",
+        "Boulaajoul",
+        "Merzouga",
+        "Todra Gorges",
+        "Dades Gorges",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Arrival at Casablanca Airport",
+          "text": "Meet and greet at the airport and, if your flight arrives early, a visit to the Hassan II Mosque, the Corniche and Pigeon Square. Overnight in a hotel."
+        },
+        {
+          "title": "Casablanca – Rabat – Meknes – Volubilis – Fez",
+          "text": "Hassan Tower and the Mausoleum of Mohammed V in Rabat, Meknes with a local guide and the Roman ruins of Volubilis. Arrival in Fez. Overnight in a riad."
+        },
+        {
+          "title": "Fez – Ifrane – Cedar Forest – Boulaajoul",
+          "text": "Visit to Fez: the Royal Palace, the Jewish Quarter, a viewpoint and the medina. In the afternoon, Ifrane and the cedar forest with the Gouraud Cedar. Dinner and overnight in a riad in Boulaajoul."
+        },
+        {
+          "title": "Boulaajoul – Midelt – Ziz Valley – Desert Camp",
+          "text": "Midelt, the Ziz Valley and lunch with a local family in Erfoud. In Merzouga, tea, dromedaries to the camp and sunset in the dunes. Dinner, Berber music and a night in a haima (Berber tent)."
+        },
+        {
+          "title": "Merzouga – Rissani – Todra Gorges – Dades Valley – Valley of the Roses – Ouarzazate",
+          "text": "Sunrise in the dunes, Rissani market, a fossilised marble factory in Erfoud, the Todra Gorges, the Dades Valley and the Valley of the Roses. Dinner and overnight in a riad in Ouarzazate."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – High Atlas – Marrakech",
+          "text": "Taourirt Kasbah and the film studios, the kasbah of Ait Ben Haddou and the Tizi n'Tichka pass. Arrival in Marrakech. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Tour with a local guide: the Koutoubia Mosque, the medina and Jemaa el-Fna square. Free afternoon. Overnight in a riad."
+        },
+        {
+          "title": "Marrakech – Casablanca Airport",
+          "text": "Transfer to Casablanca or Marrakech airport according to your flight departure."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/14-day-grand-desert-tour-from-casablanca/\">14-Day Grand Desert Tour from Casablanca</a> or <a href=\"/en/tours/5-day-desert-tour-from-fez-to-marrakech/\">Fez to Marrakech Desert Tour – 5 Days via Boutagrar</a>.</p>",
+      "includes": [
+        "Airport – hotel – airport transfers",
+        "Private transport in a comfortable, air-conditioned 4×4 vehicle",
+        "Local guide/driver",
+        "Local guide in Fez",
+        "Local guide in Marrakech",
+        "4 nights in a riad in Casablanca, Fez and Marrakech (2), bed and breakfast",
+        "1 night in a haima (Berber tent) at the desert camp, half board (dinner and breakfast)",
+        "2 nights in a riad in Boulaajoul and Ouarzazate, half board (dinner and breakfast)",
+        "Dromedary ride through the dunes",
+        "Evening of live Berber music at the camp",
+        "Choice of accommodation category: standard, charming, superior or luxury"
+      ],
+      "excludes": [
+        "Flights",
+        "Lunches",
+        "Drinks",
+        "Entrance fees to monuments",
+        "Tips",
+        "Personal expenses",
+        "Travel insurance",
+        "Anything not listed under Includes"
+      ]
+    },
+    "de": {
+      "slug": "von-casablanca-durch-die-wueste-nach-marrakesch-8-tage",
+      "name": "Von Casablanca durch die Wüste nach Marrakesch – 8 Tage",
+      "h1": "Wüstentour von Casablanca nach Marrakesch – 8 Tage",
+      "seoTitle": "Wüstentour von Casablanca nach Marrakesch – 8 Tage",
+      "description": "Wüstentour in 8 Tagen von Casablanca nach Marrakesch: Rabat, Fès, Merzouga, Schluchten und Kasbahs, mit lokaler Reiseleitung in Fès und Marrakesch.",
+      "summary": "Acht Tage von Nord nach Süd: Rabat, Meknès, Volubilis, Fès, der Mittlere Atlas, die Wüste und die Kasbahs bis nach Marrakesch.",
+      "imageAlt": "Minarett der Hassan-II.-Moschee in Casablanca",
+      "duration": "8 Tage",
+      "route": [
+        "Casablanca",
+        "Rabat",
+        "Meknès",
+        "Fès",
+        "Boulaajoul",
+        "Merzouga",
+        "Todra-Schlucht",
+        "Dadès-Schlucht",
+        "Ouarzazate",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Ankunft am Flughafen von Casablanca",
+          "text": "Empfang am Flughafen und, falls der Flug früh ankommt, Besuch der Hassan-II.-Moschee, der Corniche und des Taubenplatzes. Übernachtung im Hotel."
+        },
+        {
+          "title": "Casablanca – Rabat – Meknès – Volubilis – Fès",
+          "text": "Hassan-Turm und Mausoleum von Mohammed V. in Rabat, Meknès mit lokaler Reiseleitung und römische Ruinen von Volubilis. Ankunft in Fès. Übernachtung im Riad."
+        },
+        {
+          "title": "Fès – Ifrane – Zedernwald – Boulaajoul",
+          "text": "Besuch von Fès: Königspalast, jüdisches Viertel, Aussichtspunkt und Medina. Am Nachmittag Ifrane und der Zedernwald mit der Großen Zeder Gouraud. Abendessen und Übernachtung im Riad in Boulaajoul."
+        },
+        {
+          "title": "Boulaajoul – Midelt – Ziz-Tal – Wüstencamp",
+          "text": "Midelt, Ziz-Tal und Mittagessen bei einer einheimischen Familie in Erfoud. In Merzouga Tee, Dromedare bis zum Camp und Sonnenuntergang in den Dünen. Abendessen, berberische Musik und Übernachtung in der Haima (Berberzelt)."
+        },
+        {
+          "title": "Merzouga – Rissani – Todra-Schlucht – Dadès-Tal – Rosental – Ouarzazate",
+          "text": "Sonnenaufgang in den Dünen, Markt von Rissani, Fabrik für Fossilienmarmor in Erfoud, Todra-Schlucht, Dadès-Tal und Rosental. Abendessen und Übernachtung im Riad in Ouarzazate."
+        },
+        {
+          "title": "Ouarzazate – Ait Ben Haddou – Hoher Atlas – Marrakesch",
+          "text": "Kasbah Taourirt und Filmstudios, Kasbah von Ait Ben Haddou und Tizi-n-Tichka-Pass. Ankunft in Marrakesch. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch",
+          "text": "Besuch mit lokaler Reiseleitung: Koutoubia-Moschee, Medina und Platz Djemaa el-Fna. Freier Nachmittag. Übernachtung im Riad."
+        },
+        {
+          "title": "Marrakesch – Flughafen Casablanca",
+          "text": "Transfer zum Flughafen von Casablanca oder Marrakesch je nach Abflugzeit."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/grosse-wuestenreise-ab-casablanca-14-tage/\">Große Wüstenreise ab Casablanca – 14 Tage</a> oder <a href=\"/de/tours/von-fes-durch-die-wueste-nach-marrakesch-5-tage/\">Fès nach Marrakesch – 5 Tage über Boutagrar</a>.</p>",
+      "includes": [
+        "Transfers Flughafen – Hotel – Flughafen",
+        "Privattransport im komfortablen, klimatisierten 4×4-Fahrzeug",
+        "Lokale Reiseleitung bzw. Fahrer",
+        "Lokale Reiseleitung in Fès",
+        "Lokale Reiseleitung in Marrakesch",
+        "4 Übernachtungen im Riad in Casablanca, Fès und Marrakesch (2), Übernachtung mit Frühstück",
+        "1 Übernachtung in der Haima (Berberzelt) im Wüstencamp, Halbpension (Abendessen und Frühstück)",
+        "2 Übernachtungen im Riad in Boulaajoul und Ouarzazate, Halbpension (Abendessen und Frühstück)",
+        "Dromedartour durch die Dünen",
+        "Abend mit berberischer Live-Musik im Camp",
+        "Unterkunftskategorie nach Wahl: Standard, Charme, Superior oder Luxus"
+      ],
+      "excludes": [
+        "Flüge",
+        "Mittagessen",
+        "Getränke",
+        "Eintrittsgelder für Sehenswürdigkeiten",
+        "Trinkgelder",
+        "Persönliche Ausgaben",
+        "Reiseversicherung",
+        "Alles, was unter „Inbegriffen“ nicht aufgeführt ist"
+      ]
+    },
+    "fr": {
+      "slug": "de-casablanca-a-marrakech-par-le-desert-en-8-jours",
+      "name": "De Casablanca à Marrakech par le désert en 8 jours",
+      "seoTitle": "De Casablanca à Marrakech par le désert en 8 jours",
+      "description": "8 jours de Casablanca à Marrakech par le désert : Rabat, Fès, Merzouga, gorges et kasbahs, avec guides locaux à Fès et à Marrakech.",
+      "summary": "Huit jours du nord au sud : Rabat, Meknès, Volubilis, Fès, le Moyen Atlas, le désert et les kasbahs jusqu’à Marrakech.",
+      "imageAlt": "Minaret de la mosquée Hassan II à Casablanca",
+      "duration": "8 jours",
+      "route": [
+        "Casablanca",
+        "Rabat",
+        "Meknès",
+        "Fès",
+        "Boulaajoul",
+        "Merzouga",
+        "Todra",
+        "Dadès",
+        "Ouarzazate",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Arrivée à l’aéroport de Casablanca",
+          "text": "Accueil à l’aéroport et, si le vol arrive tôt, visite de la mosquée Hassan II, de la Corniche et de la place des Pigeons. Nuit à l’hôtel."
+        },
+        {
+          "title": "Casablanca – Rabat – Meknès – Volubilis – Fès",
+          "text": "Tour Hassan et mausolée Mohammed V à Rabat, Meknès avec guide local et ruines romaines de Volubilis. Arrivée à Fès. Nuit en riad."
+        },
+        {
+          "title": "Fès – Ifrane – Forêt de cèdres – Boulaajoul",
+          "text": "Visite de Fès : Palais royal, quartier juif, belvédère et médina. L’après-midi, Ifrane et la forêt de cèdres avec le Grand Cèdre Gouraud. Dîner et nuit en riad à Boulaajoul."
+        },
+        {
+          "title": "Boulaajoul – Midelt – Vallée du Ziz – Camp dans le désert",
+          "text": "Midelt, vallée du Ziz et déjeuner chez une famille locale à Erfoud. À Merzouga, thé, dromadaires jusqu’au camp et coucher de soleil sur les dunes. Dîner, musique berbère et nuit en haima (tente berbère)."
+        },
+        {
+          "title": "Merzouga – Rissani – Gorges du Todra – Vallée du Dadès – Vallée des Roses – Ouarzazate",
+          "text": "Lever du soleil sur les dunes, marché de Rissani, fabrique de marbre fossilisé à Erfoud, gorges du Todra, vallée du Dadès et vallée des Roses. Dîner et nuit en riad à Ouarzazate."
+        },
+        {
+          "title": "Ouarzazate – Aït Ben Haddou – Haut Atlas – Marrakech",
+          "text": "Kasbah de Taourirt et studios de cinéma, kasbah d’Aït Ben Haddou et Tizi n’Tichka. Arrivée à Marrakech. Nuit en riad."
+        },
+        {
+          "title": "Marrakech",
+          "text": "Visite avec guide local : Koutoubia, médina et place Jemaa el-Fna. Après-midi libre. Nuit en riad."
+        },
+        {
+          "title": "Marrakech – Aéroport de Casablanca",
+          "text": "Transfert à l’aéroport de Casablanca ou de Marrakech selon l’heure du vol."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/grand-circuit-desert-depuis-casablanca-en-14-jours/\">Grand circuit désert depuis Casablanca en 14 jours</a> ou <a href=\"/fr/tours/de-fes-a-marrakech-par-le-desert-en-5-jours/\">Fès à Marrakech – 5 jours via Boutagrar</a>.</p>",
+      "includes": [
+        "Transferts aéroport – hôtel – aéroport",
+        "Transport privé en 4×4 confortable et climatisé",
+        "Guide/chauffeur local",
+        "Guide local à Fès",
+        "Guide local à Marrakech",
+        "4 nuits avec petit-déjeuner en riad à Casablanca, Fès et Marrakech (2)",
+        "1 nuit en haima au camp dans le désert, en demi-pension (dîner et petit-déjeuner)",
+        "2 nuits en riad à Boulaajoul et Ouarzazate, en demi-pension (dîner et petit-déjeuner)",
+        "Balade en dromadaire dans les dunes",
+        "Soirée de musique berbère au camp",
+        "Catégorie d’hébergement au choix : standard, de charme, supérieure ou luxe"
+      ],
+      "excludes": [
+        "Vols",
+        "Déjeuners",
+        "Boissons",
+        "Droits d’entrée aux monuments",
+        "Pourboires",
+        "Dépenses personnelles",
+        "Assurance voyage",
+        "Tout ce qui n’est pas précisé dans la rubrique « Inclus »"
+      ]
+    }
+  }
+}

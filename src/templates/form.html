@@ -1,0 +1,25 @@
+<form class="form" id="{{formId}}" data-wa="{{site.whatsapp}}" data-hello="{{t.form.hello}}" data-l-tour="{{t.form.lTour}}" data-l-people="{{t.form.people}}" data-l-category="{{t.form.lCategory}}" data-l-dates="{{t.form.lDates}}" data-lang="{{lang}}" data-sending="{{t.form.sending}}" data-ok="{{t.form.ok}}" data-err="{{t.form.err}}" data-email-bad="{{t.form.emailBad}}" data-phone-bad="{{t.form.phoneBad}}"{{{tourAttr}}}>
+  <div class="ph">{{formTitle}}</div>
+  <p>{{t.form.intro}}</p>
+  <div class="row">
+    <div class="field"><label for="{{formId}}-n">{{t.form.name}}</label><input id="{{formId}}-n" name="nombre" type="text" required autocomplete="name"></div>
+    <div class="field"><label for="{{formId}}-p">{{t.form.peopleLabel}}</label><input id="{{formId}}-p" name="personas" type="number" min="1" max="30" value="2" required inputmode="numeric"></div>
+  </div>
+  <div class="row">
+    <div class="field"><label for="{{formId}}-e">{{t.form.email}}</label><input id="{{formId}}-e" name="email" type="email" autocomplete="email" inputmode="email" maxlength="200"></div>
+    <div class="field"><label for="{{formId}}-t">{{t.form.phone}}</label><input id="{{formId}}-t" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="{{t.form.phonePh}}"></div>
+  </div>
+  {{{tourSelect}}}
+  <div class="row">
+    <div class="field"><label for="{{formId}}-d">{{t.form.dates}}</label><input id="{{formId}}-d" name="fecha" type="text" placeholder="{{t.form.datesPh}}"></div>
+    <div class="field"><label for="{{formId}}-c">{{t.form.category}}</label><select id="{{formId}}-c" name="categoria">{{{categories}}}</select></div>
+  </div>
+  <div class="field"><label for="{{formId}}-m">{{t.form.message}}</label><textarea id="{{formId}}-m" name="mensaje" placeholder="{{t.form.messagePh}}"></textarea></div>
+  <div class="hp" aria-hidden="true"><label>Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+  <div class="form-actions">
+    <button class="btn btn-sun btn-block" type="submit" value="mail">{{{icon.mail}}} {{t.form.sendMail}}</button>
+    <button class="btn btn-wa btn-block" type="submit" value="wa">{{{icon.whatsapp}}} {{t.form.sendWa}}</button>
+  </div>
+  <p class="form-status" role="status" aria-live="polite" hidden></p>
+  <p class="fine">{{t.form.fine}}</p>
+</form>
