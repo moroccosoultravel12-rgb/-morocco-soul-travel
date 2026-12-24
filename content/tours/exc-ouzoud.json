@@ -23,12 +23,13 @@
       "days": [
         {
           "title": "Marrakech – Cascadas de Ouzoud – Marrakech",
-          "text": "Salimos de tu alojamiento en Marrakech en transporte privado con conductor y viajamos hacia el noreste, hacia el Atlas. El trayecto es de unos 150 o 160 kilómetros. La hora de salida se acuerda contigo al reservar.\n\nLas cascadas de Ouzoud caen unos 110 metros en varios saltos, entre acantilados rojizos y olivos. Un camino con escalones baja desde los miradores hasta la poza. Abajo, si quieres, puedes subir a una de las barcas que se acercan al agua, y por el camino es habitual ver macacos de Berbería en libertad.\n\nTienes tiempo para pasear, hacer fotos y comer por tu cuenta. Después volvemos a Marrakech en el mismo día."
+          "text": "Salimos de tu alojamiento en Marrakech en transporte privado con conductor y viajamos hacia el noreste, hacia el Atlas. El trayecto es de unos 150 o 160 kilómetros. La salida es entre las 7:30 y las 8:00.\n\nLas cascadas de Ouzoud caen unos 110 metros en varios saltos, entre acantilados rojizos y olivos. Un camino con escalones baja desde los miradores hasta la poza. Abajo, si quieres, puedes subir a una de las barcas que se acercan al agua, y por el camino es habitual ver macacos de Berbería en libertad.\n\nTienes entre dos horas y media y tres horas en Ouzoud para pasear, hacer fotos y comer por tu cuenta. Puedes hacer la visita a tu aire o con un guía local, que es opcional. Después volvemos a Marrakech en el mismo día."
         }
       ],
       "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/valle-de-ourika-desde-marrakech/\">Valle de Ourika desde Marrakech</a> o <a href=\"/tours/essaouira-desde-marrakech/\">Essaouira desde Marrakech</a>.</p>",
       "includes": [
-        "Transporte privado con conductor que habla español, inglés o francés"
+        "Transporte privado con conductor que habla español, inglés o francés",
+        "Salida entre las 7:30 y las 8:00"
       ],
       "excludes": [
         "Comidas",
@@ -56,6 +57,10 @@
         {
           "q": "¿Cuánto se tarda de Marrakech a las cascadas de Ouzoud?",
           "a": "Entre dos horas y media y tres horas por trayecto. Son unos 150 o 160 kilómetros."
+        },
+        {
+          "q": "¿A qué hora se sale y cuánto tiempo se pasa en Ouzoud?",
+          "a": "Se sale de Marrakech entre las 7:30 y las 8:00. En Ouzoud tienes entre dos horas y media y tres horas para la visita y la comida, y se vuelve a Marrakech el mismo día."
         },
         {
           "q": "¿Es difícil bajar hasta las cascadas?",
@@ -90,12 +95,13 @@
       "days": [
         {
           "title": "Marrakech – Ouzoud Waterfalls – Marrakech",
-          "text": "We leave your accommodation in Marrakech in private transport with a driver and travel north-east towards the Atlas. The drive is about 150 to 160 kilometres. The departure time is agreed with you when you book.\n\nThe Ouzoud waterfalls drop about 110 metres in several stages, between reddish cliffs and olive trees. A path with steps leads down from the viewpoints to the pool. At the bottom you can take one of the boats that go close to the water if you wish, and Barbary macaques are often seen in the wild along the way.\n\nYou have time to walk, take photos and have lunch at your own expense. Afterwards we return to Marrakech the same day."
+          "text": "We leave your accommodation in Marrakech in private transport with a driver and travel north-east towards the Atlas. The drive is about 150 to 160 kilometres. We leave between 7:30 and 8:00 am.\n\nThe Ouzoud waterfalls drop about 110 metres in several stages, between reddish cliffs and olive trees. A path with steps leads down from the viewpoints to the pool. At the bottom you can take one of the boats that go close to the water if you wish, and Barbary macaques are often seen in the wild along the way.\n\nYou have two and a half to three hours at Ouzoud to walk, take photos and have lunch at your own expense. You can explore on your own or with a local guide, which is optional. Afterwards we return to Marrakech the same day."
         }
       ],
       "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/ourika-valley-day-trip-from-marrakech/\">Ourika Valley Day Trip from Marrakech</a> or <a href=\"/en/tours/essaouira-day-trip-from-marrakech/\">Essaouira Day Trip from Marrakech</a>.</p>",
       "includes": [
-        "Private transport with a driver who speaks English, French or Spanish"
+        "Private transport with a driver who speaks English, French or Spanish",
+        "Departure between 7:30 and 8:00 am"
       ],
       "excludes": [
         "Meals",
@@ -123,6 +129,10 @@
         {
           "q": "How long is the drive from Marrakech to the Ouzoud waterfalls?",
           "a": "Between two and a half and three hours each way. The distance is about 150 to 160 kilometres."
+        },
+        {
+          "q": "What time do we leave and how long do we spend at Ouzoud?",
+          "a": "You leave Marrakech between 7:30 and 8:00 am. At Ouzoud you have two and a half to three hours for the visit and lunch, and you return to Marrakech the same day."
         },
         {
           "q": "Is it hard to walk down to the waterfalls?",
@@ -157,12 +167,13 @@
       "days": [
         {
           "title": "Marrakech – Cascades d’Ouzoud – Marrakech",
-          "text": "Nous partons de votre hébergement à Marrakech en transport privé avec chauffeur et roulons vers le nord-est, en direction de l’Atlas. Le trajet est d’environ 150 à 160 kilomètres. L’heure de départ est fixée avec vous lors de la réservation.\n\nLes cascades d’Ouzoud chutent d’environ 110 mètres en plusieurs paliers, entre des falaises rouges et des oliviers. Un chemin avec des marches descend des points de vue jusqu’au bassin. En bas, vous pouvez monter dans l’une des barques qui s’approchent de l’eau si vous le souhaitez, et il est fréquent de voir des macaques de Barbarie en liberté en chemin.\n\nVous avez le temps de vous promener, de prendre des photos et de déjeuner à vos frais. Nous rentrons ensuite à Marrakech le jour même."
+          "text": "Nous partons de votre hébergement à Marrakech en transport privé avec chauffeur et roulons vers le nord-est, en direction de l’Atlas. Le trajet est d’environ 150 à 160 kilomètres. Le départ se fait entre 7 h 30 et 8 h.\n\nLes cascades d’Ouzoud chutent d’environ 110 mètres en plusieurs paliers, entre des falaises rouges et des oliviers. Un chemin avec des marches descend des points de vue jusqu’au bassin. En bas, vous pouvez monter dans l’une des barques qui s’approchent de l’eau si vous le souhaitez, et il est fréquent de voir des macaques de Barbarie en liberté en chemin.\n\nVous avez entre deux heures et demie et trois heures à Ouzoud pour vous promener, prendre des photos et déjeuner à vos frais. La visite se fait librement ou avec un guide local, en option. Nous rentrons ensuite à Marrakech le jour même."
         }
       ],
       "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/vallee-de-l-ourika-depuis-marrakech/\">Vallée de l’Ourika depuis Marrakech</a> ou <a href=\"/fr/tours/essaouira-depuis-marrakech-en-une-journee/\">Essaouira depuis Marrakech en une journée</a>.</p>",
       "includes": [
-        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol"
+        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol",
+        "Départ entre 7 h 30 et 8 h"
       ],
       "excludes": [
         "Repas",
@@ -190,6 +201,10 @@
         {
           "q": "Combien de temps faut-il de Marrakech aux cascades d’Ouzoud ?",
           "a": "Entre deux heures et demie et trois heures par trajet, pour environ 150 à 160 kilomètres."
+        },
+        {
+          "q": "À quelle heure part-on et combien de temps reste-t-on à Ouzoud ?",
+          "a": "Le départ de Marrakech se fait entre 7 h 30 et 8 h. Vous avez entre deux heures et demie et trois heures à Ouzoud pour la visite et le déjeuner, puis vous rentrez à Marrakech le jour même."
         },
         {
           "q": "La descente jusqu’aux cascades est-elle difficile ?",
@@ -224,12 +239,13 @@
       "days": [
         {
           "title": "Marrakesch – Ouzoud-Wasserfälle – Marrakesch",
-          "text": "Wir starten an Ihrer Unterkunft in Marrakesch, im Privatfahrzeug mit Fahrer, und fahren nach Nordosten in Richtung Atlas. Die Strecke beträgt etwa 150 bis 160 Kilometer. Die Abfahrtszeit vereinbaren wir mit Ihnen bei der Buchung.\n\nDie Ouzoud-Wasserfälle stürzen etwa 110 Meter in mehreren Stufen zwischen rötlichen Felswänden und Olivenbäumen hinab. Von den Aussichtspunkten führt ein Weg mit Stufen hinunter zum Becken. Unten können Sie auf Wunsch mit einem der Boote nah an das Wasser fahren, und unterwegs sind oft frei lebende Berberaffen zu sehen.\n\nSie haben Zeit zum Spazieren, Fotografieren und für ein Mittagessen auf eigene Kosten. Danach fahren wir am selben Tag nach Marrakesch zurück."
+          "text": "Wir starten an Ihrer Unterkunft in Marrakesch, im Privatfahrzeug mit Fahrer, und fahren nach Nordosten in Richtung Atlas. Die Strecke beträgt etwa 150 bis 160 Kilometer. Abfahrt ist zwischen 7:30 und 8:00 Uhr.\n\nDie Ouzoud-Wasserfälle stürzen etwa 110 Meter in mehreren Stufen zwischen rötlichen Felswänden und Olivenbäumen hinab. Von den Aussichtspunkten führt ein Weg mit Stufen hinunter zum Becken. Unten können Sie auf Wunsch mit einem der Boote nah an das Wasser fahren, und unterwegs sind oft frei lebende Berberaffen zu sehen.\n\nIn Ouzoud haben Sie zweieinhalb bis drei Stunden Zeit zum Spazieren, Fotografieren und für ein Mittagessen auf eigene Kosten. Sie können alles allein erkunden oder mit einem lokalen Guide, der optional ist. Danach fahren wir am selben Tag nach Marrakesch zurück."
         }
       ],
       "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/ourika-tal-ab-marrakesch/\">Ourika-Tal ab Marrakesch</a> oder <a href=\"/de/tours/essaouira-ab-marrakesch/\">Essaouira ab Marrakesch</a>.</p>",
       "includes": [
-        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht"
+        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht",
+        "Abfahrt zwischen 7:30 und 8:00 Uhr"
       ],
       "excludes": [
         "Mahlzeiten",
@@ -257,6 +273,10 @@
         {
           "q": "Wie lange dauert die Fahrt von Marrakesch zu den Ouzoud-Wasserfällen?",
           "a": "Zwischen zweieinhalb und drei Stunden pro Strecke. Die Entfernung beträgt etwa 150 bis 160 Kilometer."
+        },
+        {
+          "q": "Wann geht es los und wie lange bleibt man in Ouzoud?",
+          "a": "Die Abfahrt in Marrakesch ist zwischen 7:30 und 8:00 Uhr. In Ouzoud haben Sie zweieinhalb bis drei Stunden für den Besuch und das Mittagessen, danach geht es am selben Tag zurück nach Marrakesch."
         },
         {
           "q": "Ist der Weg hinunter zu den Wasserfällen schwierig?",
