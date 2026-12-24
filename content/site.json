@@ -67,5 +67,10 @@
     "exc-fez-chefchaouen",
     "exc-fez-meknes",
     "exc-fez-ifrane"
+  ],
+  "menuTours": [
+    "merzouga-3",
+    "imperiales-marrakech-6",
+    "privado-12"
   ]
 }

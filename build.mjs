@@ -144,7 +144,6 @@ const homeParts = (l) => {
   };
 };
 const parts = Object.fromEntries(LANGS.map((l) => [l, homeParts(l)]));
-const NAV_QUESTIONS = 6; // how many questions the menu shows
 // Gives each reason, step and question on the home page its own anchor, so the menu can point to it
 const addAnchors = (html) => {
   const n = { porque: 0, como: 0, faq: 0 };
@@ -156,16 +155,14 @@ const addAnchors = (html) => {
 const navMenu = (l, anchor) => {
   const t = i18n[l], p = parts[l];
   const item = (hash, text, attr = '') => `<li><a href="${anchor}#${hash}"${attr}>${esc(text)}</a></li>`;
-  const numbered = (id, list) => list.map((x, i) => item(`${id}-${i + 1}`, x)).join('');
   const drop = (label, items) => `<li><details class="sub" name="menu"><summary>${esc(label)}${icon.chevron}</summary><ul>${items}</ul></details></li>`;
   return `<ul>${[
-    drop(t.nav.tours, item('tours', t.allTours, ' data-filter-link="all"')
-      + site.groups.filter((g) => g !== 'excursiones').map((g) => item('tours', t.groups[g], ` data-filter-link="${g}"`)).join('')
+    drop(t.nav.destinations, site.groups.filter((g) => g !== 'excursiones').map((g) => item('tours', t.groups[g], ` data-filter-link="${g}"`)).join('')
+      + item('tours', t.allTours, ' data-filter-link="all"')),
+    drop(t.nav.style, site.menuTours.map((id) => link(byId[id].path[l], byId[id].langs[l].name)).join('')
       + link(pages[l].excursions.path, t.excursionsName) + link(pages[l].excursionsFez.path, t.excursionsFezName) + link(pages[l].solo.path, t.soloName)),
-    drop(t.nav.why, numbered('porque', p.porque)),
-    drop(t.nav.how, numbered('como', p.como)),
-    drop(t.nav.about, item('sobre', p.eyebrow('sobre')) + item('fundador', `Ibrahim Alaoui · ${t.founderTitle}`) + item('opiniones', p.eyebrow('opiniones'))),
-    drop(t.nav.faq, numbered('faq', p.faq.slice(0, NAV_QUESTIONS)) + item('faq', p.eyebrow('faq'))),
+    drop(t.nav.about, item('sobre', p.eyebrow('sobre')) + item('fundador', `Ibrahim Alaoui · ${t.founderTitle}`) + item('porque', t.nav.why) + item('como', t.nav.how)
+      + item('opiniones', p.eyebrow('opiniones')) + item('faq', t.nav.faq)),
     item('contacto', t.nav.contact),
   ].join('')}</ul>`;
 };
@@ -214,10 +211,10 @@ for (const l of LANGS) {
   const main = body(l, 'home', { cards: homeOrder.map((t) => card(t, l, true)).join(''), form: form(l) });
   homeFaq[l] = parseFaq(main);
   page({
-    l, ...p, paths: pathsOf('home'), main, preload: '/img/hero.webp', quote: '#contacto', isHome: true, priority: '1.0',
+    l, ...p, paths: pathsOf('home'), main, preload: '/img/hero-sunset.webp', quote: '#contacto', isHome: true, priority: '1.0',
     graph: [organisation(l),
       { '@type': 'WebSite', '@id': abs('/#website'), url: abs('/'), name: site.name, publisher: ref(abs('/#org')), inLanguage: LANGS },
-      { '@type': 'WebPage', '@id': `${abs(p.path)}#webpage`, url: abs(p.path), name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), about: ref(abs('/#org')), primaryImageOfPage: { '@type': 'ImageObject', url: abs('/img/hero.webp') } },
+      { '@type': 'WebPage', '@id': `${abs(p.path)}#webpage`, url: abs(p.path), name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), about: ref(abs('/#org')), primaryImageOfPage: { '@type': 'ImageObject', url: abs('/img/hero-sunset.webp') } },
       { '@type': 'ItemList', name: p.listName, itemListElement: tourList(homeOrder, l) },
       faqPage(homeFaq[l], l)],
   });
