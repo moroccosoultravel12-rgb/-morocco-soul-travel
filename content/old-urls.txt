@@ -13,3 +13,11 @@
 /fr/tours /fr/#tours
 /de/tours/ /de/#tours
 /de/tours /de/#tours
+/trip/9-dias-viaje-al-desierto-tanger-a-marrakech /tours/tanger-a-marrakech-por-el-desierto/
+/trip/9-dias-viaje-al-desierto-tanger-a-marrakech/ /tours/tanger-a-marrakech-por-el-desierto/
+/trip/4-dias-viaje-de-marrakech-a-fez-por-el-desierto /tours/de-marrakech-a-fez-por-el-desierto/
+/trip/4-dias-viaje-de-marrakech-a-fez-por-el-desierto/ /tours/de-marrakech-a-fez-por-el-desierto/
+/trip/2-dias-tour-por-el-desierto-de-fez-a-merzouga /tours/fez-a-merzouga-por-el-desierto/
+/trip/2-dias-tour-por-el-desierto-de-fez-a-merzouga/ /tours/fez-a-merzouga-por-el-desierto/
+/trip/* /#tours
+/destinations/* /#tours
