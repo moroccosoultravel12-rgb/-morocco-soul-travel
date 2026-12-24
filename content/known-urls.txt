@@ -110,3 +110,7 @@
 /de/tours/chefchaouen-ab-fes/
 /de/tours/meknes-und-volubilis-ab-fes/
 /de/tours/ifrane-und-azrou-ab-fes/
+/tours/cascadas-de-ouzoud-desde-marrakech/
+/en/tours/ouzoud-waterfalls-day-trip-from-marrakech/
+/fr/tours/cascades-d-ouzoud-depuis-marrakech/
+/de/tours/ouzoud-wasserfaelle-ab-marrakesch/

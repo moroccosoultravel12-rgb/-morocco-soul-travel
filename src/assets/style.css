@@ -414,3 +414,11 @@ section{padding:clamp(68px,9vw,128px) 0}
   .js .reveal{opacity:1;transform:none}
 }
 @media print{.site-header,.wa-fab,.quote,.filters{display:none}}
+
+/* ---------- Photos inside a tour page ---------- */
+.tour-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.tour-gallery img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.tour-gallery figcaption{font-size:.88rem;line-height:1.45;color:var(--ink2);margin-top:10px}
+@media (max-width:560px){.tour-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-20px;padding-right:20px;scrollbar-width:none}.tour-gallery figure{flex:0 0 74%;scroll-snap-align:start}}
+/* The waterfall is at the left edge of this photo: keep that side when it is cropped */
+img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}

@@ -1,0 +1,280 @@
+{
+  "id": "exc-ouzoud",
+  "group": "excursiones",
+  "lastmod": "2026-12-24",
+  "related": [
+    "exc-ourika",
+    "exc-essaouira",
+    "exc-ait-ben-haddou"
+  ],
+  "langs": {
+    "es": {
+      "slug": "cascadas-de-ouzoud-desde-marrakech",
+      "name": "Cascadas de Ouzoud desde Marrakech",
+      "description": "Excursión privada de un día a las cascadas de Ouzoud desde Marrakech: 110 metros de caída, monos en libertad y paseo en barca opcional al pie.",
+      "summary": "Las cascadas de Ouzoud en un día: 110 metros de caída, monos en libertad y barcas al pie del agua.",
+      "imageAlt": "Cascadas de Ouzoud entre acantilados rojizos, con barcas y vegetación al pie",
+      "duration": "1 día",
+      "route": [
+        "Marrakech",
+        "Ouzoud",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Cascadas de Ouzoud – Marrakech",
+          "text": "Salimos de tu alojamiento en Marrakech en transporte privado con conductor y viajamos hacia el noreste, hacia el Atlas. El trayecto es de unos 150 o 160 kilómetros. La hora de salida se acuerda contigo al reservar.\n\nLas cascadas de Ouzoud caen unos 110 metros en varios saltos, entre acantilados rojizos y olivos. Un camino con escalones baja desde los miradores hasta la poza. Abajo, si quieres, puedes subir a una de las barcas que se acercan al agua, y por el camino es habitual ver macacos de Berbería en libertad.\n\nTienes tiempo para pasear, hacer fotos y comer por tu cuenta. Después volvemos a Marrakech en el mismo día."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/valle-de-ourika-desde-marrakech/\">Valle de Ourika desde Marrakech</a> o <a href=\"/tours/essaouira-desde-marrakech/\">Essaouira desde Marrakech</a>.</p>",
+      "includes": [
+        "Transporte privado con conductor que habla español, inglés o francés"
+      ],
+      "excludes": [
+        "Comidas",
+        "Paseo en barca (opcional)",
+        "Guía local (opcional)",
+        "Propinas"
+      ],
+      "seoTitle": "Excursión a las Cascadas de Ouzoud desde Marrakech",
+      "h1": "Excursión a las Cascadas de Ouzoud desde Marrakech",
+      "gallery": [
+        {
+          "alt": "Barcas al pie de las cascadas de Ouzoud",
+          "caption": "Las barcas se acercan al pie de la cascada."
+        },
+        {
+          "alt": "Macaco de Berbería sobre una rama frente a las cascadas de Ouzoud",
+          "caption": "Los monos viven en libertad junto a las cascadas."
+        },
+        {
+          "alt": "Las cascadas de Ouzoud con el agua rojiza y mucho caudal",
+          "caption": "Tras las lluvias fuertes, el agua baja con fuerza y se tiñe de rojo."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto se tarda de Marrakech a las cascadas de Ouzoud?",
+          "a": "Entre dos horas y media y tres horas por trayecto. Son unos 150 o 160 kilómetros."
+        },
+        {
+          "q": "¿Es difícil bajar hasta las cascadas?",
+          "a": "Se baja a pie por un camino con escalones, y luego hay que volver a subir. Lleva calzado cómodo. Si prefieres no bajar, hay miradores arriba."
+        },
+        {
+          "q": "¿Se ven monos en Ouzoud?",
+          "a": "Sí, es habitual ver macacos de Berbería en libertad cerca de las cascadas. Son animales salvajes: míralos a cierta distancia y no les des de comer."
+        },
+        {
+          "q": "¿Está incluido el paseo en barca?",
+          "a": "No. Es opcional y se paga allí mismo. Tampoco están incluidas las comidas, el guía local ni las propinas."
+        },
+        {
+          "q": "¿Qué idiomas habla el conductor?",
+          "a": "El conductor habla español, inglés o francés: dinos cuál prefieres al consultar."
+        }
+      ]
+    },
+    "en": {
+      "slug": "ouzoud-waterfalls-day-trip-from-marrakech",
+      "name": "Ouzoud Waterfalls Day Trip from Marrakech",
+      "description": "Private day trip from Marrakech to the Ouzoud waterfalls: a 110-metre drop, wild monkeys and an optional boat ride at the foot of the falls.",
+      "summary": "The Ouzoud waterfalls in a day: a 110-metre drop, wild monkeys and boats at the foot of the falls.",
+      "imageAlt": "Ouzoud waterfalls between reddish cliffs, with boats and greenery below",
+      "duration": "1 day",
+      "route": [
+        "Marrakech",
+        "Ouzoud",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Ouzoud Waterfalls – Marrakech",
+          "text": "We leave your accommodation in Marrakech in private transport with a driver and travel north-east towards the Atlas. The drive is about 150 to 160 kilometres. The departure time is agreed with you when you book.\n\nThe Ouzoud waterfalls drop about 110 metres in several stages, between reddish cliffs and olive trees. A path with steps leads down from the viewpoints to the pool. At the bottom you can take one of the boats that go close to the water if you wish, and Barbary macaques are often seen in the wild along the way.\n\nYou have time to walk, take photos and have lunch at your own expense. Afterwards we return to Marrakech the same day."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/ourika-valley-day-trip-from-marrakech/\">Ourika Valley Day Trip from Marrakech</a> or <a href=\"/en/tours/essaouira-day-trip-from-marrakech/\">Essaouira Day Trip from Marrakech</a>.</p>",
+      "includes": [
+        "Private transport with a driver who speaks English, French or Spanish"
+      ],
+      "excludes": [
+        "Meals",
+        "Boat ride (optional)",
+        "Local guide (optional)",
+        "Tips"
+      ],
+      "seoTitle": "Ouzoud Waterfalls Day Trip from Marrakech | Private",
+      "h1": "Ouzoud Waterfalls Day Trip from Marrakech",
+      "gallery": [
+        {
+          "alt": "Boats at the foot of the Ouzoud waterfalls",
+          "caption": "Boats go close to the foot of the falls."
+        },
+        {
+          "alt": "Barbary macaque on a branch in front of the Ouzoud waterfalls",
+          "caption": "Monkeys live in the wild beside the falls."
+        },
+        {
+          "alt": "The Ouzoud waterfalls running red and very full",
+          "caption": "After heavy rain the falls run strong and turn red."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How long is the drive from Marrakech to the Ouzoud waterfalls?",
+          "a": "Between two and a half and three hours each way. The distance is about 150 to 160 kilometres."
+        },
+        {
+          "q": "Is it hard to walk down to the waterfalls?",
+          "a": "You walk down a path with steps, and then you have to climb back up. Wear comfortable shoes. If you would rather not go down, there are viewpoints at the top."
+        },
+        {
+          "q": "Can you see monkeys at Ouzoud?",
+          "a": "Yes, Barbary macaques are often seen in the wild near the falls. They are wild animals, so watch them from a short distance and do not feed them."
+        },
+        {
+          "q": "Is the boat ride included?",
+          "a": "No. It is optional and you pay for it there. Meals, a local guide and tips are not included either."
+        },
+        {
+          "q": "What languages does the driver speak?",
+          "a": "The driver speaks English, French or Spanish: tell us which you prefer when you enquire."
+        }
+      ]
+    },
+    "fr": {
+      "slug": "cascades-d-ouzoud-depuis-marrakech",
+      "name": "Cascades d’Ouzoud depuis Marrakech",
+      "description": "Excursion privée d’une journée aux cascades d’Ouzoud depuis Marrakech : 110 mètres de chute, singes en liberté et tour en barque en option.",
+      "summary": "Les cascades d’Ouzoud en une journée : 110 mètres de chute, singes en liberté et barques au pied de l’eau.",
+      "imageAlt": "Cascades d’Ouzoud entre des falaises rouges, avec barques et végétation en contrebas",
+      "duration": "1 jour",
+      "route": [
+        "Marrakech",
+        "Ouzoud",
+        "Marrakech"
+      ],
+      "days": [
+        {
+          "title": "Marrakech – Cascades d’Ouzoud – Marrakech",
+          "text": "Nous partons de votre hébergement à Marrakech en transport privé avec chauffeur et roulons vers le nord-est, en direction de l’Atlas. Le trajet est d’environ 150 à 160 kilomètres. L’heure de départ est fixée avec vous lors de la réservation.\n\nLes cascades d’Ouzoud chutent d’environ 110 mètres en plusieurs paliers, entre des falaises rouges et des oliviers. Un chemin avec des marches descend des points de vue jusqu’au bassin. En bas, vous pouvez monter dans l’une des barques qui s’approchent de l’eau si vous le souhaitez, et il est fréquent de voir des macaques de Barbarie en liberté en chemin.\n\nVous avez le temps de vous promener, de prendre des photos et de déjeuner à vos frais. Nous rentrons ensuite à Marrakech le jour même."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/vallee-de-l-ourika-depuis-marrakech/\">Vallée de l’Ourika depuis Marrakech</a> ou <a href=\"/fr/tours/essaouira-depuis-marrakech-en-une-journee/\">Essaouira depuis Marrakech en une journée</a>.</p>",
+      "includes": [
+        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol"
+      ],
+      "excludes": [
+        "Repas",
+        "Tour en barque (en option)",
+        "Guide local (en option)",
+        "Pourboires"
+      ],
+      "seoTitle": "Excursion aux cascades d’Ouzoud depuis Marrakech",
+      "h1": "Excursion aux cascades d’Ouzoud depuis Marrakech",
+      "gallery": [
+        {
+          "alt": "Barques au pied des cascades d’Ouzoud",
+          "caption": "Les barques s’approchent du pied de la cascade."
+        },
+        {
+          "alt": "Macaque de Barbarie sur une branche devant les cascades d’Ouzoud",
+          "caption": "Les singes vivent en liberté près des cascades."
+        },
+        {
+          "alt": "Les cascades d’Ouzoud en crue, avec une eau rouge",
+          "caption": "Après de fortes pluies, l’eau descend avec force et devient rouge."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien de temps faut-il de Marrakech aux cascades d’Ouzoud ?",
+          "a": "Entre deux heures et demie et trois heures par trajet, pour environ 150 à 160 kilomètres."
+        },
+        {
+          "q": "La descente jusqu’aux cascades est-elle difficile ?",
+          "a": "On descend à pied par un chemin avec des marches, puis il faut remonter. Prévoyez des chaussures confortables. Si vous préférez ne pas descendre, il y a des points de vue en haut."
+        },
+        {
+          "q": "Peut-on voir des singes à Ouzoud ?",
+          "a": "Oui, il est fréquent de voir des macaques de Barbarie en liberté près des cascades. Ce sont des animaux sauvages : observez-les à une certaine distance et ne les nourrissez pas."
+        },
+        {
+          "q": "Le tour en barque est-il compris ?",
+          "a": "Non. Il est en option et se paie sur place. Les repas, le guide local et les pourboires ne sont pas compris non plus."
+        },
+        {
+          "q": "Quelles langues parle le chauffeur ?",
+          "a": "Le chauffeur parle français, anglais ou espagnol : indiquez-nous votre préférence lors de votre demande."
+        }
+      ]
+    },
+    "de": {
+      "slug": "ouzoud-wasserfaelle-ab-marrakesch",
+      "name": "Ouzoud-Wasserfälle ab Marrakesch",
+      "description": "Privater Tagesausflug ab Marrakesch zu den Ouzoud-Wasserfällen: 110 Meter Fallhöhe, frei lebende Affen und Bootsfahrt auf Wunsch.",
+      "summary": "Die Ouzoud-Wasserfälle an einem Tag: 110 Meter Fallhöhe, frei lebende Affen und Boote am Fuß der Fälle.",
+      "imageAlt": "Ouzoud-Wasserfälle zwischen rötlichen Felswänden, unten Boote und viel Grün",
+      "duration": "1 Tag",
+      "route": [
+        "Marrakesch",
+        "Ouzoud",
+        "Marrakesch"
+      ],
+      "days": [
+        {
+          "title": "Marrakesch – Ouzoud-Wasserfälle – Marrakesch",
+          "text": "Wir starten an Ihrer Unterkunft in Marrakesch, im Privatfahrzeug mit Fahrer, und fahren nach Nordosten in Richtung Atlas. Die Strecke beträgt etwa 150 bis 160 Kilometer. Die Abfahrtszeit vereinbaren wir mit Ihnen bei der Buchung.\n\nDie Ouzoud-Wasserfälle stürzen etwa 110 Meter in mehreren Stufen zwischen rötlichen Felswänden und Olivenbäumen hinab. Von den Aussichtspunkten führt ein Weg mit Stufen hinunter zum Becken. Unten können Sie auf Wunsch mit einem der Boote nah an das Wasser fahren, und unterwegs sind oft frei lebende Berberaffen zu sehen.\n\nSie haben Zeit zum Spazieren, Fotografieren und für ein Mittagessen auf eigene Kosten. Danach fahren wir am selben Tag nach Marrakesch zurück."
+        }
+      ],
+      "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/ourika-tal-ab-marrakesch/\">Ourika-Tal ab Marrakesch</a> oder <a href=\"/de/tours/essaouira-ab-marrakesch/\">Essaouira ab Marrakesch</a>.</p>",
+      "includes": [
+        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht"
+      ],
+      "excludes": [
+        "Mahlzeiten",
+        "Bootsfahrt (optional)",
+        "Lokaler Guide (optional)",
+        "Trinkgelder"
+      ],
+      "seoTitle": "Tagesausflug Ouzoud-Wasserfälle ab Marrakesch",
+      "h1": "Tagesausflug Ouzoud-Wasserfälle ab Marrakesch",
+      "gallery": [
+        {
+          "alt": "Boote am Fuß der Ouzoud-Wasserfälle",
+          "caption": "Die Boote fahren nah an den Fuß der Fälle."
+        },
+        {
+          "alt": "Berberaffe auf einem Ast vor den Ouzoud-Wasserfällen",
+          "caption": "Die Affen leben frei in der Nähe der Fälle."
+        },
+        {
+          "alt": "Die Ouzoud-Wasserfälle mit viel rotem Wasser",
+          "caption": "Nach starkem Regen führen die Fälle viel Wasser und färben sich rot."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie lange dauert die Fahrt von Marrakesch zu den Ouzoud-Wasserfällen?",
+          "a": "Zwischen zweieinhalb und drei Stunden pro Strecke. Die Entfernung beträgt etwa 150 bis 160 Kilometer."
+        },
+        {
+          "q": "Ist der Weg hinunter zu den Wasserfällen schwierig?",
+          "a": "Sie gehen zu Fuß über einen Weg mit Stufen hinunter und müssen danach wieder hinauf. Tragen Sie bequeme Schuhe. Wenn Sie nicht hinuntergehen möchten, gibt es oben Aussichtspunkte."
+        },
+        {
+          "q": "Kann man in Ouzoud Affen sehen?",
+          "a": "Ja, in der Nähe der Fälle sind oft frei lebende Berberaffen zu sehen. Es sind Wildtiere: Beobachten Sie sie mit etwas Abstand und füttern Sie sie nicht."
+        },
+        {
+          "q": "Ist die Bootsfahrt enthalten?",
+          "a": "Nein. Sie ist optional und wird vor Ort bezahlt. Mahlzeiten, ein lokaler Guide und Trinkgelder sind ebenfalls nicht enthalten."
+        },
+        {
+          "q": "Welche Sprachen spricht der Fahrer?",
+          "a": "Der Fahrer spricht Englisch, Französisch oder Spanisch: Nennen Sie uns bei Ihrer Anfrage Ihre bevorzugte Sprache."
+        }
+      ]
+    }
+  }
+}

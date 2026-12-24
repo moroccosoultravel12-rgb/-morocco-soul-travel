@@ -33,6 +33,7 @@
     "exc-merzouga-2",
     "exc-ourika",
     "exc-essaouira",
+    "exc-ouzoud",
     "exc-fez-chefchaouen",
     "exc-fez-meknes",
     "exc-fez-ifrane"
@@ -58,6 +59,7 @@
   ],
   "excursionsPage": [
     "exc-essaouira",
+    "exc-ouzoud",
     "exc-ourika",
     "exc-ait-ben-haddou",
     "exc-merzouga-2"

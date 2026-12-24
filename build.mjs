@@ -232,6 +232,7 @@ for (const x of tours) for (const l of LANGS) {
     price: c.price ?? t.defaultPrice, route: c.route.join(' → '), pills: c.route.slice(0, 3).map((s) => `<span>${esc(s)}</span>`).join(''),
     points: c.points ? `<ul class="quote-points">${li(c.points)}</ul>` : '',
     waTour: urlenc(t.waTour.replace('{name}', c.name)), mailSubject: urlenc(c.name), days, routeLinks: c.routeLinksHtml ?? '',
+    gallery: c.gallery ? `<div class="tour-gallery">${c.gallery.map((g, i) => `<figure><img src="/img/tours/${x.id}-${i + 1}.webp" alt="${esc(g.alt)}" width="720" height="960" loading="lazy" decoding="async"><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>` : '',
     faq: c.faq ? `<section class="block faq-tour" style="padding:0"><h2>${esc(x.group === 'excursiones' ? t.faqTitleExcursion : t.faqTitleTour)}</h2><div class="faq-list">${c.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div></section>` : '', includes: li(c.includes), excludes: li(c.excludes),
     note: c.note ? `<div class="callout"><span class="ct">${esc(t.note)}:</span> ${esc(c.note)}</div>` : '',
     form: form(l, x), soloUrl: pages[l].solo.path, related: x.related.map((r) => card(byId[r], l, false)).join(''),
@@ -241,7 +242,7 @@ for (const x of tours) for (const l of LANGS) {
     preload: image, quote: '#pedir', lastmod: x.lastmod, priority: site.featured.includes(x.id) ? '0.9' : '0.6',
     graph: [organisation(l),
       breadcrumb(url, [[t.homeName, abs(homeOf(l))], [crumbName, abs(crumbHref)], [c.name, url]]),
-      { '@type': 'TouristTrip', '@id': `${url}#trip`, name: c.name, description: c.summary, url, inLanguage: l, image: [abs(image)], provider: ref(abs('/#org')), itinerary: { '@type': 'ItemList', numberOfItems: c.days.length, itemListElement: c.days.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: `${t.day} ${i + 1}: ${d.title}`, description: d.text })) } },
+      { '@type': 'TouristTrip', '@id': `${url}#trip`, name: c.name, description: c.summary, url, inLanguage: l, image: [image, ...(c.gallery ?? []).map((g, i) => `/img/tours/${x.id}-${i + 1}.webp`)].map(abs), provider: ref(abs('/#org')), itinerary: { '@type': 'ItemList', numberOfItems: c.days.length, itemListElement: c.days.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: `${t.day} ${i + 1}: ${d.title}`, description: d.text })) } },
       { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description: c.description, inLanguage: l, isPartOf: ref(abs('/#website')), mainEntity: ref(`${url}#trip`), breadcrumb: ref(`${url}#breadcrumb`), primaryImageOfPage: { '@type': 'ImageObject', url: abs(image) } },
       ...(c.faq ? [faqPage(c.faq.map((f) => [f.q, f.a]), l, `${url}#faq`)] : [])],
   });
