@@ -134,6 +134,7 @@ section{padding:clamp(68px,9vw,128px) 0}
 .tile{position:relative;display:block;overflow:hidden;text-decoration:none;color:#fff;background:var(--deep);isolation:isolate}
 .tile:first-child{grid-row:span 2}
 .tile img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.4s var(--ease)}
+.tile[data-filter-link=marrakech] img{object-position:50% 34%}
 .tile[data-filter-link=fez] img{object-position:50% 12%}
 .tile:hover img{transform:scale(1.05)}
 .tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(30,8,4,0) 48%,rgba(30,8,4,.42) 70%,rgba(30,8,4,.82) 100%)}
