@@ -434,3 +434,10 @@ img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}
 .group-route .note{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:.93rem}
 .group-route .note a{font-weight:600;text-underline-offset:4px}
 @media (max-width:900px){.group-routes{grid-template-columns:1fr;gap:52px}}
+.group-incl .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,88px);align-items:center}
+.group-incl img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.group-incl h2{font-size:clamp(1.7rem,3vw,2.5rem)}
+.incl-list{margin-top:28px}
+.incl-list li{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--line)}
+.incl-list li::before{content:"";flex:0 0 7px;height:13px;margin:5px 4px 0;border:solid var(--accent);border-width:0 1.8px 1.8px 0;transform:rotate(45deg)}
+@media (max-width:760px){.group-incl .wrap{grid-template-columns:1fr}}

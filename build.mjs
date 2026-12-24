@@ -269,7 +269,7 @@ for (const l of LANGS) {
   const main = body(l, 'group', { waGroup: urlenc(t.waGroup) });
   const routes = [...main.matchAll(/<article class="group-route">.*?<h3>(.*?)<\/h3>/gs)].map((m) => m[1]);
   page({
-    l, ...p, paths: pathsOf('group'), main, preload: `/img/tours/${site.groupPage[0]}.webp`, ogImage: `/img/tours/${site.groupPage[0]}-og.jpg`, priority: '0.8',
+    l, ...p, paths: pathsOf('group'), main, preload: '/img/tours/group.webp', ogImage: '/img/tours/group-og.jpg', priority: '0.8',
     graph: [breadcrumb(url, [[t.homeName, abs(homeOf(l))], [t.groupName, url]]),
       { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), breadcrumb: ref(`${url}#breadcrumb`),
         mainEntity: { '@type': 'ItemList', itemListElement: routes.map((name, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristTrip', name: `${t.groupName}: ${name}`, provider: ref(abs('/#org')) } })) } },

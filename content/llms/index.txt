@@ -13,7 +13,7 @@ Morocco Soul Travel organises private, customised tours in Morocco. The tours on
 - Location: based in Marrakech, tours across all of Morocco
 - Guides: multilingual local guides; the client states the preferred language when enquiring
 - Accommodation categories: standard, charming (con encanto), superior, luxury; riads and desert camps (haima)
-- Booking: request by WhatsApp, email or the form on the website; payment at the meeting point, no upfront payment
+- Booking: request by WhatsApp, email or the form on the website; payment at the meeting point, no upfront payment on private tours; group tours need a small deposit
 - Prices: personalised quote by dates, group size and accommodation category (no fixed public price list)
 - Contact: WhatsApp and phone {{site.phone}}, email {{site.email}}, available 24/7
 - Reviews: https://www.tripadvisor.com/Attraction_Review-g293737-d33969142-Reviews-Morocco_soul_travel-Tangier_Tanger_Tetouan_Al_Hoceima.html
