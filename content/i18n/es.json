@@ -109,5 +109,7 @@
   "soloLink": "¿Viajas solo? Mira nuestros tours para viajeros solos",
   "waSolo": "Hola, viajo solo/a y me interesa un tour por Marruecos",
   "excursionsFezName": "Excursiones desde Fez",
-  "guideExtra": "El conductor habla español, inglés o francés. El guía local es opcional: pídelo al consultar."
+  "guideExtra": "El conductor habla español, inglés o francés. El guía local es opcional: pídelo al consultar.",
+  "groupName": "Tours en grupo",
+  "waGroup": "Hola, me interesa un tour en grupo al desierto"
 }

@@ -114,3 +114,7 @@
 /en/tours/ouzoud-waterfalls-day-trip-from-marrakech/
 /fr/tours/cascades-d-ouzoud-depuis-marrakech/
 /de/tours/ouzoud-wasserfaelle-ab-marrakesch/
+/tours-en-grupo-marruecos/
+/en/morocco-group-tours/
+/fr/circuits-en-groupe-maroc/
+/de/gruppenreisen-marokko/

@@ -109,5 +109,7 @@
   "soloLink": "Travelling alone? See our tours for solo travellers",
   "waSolo": "Hello, I'm travelling solo and I'm interested in a tour of Morocco",
   "excursionsFezName": "Day trips from Fez",
-  "guideExtra": "Your driver speaks English, French or Spanish. A local guide is optional: ask when you enquire."
+  "guideExtra": "Your driver speaks English, French or Spanish. A local guide is optional: ask when you enquire.",
+  "groupName": "Group tours",
+  "waGroup": "Hello, I'm interested in a group tour to the desert"
 }

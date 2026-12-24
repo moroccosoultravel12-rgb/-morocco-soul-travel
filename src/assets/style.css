@@ -422,3 +422,15 @@ section{padding:clamp(68px,9vw,128px) 0}
 @media (max-width:560px){.tour-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-20px;padding-right:20px;scrollbar-width:none}.tour-gallery figure{flex:0 0 74%;scroll-snap-align:start}}
 /* The waterfall is at the left edge of this photo: keep that side when it is cropped */
 img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}
+
+/* ---------- Group tours ---------- */
+.group-routes{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px}
+.group-route{display:flex;flex-direction:column}
+.group-route img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.group-route h3{font-size:1.45rem;line-height:1.25;margin-top:22px}
+.group-route ol{margin:16px 0 20px}
+.group-route li{padding:14px 0;border-top:1px solid var(--line);color:var(--ink2)}
+.group-route b{display:block;color:var(--accent);font-weight:600;font-size:.92rem}
+.group-route .note{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:.93rem}
+.group-route .note a{font-weight:600;text-underline-offset:4px}
+@media (max-width:900px){.group-routes{grid-template-columns:1fr;gap:52px}}

@@ -109,5 +109,7 @@
   "soloLink": "Vous voyagez en solo ? Découvrez nos circuits pour voyageurs en solo",
   "waSolo": "Bonjour, je voyage en solo et un circuit au Maroc m’intéresse",
   "excursionsFezName": "Excursions depuis Fès",
-  "guideExtra": "Votre chauffeur parle français, anglais ou espagnol. Le guide local est en option : demandez-le lors de votre demande de devis."
+  "guideExtra": "Votre chauffeur parle français, anglais ou espagnol. Le guide local est en option : demandez-le lors de votre demande de devis.",
+  "groupName": "Circuits en groupe",
+  "waGroup": "Bonjour, un circuit en groupe dans le désert m’intéresse"
 }

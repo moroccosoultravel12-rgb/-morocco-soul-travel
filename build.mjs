@@ -130,7 +130,7 @@ const footerTours = (l) => {
   const block = (g) => `<p class="fh">${esc(t.groups[g])}</p><ul>${inGroup(g).map((x) => link(x.path[l], x.langs[l].name)).join('')}</ul>`;
   const [first, ...rest] = site.groups.filter((g) => g !== 'excursiones');
   return `      <div>${block(first)}</div>\n      <div>${rest.map(block).join('')}</div>\n`
-    + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`).replace(/<\/ul>$/, `${link(pages[l].excursionsFez.path, t.excursionsFezName)}${link(pages[l].solo.path, t.soloName)}</ul>`)}`;
+    + `      <div>${block('excursiones').replace(esc(t.groups.excursiones), `<a href="${pages[l].excursions.path}">${esc(t.groups.excursiones)}</a>`).replace(/<\/ul>$/, `${link(pages[l].excursionsFez.path, t.excursionsFezName)}${link(pages[l].group.path, t.groupName)}${link(pages[l].solo.path, t.soloName)}</ul>`)}`;
 };
 
 // ---------- top menu: the lists under each arrow are read from the home page itself, so they always match it
@@ -160,7 +160,7 @@ const navMenu = (l, anchor) => {
     drop(t.nav.destinations, site.groups.filter((g) => g !== 'excursiones').map((g) => item('tours', t.groups[g], ` data-filter-link="${g}"`)).join('')
       + item('tours', t.allTours, ' data-filter-link="all"')),
     drop(t.nav.style, site.menuTours.map((id) => link(byId[id].path[l], byId[id].langs[l].name)).join('')
-      + link(pages[l].excursions.path, t.excursionsName) + link(pages[l].excursionsFez.path, t.excursionsFezName) + link(pages[l].solo.path, t.soloName)),
+      + link(pages[l].excursions.path, t.excursionsName) + link(pages[l].excursionsFez.path, t.excursionsFezName) + link(pages[l].group.path, t.groupName) + link(pages[l].solo.path, t.soloName)),
     drop(t.nav.about, item('sobre', p.eyebrow('sobre')) + item('fundador', `Ibrahim Alaoui · ${t.founderTitle}`) + item('porque', t.nav.why) + item('como', t.nav.how)
       + item('opiniones', p.eyebrow('opiniones')) + item('faq', t.nav.faq)),
     item('contacto', t.nav.contact),
@@ -263,6 +263,20 @@ for (const l of LANGS) {
   });
 }
 
+// ---------- group tours: three fixed routes, written in content/pages/<language>/group.html
+for (const l of LANGS) {
+  const p = pages[l].group, url = abs(p.path), t = i18n[l];
+  const main = body(l, 'group', { waGroup: urlenc(t.waGroup) });
+  const routes = [...main.matchAll(/<article class="group-route">.*?<h3>(.*?)<\/h3>/gs)].map((m) => m[1]);
+  page({
+    l, ...p, paths: pathsOf('group'), main, preload: `/img/tours/${site.groupPage[0]}.webp`, ogImage: `/img/tours/${site.groupPage[0]}-og.jpg`, priority: '0.8',
+    graph: [breadcrumb(url, [[t.homeName, abs(homeOf(l))], [t.groupName, url]]),
+      { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: p.title, description: p.description, inLanguage: l, isPartOf: ref(abs('/#website')), breadcrumb: ref(`${url}#breadcrumb`),
+        mainEntity: { '@type': 'ItemList', itemListElement: routes.map((name, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'TouristTrip', name: `${t.groupName}: ${name}`, provider: ref(abs('/#org')) } })) } },
+      faqPage(parseFaq(main), l, `${url}#faq`)],
+  });
+}
+
 // ---------- day trips, privacy, 404
 for (const hub of ['excursions', 'excursionsFez']) for (const l of LANGS) {
   const p = pages[l][hub], url = abs(p.path), list = site[`${hub}Page`].map((id) => byId[id]);
@@ -289,7 +303,7 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
 let index = render(read('content/llms/index.txt'), { site, count }, true);
 for (const l of ['en', 'es', 'de', 'fr']) {
   const t = i18n[l], p = pages[l];
-  index += `## ${LANG_NAMES[l]}\n\n- [Home](${abs(p.home.path)})${l === 'en' ? ': overview, FAQ and contact' : ''}\n- [${t.excursionsName}](${abs(p.excursions.path)}): ${p.excursions.description}\n- [${t.excursionsFezName}](${abs(p.excursionsFez.path)}): ${p.excursionsFez.description}\n- [${t.soloName}](${abs(p.solo.path)}): ${p.solo.description}\n`
+  index += `## ${LANG_NAMES[l]}\n\n- [Home](${abs(p.home.path)})${l === 'en' ? ': overview, FAQ and contact' : ''}\n- [${t.excursionsName}](${abs(p.excursions.path)}): ${p.excursions.description}\n- [${t.excursionsFezName}](${abs(p.excursionsFez.path)}): ${p.excursionsFez.description}\n- [${t.groupName}](${abs(p.group.path)}): ${p.group.description}\n- [${t.soloName}](${abs(p.solo.path)}): ${p.solo.description}\n`
     + homeOrder.map((x) => `- [${x.langs[l].name}](${abs(x.path[l])}): ${x.langs[l].description}\n`).join('')
     + `\nFull text${l === 'en' ? ' of all tours in English' : ''}: ${abs(`/llms-full.${l}.txt`)}\n${l === 'fr' ? '' : '\n'}`;
   const blocks = homeOrder.map((x) => {
@@ -304,7 +318,7 @@ for (const l of ['en', 'es', 'de', 'fr']) {
 write('llms.txt', index);
 
 // ---------- permanent redirects: addresses of the older website, and page addresses typed without the final slash
-const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'excursionsFez', 'solo', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
+const pagePaths = [...tours.map((t) => t.path), ...['home', 'excursions', 'excursionsFez', 'solo', 'group', 'privacy'].map(pathsOf)].flatMap((p) => Object.values(p)).filter((p) => p !== '/');
 // Rules with * go last: Cloudflare counts every rule after the first * towards a limit of 100 and then refuses to publish
 const redirects = [...read('content/old-urls.txt').split('\n').filter((x) => x.startsWith('/')).map((x) => `${x} 301`),
   ...pagePaths.map((p) => `${p.slice(0, -1)} ${p} 301`)];
