@@ -1,7 +1,7 @@
 {
   "id": "zagora-2",
   "group": "marrakech",
-  "lastmod": "2026-12-23",
+  "lastmod": "2026-12-24",
   "related": [
     "merzouga-5",
     "marrakech-fez-4",
@@ -13,7 +13,7 @@
       "name": "Marrakech al desierto de Zagora",
       "description": "Escapada de 2 días desde Marrakech al desierto de Zagora: Ait Ben Haddou, paseo en dromedario y noche en haima. Tour privado con guía local.",
       "summary": "La escapada más corta al desierto: Alto Atlas, Ait Ben Haddou y una noche en haima en las dunas de Zagora.",
-      "imageAlt": "Sombras de una caravana de dromedarios sobre las dunas al atardecer",
+      "imageAlt": "Campamento de haimas blancas entre dunas al atardecer",
       "duration": "2 días",
       "route": [
         "Marrakech",
@@ -66,6 +66,12 @@
           "q": "¿Se visita Ait Ben Haddou de camino a Zagora?",
           "a": "Sí. El primer día se cruza el Alto Atlas y se visita la kasbah de Ait Ben Haddou, Patrimonio de la Humanidad. El segundo día se vuelve por Ouarzazate, con visita opcional a la kasbah de Taourirt o a los estudios de cine."
         }
+      ],
+      "gallery": [
+        {
+          "alt": "Viajera caminando por una alfombra entre faroles, en el desierto",
+          "caption": "Alfombras y faroles entre las dunas."
+        }
       ]
     },
     "en": {
@@ -73,7 +79,7 @@
       "name": "2-Day Marrakech to Zagora Desert Tour",
       "description": "2-day escape from Marrakech to the Zagora desert: Ait Ben Haddou, a dromedary ride and a night in a Berber tent. Private tour with a local guide.",
       "summary": "The shortest escape to the desert: the High Atlas, Ait Ben Haddou and a night in a haima (Berber tent) among the Zagora dunes.",
-      "imageAlt": "Shadows of a dromedary caravan on the dunes at sunset",
+      "imageAlt": "Camp of white tents among the dunes at dusk",
       "duration": "2 days",
       "route": [
         "Marrakech",
@@ -126,6 +132,12 @@
           "q": "Do you visit Ait Ben Haddou on the way to Zagora?",
           "a": "Yes. On day 1 you cross the High Atlas and visit the kasbah of Ait Ben Haddou, a World Heritage Site. On day 2 you return via Ouarzazate, where Taourirt Kasbah or the film studios are optional visits."
         }
+      ],
+      "gallery": [
+        {
+          "alt": "Traveller walking along a carpet between lanterns in the desert",
+          "caption": "Carpets and lanterns among the dunes."
+        }
       ]
     },
     "de": {
@@ -134,7 +146,7 @@
       "seoTitle": "2 Tage Wüstentour von Marrakesch nach Zagora",
       "description": "2-Tages-Ausflug ab Marrakesch in die Wüste Zagora: Ait Ben Haddou, Dromedartour und Nacht im Zelt. Privattour mit lokaler Reiseleitung.",
       "summary": "Der kürzeste Ausflug in die Wüste: Hoher Atlas, Ait Ben Haddou und eine Nacht in der Haima (Berberzelt) in den Dünen von Zagora.",
-      "imageAlt": "Schatten einer Dromedarkarawane auf den Dünen bei Sonnenuntergang",
+      "imageAlt": "Camp mit weißen Zelten zwischen Dünen in der Abenddämmerung",
       "duration": "2 Tage",
       "route": [
         "Marrakesch",
@@ -186,6 +198,12 @@
           "q": "Besucht man auf dem Weg nach Zagora Ait Ben Haddou?",
           "a": "Ja. Am ersten Tag überqueren Sie den Hohen Atlas und besuchen die Kasbah von Ait Ben Haddou, die zum Weltkulturerbe gehört. Am zweiten Tag geht es über Ouarzazate zurück, wahlweise mit Besuch der Kasbah Taourirt oder der Filmstudios."
         }
+      ],
+      "gallery": [
+        {
+          "alt": "Reisende auf einem Teppich zwischen Laternen in der Wüste",
+          "caption": "Teppiche und Laternen zwischen den Dünen."
+        }
       ]
     },
     "fr": {
@@ -194,7 +212,7 @@
       "seoTitle": "Excursion de 2 jours de Marrakech au désert de Zagora",
       "description": "Escapade de 2 jours de Marrakech au désert de Zagora : Aït Ben Haddou, balade en dromadaire et nuit en haima. Circuit privé avec guide local.",
       "summary": "L’escapade la plus courte vers le désert : Haut Atlas, Aït Ben Haddou et une nuit en haima (tente berbère) dans les dunes de Zagora.",
-      "imageAlt": "Ombres d’une caravane de dromadaires sur les dunes au coucher du soleil",
+      "imageAlt": "Camp de tentes blanches au milieu des dunes au crépuscule",
       "duration": "2 jours",
       "route": [
         "Marrakech",
@@ -245,6 +263,12 @@
         {
           "q": "Visite-t-on Aït Ben Haddou sur la route de Zagora ?",
           "a": "Oui. Le premier jour, vous traversez le Haut Atlas et visitez la kasbah d’Aït Ben Haddou, classée au patrimoine mondial. Le deuxième jour, le retour passe par Ouarzazate, avec la visite facultative de la kasbah de Taourirt ou des studios de cinéma."
+        }
+      ],
+      "gallery": [
+        {
+          "alt": "Voyageuse marchant sur un tapis entre des lanternes, dans le désert",
+          "caption": "Tapis et lanternes au milieu des dunes."
         }
       ]
     }

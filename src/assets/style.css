@@ -447,3 +447,5 @@ img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}
 .group-photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .group-photos figcaption{font-size:.92rem;color:var(--ink2);margin-top:12px}
 @media (max-width:760px){.group-photos .pair{grid-template-columns:1fr 1fr}}
+.tour-gallery figure:only-child{grid-column:1/-1;max-width:440px}
+@media (max-width:560px){.tour-gallery figure:only-child{flex:1 0 100%}}
