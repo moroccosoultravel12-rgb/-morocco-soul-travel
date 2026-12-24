@@ -30,13 +30,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/chefchaouen-desde-fez/\">Chefchaouen desde Fez</a> o <a href=\"/tours/ifrane-y-azrou-desde-fez/\">Ifrane y Azrou desde Fez</a>.</p>",
       "includes": [
-        "Transporte privado con conductor",
+        "Transporte privado con conductor que habla español, inglés o francés",
         "Salida a las 8:30"
       ],
       "excludes": [
         "Comidas",
         "Entradas",
-        "Guía local para las visitas",
+        "Guía local en la ciudad (opcional)",
         "Propinas"
       ],
       "seoTitle": "Excursión a Meknes y Volubilis desde Fez",
@@ -57,6 +57,10 @@
         {
           "q": "¿Están incluidas las entradas?",
           "a": "No. Las entradas, las comidas y las propinas no están incluidas. El precio incluye el transporte privado con conductor."
+        },
+        {
+          "q": "¿Qué idiomas habla el conductor?",
+          "a": "El conductor habla español, inglés o francés: dinos cuál prefieres al consultar. El guía local en la ciudad es opcional y se añade si lo pides."
         }
       ]
     },
@@ -81,13 +85,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/chefchaouen-day-trip-from-fez/\">Chefchaouen Day Trip from Fez</a> or <a href=\"/en/tours/ifrane-and-azrou-day-trip-from-fez/\">Ifrane and Azrou Day Trip from Fez</a>.</p>",
       "includes": [
-        "Private transport with driver",
+        "Private transport with a driver who speaks English, French or Spanish",
         "Departure at 8:30 am"
       ],
       "excludes": [
         "Meals",
         "Entrance fees",
-        "Local guide for the visits",
+        "Local city guide (optional)",
         "Tips"
       ],
       "seoTitle": "Meknes and Volubilis Day Trip from Fez",
@@ -108,6 +112,10 @@
         {
           "q": "Are entrance fees included?",
           "a": "No. Entrance fees, meals and tips are not included. The price covers private transport with a driver."
+        },
+        {
+          "q": "What languages does the driver speak?",
+          "a": "The driver speaks English, French or Spanish: tell us which you prefer when you enquire. A local city guide is optional and can be added on request."
         }
       ]
     },
@@ -132,13 +140,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/chefchaouen-depuis-fes-en-une-journee/\">Chefchaouen depuis Fès en une journée</a> ou <a href=\"/fr/tours/ifrane-et-azrou-depuis-fes/\">Ifrane et Azrou depuis Fès</a>.</p>",
       "includes": [
-        "Transport privé avec chauffeur",
+        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol",
         "Départ à 8 h 30"
       ],
       "excludes": [
         "Repas",
         "Droits d’entrée",
-        "Guide local pour les visites",
+        "Guide local en ville (en option)",
         "Pourboires"
       ],
       "seoTitle": "Excursion à Meknès et Volubilis depuis Fès",
@@ -159,6 +167,10 @@
         {
           "q": "Les droits d’entrée sont-ils compris ?",
           "a": "Non. Les droits d’entrée, les repas et les pourboires ne sont pas compris. Le prix comprend le transport privé avec chauffeur."
+        },
+        {
+          "q": "Quelles langues parle le chauffeur ?",
+          "a": "Le chauffeur parle français, anglais ou espagnol : indiquez-nous votre préférence lors de votre demande. Le guide local en ville est en option, sur demande."
         }
       ]
     },
@@ -183,13 +195,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/chefchaouen-ab-fes/\">Chefchaouen ab Fès</a> oder <a href=\"/de/tours/ifrane-und-azrou-ab-fes/\">Ifrane und Azrou ab Fès</a>.</p>",
       "includes": [
-        "Privattransport mit Fahrer",
+        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht",
         "Abfahrt um 8:30 Uhr"
       ],
       "excludes": [
         "Mahlzeiten",
         "Eintrittsgelder",
-        "Lokaler Guide für die Besichtigungen",
+        "Lokaler Stadtguide (optional)",
         "Trinkgelder"
       ],
       "seoTitle": "Tagesausflug Meknès und Volubilis ab Fès",
@@ -210,6 +222,10 @@
         {
           "q": "Sind Eintrittsgelder enthalten?",
           "a": "Nein. Eintrittsgelder, Mahlzeiten und Trinkgelder sind nicht enthalten. Der Preis umfasst den Privattransport mit Fahrer."
+        },
+        {
+          "q": "Welche Sprachen spricht der Fahrer?",
+          "a": "Der Fahrer spricht Englisch, Französisch oder Spanisch: Nennen Sie uns bei Ihrer Anfrage Ihre bevorzugte Sprache. Ein lokaler Stadtguide ist optional und auf Wunsch buchbar."
         }
       ]
     }

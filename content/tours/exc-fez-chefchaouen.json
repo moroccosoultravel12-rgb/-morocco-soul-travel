@@ -29,13 +29,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/meknes-y-volubilis-desde-fez/\">Meknes y Volubilis desde Fez</a> o <a href=\"/tours/ifrane-y-azrou-desde-fez/\">Ifrane y Azrou desde Fez</a>.</p>",
       "includes": [
-        "Transporte privado con conductor",
+        "Transporte privado con conductor que habla español, inglés o francés",
         "Salida entre las 7:30 y las 8:00"
       ],
       "excludes": [
         "Comidas",
         "Entradas",
-        "Guía local para las visitas",
+        "Guía local en la ciudad (opcional)",
         "Propinas"
       ],
       "seoTitle": "Excursión a Chefchaouen desde Fez en un día",
@@ -56,6 +56,10 @@
         {
           "q": "¿Es una excursión privada?",
           "a": "Sí. Viajas en transporte privado con conductor. También aceptamos viajeros solos."
+        },
+        {
+          "q": "¿Qué idiomas habla el conductor?",
+          "a": "El conductor habla español, inglés o francés: dinos cuál prefieres al consultar. El guía local en la ciudad es opcional y se añade si lo pides."
         }
       ]
     },
@@ -79,13 +83,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/meknes-and-volubilis-day-trip-from-fez/\">Meknes and Volubilis Day Trip from Fez</a> or <a href=\"/en/tours/ifrane-and-azrou-day-trip-from-fez/\">Ifrane and Azrou Day Trip from Fez</a>.</p>",
       "includes": [
-        "Private transport with driver",
+        "Private transport with a driver who speaks English, French or Spanish",
         "Departure between 7:30 and 8:00 am"
       ],
       "excludes": [
         "Meals",
         "Entrance fees",
-        "Local guide for the visits",
+        "Local city guide (optional)",
         "Tips"
       ],
       "seoTitle": "Chefchaouen Day Trip from Fez | Private Tour",
@@ -106,6 +110,10 @@
         {
           "q": "Is this a private day trip?",
           "a": "Yes. You travel in private transport with a driver. Solo travellers are welcome too."
+        },
+        {
+          "q": "What languages does the driver speak?",
+          "a": "The driver speaks English, French or Spanish: tell us which you prefer when you enquire. A local city guide is optional and can be added on request."
         }
       ]
     },
@@ -129,13 +137,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/meknes-et-volubilis-depuis-fes/\">Meknès et Volubilis depuis Fès</a> ou <a href=\"/fr/tours/ifrane-et-azrou-depuis-fes/\">Ifrane et Azrou depuis Fès</a>.</p>",
       "includes": [
-        "Transport privé avec chauffeur",
+        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol",
         "Départ entre 7 h 30 et 8 h"
       ],
       "excludes": [
         "Repas",
         "Droits d’entrée",
-        "Guide local pour les visites",
+        "Guide local en ville (en option)",
         "Pourboires"
       ],
       "seoTitle": "Excursion à Chefchaouen depuis Fès en une journée",
@@ -156,6 +164,10 @@
         {
           "q": "Est-ce une excursion privée ?",
           "a": "Oui. Vous voyagez en transport privé avec chauffeur. Les voyageurs en solo sont aussi les bienvenus."
+        },
+        {
+          "q": "Quelles langues parle le chauffeur ?",
+          "a": "Le chauffeur parle français, anglais ou espagnol : indiquez-nous votre préférence lors de votre demande. Le guide local en ville est en option, sur demande."
         }
       ]
     },
@@ -179,13 +191,13 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/meknes-und-volubilis-ab-fes/\">Meknès und Volubilis ab Fès</a> oder <a href=\"/de/tours/ifrane-und-azrou-ab-fes/\">Ifrane und Azrou ab Fès</a>.</p>",
       "includes": [
-        "Privattransport mit Fahrer",
+        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht",
         "Abfahrt zwischen 7:30 und 8:00 Uhr"
       ],
       "excludes": [
         "Mahlzeiten",
         "Eintrittsgelder",
-        "Lokaler Guide für die Besichtigungen",
+        "Lokaler Stadtguide (optional)",
         "Trinkgelder"
       ],
       "seoTitle": "Tagesausflug Chefchaouen ab Fès | Privattour",
@@ -206,6 +218,10 @@
         {
           "q": "Ist das ein privater Ausflug?",
           "a": "Ja. Sie reisen im Privatfahrzeug mit Fahrer. Auch Alleinreisende sind willkommen."
+        },
+        {
+          "q": "Welche Sprachen spricht der Fahrer?",
+          "a": "Der Fahrer spricht Englisch, Französisch oder Spanisch: Nennen Sie uns bei Ihrer Anfrage Ihre bevorzugte Sprache. Ein lokaler Stadtguide ist optional und auf Wunsch buchbar."
         }
       ]
     }

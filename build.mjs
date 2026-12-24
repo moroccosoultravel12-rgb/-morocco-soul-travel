@@ -231,7 +231,7 @@ for (const x of tours) for (const l of LANGS) {
   const days = c.days.map((d, i) => `<details${i ? '' : ' open'}><summary><span class="day">${esc(t.day)}<span class="dn">${i + 1}</span></span><span class="dt">${esc(d.title)}</span></summary>${d.text.split('\n\n').map((p) => `<p>${esc(p)}</p>`).join('')}</details>`).join('');
   const main = render(tpl.tour, {
     icon, site, t, id: x.id, home: homeOf(l), crumbHref, crumbName, name: c.name, h1: c.h1 ?? c.name, lead: c.description,
-    lead2: c.introHtml ?? '', alt: c.imageAlt, duration: c.duration, groupName: t.groups[x.group], guideText: x.from === 'fez' ? t.guideExtra : t.guideText, departure: x.group === 'excursiones' ? c.route[0] : t.groups[x.group],
+    lead2: c.introHtml ?? '', alt: c.imageAlt, duration: c.duration, groupName: t.groups[x.group], guideText: x.group === 'excursiones' && x.id !== 'exc-merzouga-2' ? t.guideExtra : t.guideText, departure: x.group === 'excursiones' ? c.route[0] : t.groups[x.group],
     price: c.price ?? t.defaultPrice, route: c.route.join(' → '), pills: c.route.slice(0, 3).map((s) => `<span>${esc(s)}</span>`).join(''),
     points: c.points ? `<ul class="quote-points">${li(c.points)}</ul>` : '',
     waTour: urlenc(t.waTour.replace('{name}', c.name)), mailSubject: urlenc(c.name), days, routeLinks: c.routeLinksHtml ?? '',

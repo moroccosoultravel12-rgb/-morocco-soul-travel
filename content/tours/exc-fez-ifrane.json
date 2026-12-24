@@ -30,12 +30,12 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Para comparar esta ruta con otras opciones, puedes consultar <a href=\"/tours/chefchaouen-desde-fez/\">Chefchaouen desde Fez</a> o <a href=\"/tours/meknes-y-volubilis-desde-fez/\">Meknes y Volubilis desde Fez</a>.</p>",
       "includes": [
-        "Transporte privado con conductor"
+        "Transporte privado con conductor que habla español, inglés o francés"
       ],
       "excludes": [
         "Comidas",
         "Entradas",
-        "Guía local para las visitas",
+        "Guía local en la ciudad (opcional)",
         "Propinas"
       ],
       "seoTitle": "Excursión a Ifrane y Azrou desde Fez: bosque de cedros",
@@ -56,6 +56,10 @@
         {
           "q": "¿A qué hora se sale?",
           "a": "La hora se acuerda contigo al reservar. Te recogemos en tu alojamiento de Fez y volvemos a Fez en el mismo día."
+        },
+        {
+          "q": "¿Qué idiomas habla el conductor?",
+          "a": "El conductor habla español, inglés o francés: dinos cuál prefieres al consultar. El guía local en la ciudad es opcional y se añade si lo pides."
         }
       ]
     },
@@ -80,12 +84,12 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">To compare this itinerary with other routes, explore <a href=\"/en/tours/chefchaouen-day-trip-from-fez/\">Chefchaouen Day Trip from Fez</a> or <a href=\"/en/tours/meknes-and-volubilis-day-trip-from-fez/\">Meknes and Volubilis Day Trip from Fez</a>.</p>",
       "includes": [
-        "Private transport with driver"
+        "Private transport with a driver who speaks English, French or Spanish"
       ],
       "excludes": [
         "Meals",
         "Entrance fees",
-        "Local guide for the visits",
+        "Local city guide (optional)",
         "Tips"
       ],
       "seoTitle": "Ifrane, Azrou and Cedar Forest Day Trip from Fez",
@@ -106,6 +110,10 @@
         {
           "q": "What time does the trip leave?",
           "a": "The time is agreed with you when you book. We pick you up at your accommodation in Fez and return to Fez the same day."
+        },
+        {
+          "q": "What languages does the driver speak?",
+          "a": "The driver speaks English, French or Spanish: tell us which you prefer when you enquire. A local city guide is optional and can be added on request."
         }
       ]
     },
@@ -130,12 +138,12 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Pour comparer cet itinéraire à d’autres options, consultez <a href=\"/fr/tours/chefchaouen-depuis-fes-en-une-journee/\">Chefchaouen depuis Fès en une journée</a> ou <a href=\"/fr/tours/meknes-et-volubilis-depuis-fes/\">Meknès et Volubilis depuis Fès</a>.</p>",
       "includes": [
-        "Transport privé avec chauffeur"
+        "Transport privé avec un chauffeur qui parle français, anglais ou espagnol"
       ],
       "excludes": [
         "Repas",
         "Droits d’entrée",
-        "Guide local pour les visites",
+        "Guide local en ville (en option)",
         "Pourboires"
       ],
       "seoTitle": "Excursion à Ifrane et Azrou depuis Fès, forêt de cèdres",
@@ -156,6 +164,10 @@
         {
           "q": "À quelle heure part l’excursion ?",
           "a": "L’heure est fixée avec vous lors de la réservation. Nous venons vous chercher à votre hébergement à Fès et rentrons à Fès le jour même."
+        },
+        {
+          "q": "Quelles langues parle le chauffeur ?",
+          "a": "Le chauffeur parle français, anglais ou espagnol : indiquez-nous votre préférence lors de votre demande. Le guide local en ville est en option, sur demande."
         }
       ]
     },
@@ -180,12 +192,12 @@
       ],
       "routeLinksHtml": "<p class=\"route-links\">Vergleichen Sie diese Route mit <a href=\"/de/tours/chefchaouen-ab-fes/\">Chefchaouen ab Fès</a> oder <a href=\"/de/tours/meknes-und-volubilis-ab-fes/\">Meknès und Volubilis ab Fès</a>.</p>",
       "includes": [
-        "Privattransport mit Fahrer"
+        "Privattransport mit Fahrer, der Englisch, Französisch oder Spanisch spricht"
       ],
       "excludes": [
         "Mahlzeiten",
         "Eintrittsgelder",
-        "Lokaler Guide für die Besichtigungen",
+        "Lokaler Stadtguide (optional)",
         "Trinkgelder"
       ],
       "seoTitle": "Tagesausflug Ifrane und Azrou ab Fès: Zedernwald",
@@ -206,6 +218,10 @@
         {
           "q": "Wann beginnt der Ausflug?",
           "a": "Die Uhrzeit vereinbaren wir mit Ihnen bei der Buchung. Wir holen Sie an Ihrer Unterkunft in Fès ab und bringen Sie am selben Tag zurück."
+        },
+        {
+          "q": "Welche Sprachen spricht der Fahrer?",
+          "a": "Der Fahrer spricht Englisch, Französisch oder Spanisch: Nennen Sie uns bei Ihrer Anfrage Ihre bevorzugte Sprache. Ein lokaler Stadtguide ist optional und auf Wunsch buchbar."
         }
       ]
     }
