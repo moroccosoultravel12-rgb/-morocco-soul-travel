@@ -426,7 +426,7 @@ img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}
 /* ---------- Group tours ---------- */
 .group-routes{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px}
 .group-route{display:flex;flex-direction:column}
-.group-route img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.group-route img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
 .group-route h3{font-size:1.45rem;line-height:1.25;margin-top:22px}
 .group-route ol{margin:16px 0 20px}
 .group-route li{padding:14px 0;border-top:1px solid var(--line);color:var(--ink2)}
