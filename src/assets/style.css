@@ -443,7 +443,7 @@ img[src*="exc-ouzoud."],img[src*="exc-ouzoud-480"]{object-position:0 50%}
 @media (max-width:760px){.group-incl .wrap{grid-template-columns:1fr}}
 .group-photos{padding-top:0}
 .group-photos h2{font-size:clamp(1.7rem,3vw,2.5rem)}
-.group-photos .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,32px);margin-top:32px}
+.group-photos .pair{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,2.5vw,36px) clamp(12px,2.5vw,32px);margin-top:32px}
 .group-photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .group-photos figcaption{font-size:.92rem;color:var(--ink2);margin-top:12px}
-@media (max-width:560px){.group-photos .pair{grid-template-columns:1fr;gap:28px}}
+@media (max-width:760px){.group-photos .pair{grid-template-columns:1fr 1fr}}
